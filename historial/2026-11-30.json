@@ -1,0 +1,98 @@
+{
+  "titulo": "Reporte DXY y MNQ - 2026-11-30",
+  "fecha": "2026-11-30",
+  "generado": "Lunes 30-nov-2026, 6:00 a. m. CDMX (7:00 a. m. ET). La diferencia real es de 1 hora. Ayer fue domingo (mercado cerrado casi todo el día); la última sesión completa fue el viernes 27-nov (sesión acortada de Black Friday).",
+  "resumen": "El dólar (DXY) cerró el viernes en 104.04 (+0.36 %) y hoy cotiza alrededor de 104.08-104.15, cerca de su máximo de 20 meses (104.57). El Nasdaq-100 rebotó 2.61 % el viernes y los futuros siguen al alza hoy (NQ ≈27,021, +0.96 %). Hoy el dato clave es el PMI de Chicago a las 8:45 a. m. CDMX.",
+  "dxy": {
+    "texto": "El dólar se fortaleció: el DXY cerró el viernes 27-nov en 104.04 (+0.36 %) y hoy cotiza alrededor de 104.08-104.15, cerca de su máximo de 20 meses (104.57, alcanzado la semana pasada). Las fuentes difieren por centésimas porque corresponden a horas distintas de la madrugada. El DXY va camino a subir más de 2 % en noviembre. Factores (asociaciones observadas): CME FedWatch daba alrededor de 98.9 % de probabilidad de +25 pb el 9-dic (dato del viernes, vía The Analysis Official), con tasa actual de 3.75 %-4.00 %; rendimientos del Tesoro al alza el viernes (2 años 4.69 %, +8 pb; 10 años 4.94 %, +9 pb); EUR/USD en 1.0925 y USD/JPY en 159.44 hoy, con el yen recuperándose ligeramente tras comentarios más restrictivos del gobernador del BoJ, Ueda; flujos hacia activos de EE. UU. con el rebote de las acciones de IA; técnico: RSI cerca de 71 (sobrecompra), según FinScans.",
+    "datos": [
+      {"concepto": "Viernes 27-nov (última sesión): cierre", "valor": "104.04 (+0.36 %) (CappNotes)"},
+      {"concepto": "Viernes 27-nov: cierre previo", "valor": "≈103.67 (calculado)"},
+      {"concepto": "Viernes 27-nov: apertura / máximo / mínimo", "valor": "No disponible"},
+      {"concepto": "Domingo 28-nov", "valor": "Mercado de divisas cerrado casi todo el día"},
+      {"concepto": "Hoy 30-nov, antes de las 7:00 a. m. ET: nivel actual", "valor": "104.08 (Wisevoter) / 104.15 (FinScans); +0.2 % aprox."},
+      {"concepto": "Máximo de 20 meses", "valor": "104.57 (semana anterior)"}
+    ]
+  },
+  "noticias": {
+    "ayer": "Domingo 29-nov: sin datos ni eventos relevantes de EE. UU. (mercado cerrado). Última sesión completa, viernes 27-nov: las acciones de IA rebotaron con fuerza en la sesión acortada: S&P 500 7,297.49 (+1.60 %), Dow 50,774.94 (+1.18 %), Nasdaq Composite 24,129.50 (+2.30 %), VIX 24.01. Noviembre aun así cierra en negativo para el S&P 500 y el Nasdaq-100 (este último cae cerca de 6 % en el mes, según Forbes). Rendimientos del Tesoro (cierre del viernes 27-nov): 2 años 4.69 % (+8 pb), 10 años 4.94 % (+9 pb), según CappNotes. Verificación cruzada: FRED/H.15 muestra 4.85 % el 25-nov (último dato publicado), consistente con +9 pb. Valor intradía de hoy: No disponible.",
+    "hoy": "Lunes 30-nov, hasta las 7:00 a. m. ET: los futuros suben con el repunte de IA continuando (Nasdaq-100 +0.84 % a las 5:25 a. m. ET según Forbes; +0.96 % según Yahoo). Nvidia baja casi 1 % antes de la apertura a la espera de las comparecencias de Jensen Huang en el Congreso (reunión a puerta cerrada con comités de la Cámara el martes 1-dic y audiencia pública en el Comité Bancario del Senado el jueves 3-dic; horas no indicadas). Hay reportes del WSJ sobre una posible fusión en acciones entre SpaceX y Tesla. La Fed está en periodo de silencio previo a su reunión del 8-9 de diciembre."
+  },
+  "eventos_usd": [
+    {"bloque": "Ayer", "hora": "Domingo 29-nov y viernes 27-nov", "evento": "No encontré eventos USD de impacto medio o alto (Thanksgiving el 26-nov; sesión corta el 27). No verificado en un calendario con colores.", "impacto": "n/a", "anterior": "-", "pronostico": "-", "real": "-"},
+    {"bloque": "Hoy", "hora": "Hasta las 7:00 a. m. ET", "evento": "Ningún evento USD publicado", "impacto": "n/a", "anterior": "-", "pronostico": "-", "real": "-"},
+    {"bloque": "Pendiente", "hora": "Hoy lun 30-nov, 8:45 a. m. CDMX (9:45 a. m. ET, hora habitual, no confirmada)", "evento": "PMI de Chicago (MNI), noviembre", "impacto": "Medio (clasificación propia)", "anterior": "55.3", "pronostico": "No disponible", "real": "Pendiente"},
+    {"bloque": "Pendiente", "hora": "Mar 1-dic, 9:00 a. m. CDMX (10:00 a. m. ET)", "evento": "ISM manufacturero, noviembre", "impacto": "Alto (clasificación propia)", "anterior": "55.5", "pronostico": "55.0", "real": "Pendiente"},
+    {"bloque": "Pendiente", "hora": "Mar 1-dic, 9:00 a. m. CDMX (10:00 a. m. ET)", "evento": "JOLTS (vacantes), octubre", "impacto": "Medio (clasificación propia)", "anterior": "7.5 M", "pronostico": "7.46-7.5 M", "real": "Pendiente"},
+    {"bloque": "Pendiente", "hora": "Mar 1-dic, 9:00 a. m. CDMX (10:00 a. m. ET)", "evento": "Testimonio de Bowman (Fed) sobre supervisión bancaria", "impacto": "Medio (clasificación propia)", "anterior": "-", "pronostico": "-", "real": "Pendiente"},
+    {"bloque": "Pendiente", "hora": "Mié 2-dic (hora no confirmada)", "evento": "ADP, empleo privado, noviembre", "impacto": "Medio (clasificación propia)", "anterior": "86 mil", "pronostico": "80 mil", "real": "Pendiente"},
+    {"bloque": "Pendiente", "hora": "Jue 3-dic (hora no confirmada)", "evento": "Solicitudes de desempleo", "impacto": "Medio (clasificación propia)", "anterior": "189 mil", "pronostico": "195 mil", "real": "Pendiente"},
+    {"bloque": "Pendiente", "hora": "Vie 4-dic, 7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Nóminas no agrícolas, noviembre", "impacto": "Alto (clasificación propia)", "anterior": "165 mil", "pronostico": "90 mil", "real": "Pendiente"},
+    {"bloque": "Pendiente", "hora": "Vie 4-dic, 7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Tasa de desempleo / salarios por hora", "impacto": "Alto (clasificación propia)", "anterior": "4.1 % / +0.4 %", "pronostico": "4.1 % / +0.3 %", "real": "Pendiente"},
+    {"bloque": "Pendiente", "hora": "Mié 9-dic, 1:00 p. m. CDMX (2:00 p. m. ET); conferencia 1:30 p. m. (2:30 p. m. ET)", "evento": "Decisión del FOMC y proyecciones", "impacto": "Alto (clasificación propia)", "anterior": "3.75 %-4.00 %", "pronostico": "Alza de 25 pb", "real": "Pendiente"}
+  ],
+  "nota_eventos": "El calendario de FF/Investing no abrió; las clasificaciones de importancia son propias donde se indica. Pronóstico del Chicago PMI: No disponible (probé: Yahoo, Analysis Official, The Tape Desk). Reacción observada de DXY y MNQ a estos eventos: aún no hay eventos publicados hoy, por lo que no hay reacción que medir.",
+  "nasdaq": {
+    "texto": "El Nasdaq-100 rebotó con fuerza el viernes (índice NDX 26,726.39, +2.61 %) pese a un dólar y rendimientos más altos, por lo que la relación con el dólar y los bonos no fue clara: ese día dominaron el alivio por las preocupaciones de IA y el rebote de chips.",
+    "puntos": [
+      "Viernes 27-nov: DXY +0.36 % y 10 años +9 pb coincidieron con un alza de 2.6 % del NDX; los rendimientos más altos no frenaron el rebote (asociación observada, no causalidad). Lideraron Tesla, Amazon y otras acciones de IA/tecnología; Nvidia subió solo 0.8 % en el cierre.",
+      "Hoy, premercado: los futuros del Nasdaq-100 suben entre 0.84 % y 0.96 % con memoria, óptica y semiconductores al frente (Micron +4.1 %, Sandisk +6.1 %, AMD +2.1 % antes de la apertura), mientras Nvidia cede cerca de 1 %. El dólar fuerte y el 10 años cerca de 4.94 % son un contrapeso potencial para múltiplos de tecnología, pero el mercado hoy los ignora.",
+      "Contexto: el Nasdaq-100 cae cerca de 6 % en noviembre y sigue unos 14.4 % por debajo de su máximo del 6-oct (Forbes)."
+    ]
+  },
+  "niveles": [
+    {"concepto": "Contrato analizado", "valor": "MNQZ6 (diciembre 2026, vence el 18-dic-2026; el roll hacia marzo normalmente ocurre la semana previa al vencimiento, fecha exacta no verificada). Las cotizaciones del NQ valen en puntos para el MNQ. Sesión usada para \"día anterior\": viernes 27-nov, sesión acortada de Black Friday (cierre de acciones 1:00 p. m. ET). No pude confirmar si la fuente de los futuros usa la sesión Globex completa o la regular."},
+    {"concepto": "Apertura vie 27-nov (MNQ/NQ)", "valor": "No disponible"},
+    {"concepto": "Máximo vie 27-nov (MNQ/NQ)", "valor": "No disponible"},
+    {"concepto": "Mínimo vie 27-nov (MNQ/NQ)", "valor": "No disponible"},
+    {"concepto": "Cierre/liquidación vie 27-nov (MNQ/NQ)", "valor": "≈26,765 (calculado: 27,021 - 256); no es liquidación oficial de CME"},
+    {"concepto": "Índice Nasdaq-100 (NDX) cierre vie 27-nov", "valor": "26,726.39 (+2.61 %) (CappNotes)"},
+    {"concepto": "Precio actual NQ (NQ=F), premercado hoy", "valor": "27,021.00 (+256.00; +0.96 %) (Yahoo Finance; hora exacta no indicada)"},
+    {"concepto": "Variación hoy según otra fuente", "valor": "+0.84 % (Forbes, 5:25 a. m. ET)"},
+    {"concepto": "Nota", "valor": "Solo hay dato verificable del NDX (índice) y del NQ premercado; no hay OHLC del futuro del viernes."}
+  ],
+  "escenarios": [
+    {"tipo": "Alcista", "texto": "Las acciones de IA y semiconductores mantienen el impulso, el PMI de Chicago (8:45 a. m. CDMX / 9:45 a. m. ET) no sorprende al alza en inflación y el 10 años no supera el 4.94 % del viernes. Podría extender hacia las zonas del premercado (NQ cerca de 27,000)."},
+    {"tipo": "Bajista", "texto": "Toma de ganancias tras +2.6 % del viernes, nuevo máximo del DXY (sobre 104.57) o rendimientos subiendo con fuerza, o titulares negativos de Nvidia antes del testimonio de Huang. Un cierre del NQ por debajo del precio de cierre del viernes (≈26,765, calculado) borraría el avance del premercado."},
+    {"tipo": "Neutral", "texto": "Rango estrecho hasta los datos de la semana (ISM, JOLTS y Bowman el martes; nóminas el viernes) con la Fed en silencio."}
+  ],
+  "agenda": [
+    {"hora": "Hoy, 8:30 a. m. CDMX (9:30 a. m. ET)", "evento": "Apertura de acciones en Nueva York"},
+    {"hora": "Hoy, 8:45 a. m. CDMX (9:45 a. m. ET, hora habitual)", "evento": "PMI de Chicago; Dallas Fed manufacturero (impacto bajo, hora no confirmada)"},
+    {"hora": "Hoy, después del cierre", "evento": "Resultados de Rubrik; sin discursos de la Fed por periodo de silencio"},
+    {"hora": "1-dic, 9:00 a. m. CDMX (10:00 a. m. ET)", "evento": "ISM, JOLTS y Bowman"},
+    {"hora": "4-dic, 7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Nóminas no agrícolas de noviembre"},
+    {"hora": "9-dic, 1:00 p. m. CDMX (2:00 p. m. ET)", "evento": "Decisión del FOMC"},
+    {"hora": "10-dic", "evento": "IPC. Resultados esta semana: Marvell, Salesforce y Okta"}
+  ],
+  "conclusion": "El viernes el Nasdaq-100 rebotó 2.6 % con un dólar (DXY 104.04) y un 10 años (4.94 %) más altos, y hoy los futuros siguen arriba cerca de 27,021 en el NQ. Para la sesión de Nueva York conviene vigilar: (1) si el DXY supera su máximo de 104.57 o cae hacia 103.50; (2) el rendimiento a 10 años frente a 4.94 %; (3) el PMI de Chicago a las 8:45 a. m. CDMX; (4) la reacción del precio en la zona del cierre del viernes (≈26,765, calculado) y del premercado. La alta probabilidad de alza de la Fed el 9-dic ya está descontada, así que los datos de empleo pesan sobre las expectativas posteriores. Sin señales sin confirmación del precio.",
+  "fuentes": [
+    {"titulo": "Closing Look - Friday, November 27, 2026 (CappNotes)", "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026"},
+    {"titulo": "Stocks close: S&P 500 gains 1.6% and Nasdaq 2.3% (The Company Chronicle)", "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-1-6-percent-nasdaq-up-2-3-percent-vix-24-half-day-november-27-2026"},
+    {"titulo": "Stock market today, Nov. 30 (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"},
+    {"titulo": "Stock Futures Rise As AI Shares Extend Recovery (Forbes)", "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/"},
+    {"titulo": "US Dollar Index Rallies to 104.15 (FinScans)", "url": "https://finscans.com/news/2026/11/30/us-dollar-index-rallies-to-10415-as-markets-await-key-jobs"},
+    {"titulo": "Dollar Climbs Toward 20-Month High on Rate Bets (Wisevoter)", "url": "https://wisevoter.com/world/2026/11/30/dollar-nears-20-month-high-fed-hike"},
+    {"titulo": "Global Macro Week Ahead: Nov. 30-Dec. 4, 2026 (The Analysis Official)", "url": "https://analysisofficial.substack.com/p/global-macro-week-ahead-nov-30dec"},
+    {"titulo": "Week Ahead - Nov 30-Dec 6 (The Tape Desk)", "url": "https://thetape2.substack.com/p/week-ahead-nov-30-dec-6"},
+    {"titulo": "10-Year Treasury Constant Maturity Rate (FRED)", "url": "https://fred.stlouisfed.org/series/DGS10"},
+    {"titulo": "Stock Market Today, Nov. 27 (24/7 Wall St.)", "url": "https://247wallst.com/investing/2026/11/27/stock-market-today-markets-off-to-a-strong-black-friday-start/"}
+  ],
+  "aviso": "Reporte informativo; no constituye asesoría financiera. CNBC y Swingfolio no cargaron; no se usó ningún dato de ellas.",
+  "mapa": {
+    "titulo": "DXY: niveles a vigilar",
+    "actualizado": "Precio antes de las 7:00 a. m. ET (6:00 a. m. CDMX)",
+    "precio": {"valor": 104.15, "etiqueta": "Ahora ≈104,15"},
+    "niveles": [
+      {"valor": 104.57, "etiqueta": "104,57 Máximo de 20 meses"},
+      {"valor": 104.04, "etiqueta": "104,04 Cierre del viernes"},
+      {"valor": 103.67, "etiqueta": "103,67 Cierre previo (calculado)"},
+      {"valor": 103.5, "etiqueta": "103,50 Nivel a vigilar a la baja"}
+    ],
+    "flechas": [
+      {"dir": "arriba", "hasta": 104.57, "texto": "Si el DXY supera su máximo de 104,57, sería un riesgo para el MNQ (según el reporte)"},
+      {"dir": "abajo", "hasta": 103.5, "texto": "Si el DXY cae hacia 103,50 (nivel que el reporte indica vigilar)"}
+    ],
+    "nota": "Dibujo de niveles tomados del reporte; no es un pronóstico ni una señal. Las flechas muestran hacia dónde apuntan los niveles, no su probabilidad."
+  }
+}
