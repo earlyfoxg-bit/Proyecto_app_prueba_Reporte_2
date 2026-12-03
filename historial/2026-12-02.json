@@ -1,0 +1,104 @@
+{
+  "titulo": "Reporte DXY y MNQ - 2026-12-02",
+  "fecha": "2026-12-02",
+  "generado": "Miércoles 2-dic-2026, 6:02 a. m. CDMX (7:02 a. m. ET). Diferencia CDMX–ET en esta fecha: 1 h (ambos en horario estándar).",
+  "resumen": "El dólar (DXY) se mantiene cerca de máximos de unos 21 meses, alrededor de 104.7-104.8, tras fortalecerse ayer con datos fuertes de ISM y JOLTS. Los futuros del Nasdaq-100 caen cerca de 1 % frente a la liquidación de ayer (27,563.25), con el NQ en torno a 27,300. Hoy el dato clave es ADP a las 7:15 a. m. CDMX (8:15 a. m. ET).",
+  "dxy": {
+    "texto": "Ayer el dólar se fortaleció y se mantiene en máximos de unos 21 meses (los más altos desde marzo de 2025) en el premercado de hoy. Factores asociados: datos fuertes de ISM manufacturero y JOLTS reforzaron la expectativa de alzas de la Fed y los rendimientos del Tesoro se dispararon; el petróleo subió cerca de 5 % por ataques a buques en el estrecho de Ormuz; noviembre cerró con DXY +2.4-2.5 %, su mayor avance mensual desde julio de 2025 y el cuarto mes seguido al alza. Cruces: EUR/USD ≈1.0868 (mínimo del ciclo 1.0851 en la madrugada), USD/JPY ≈161 (superó 160 el martes; riesgo de intervención verbal o real de Japón), GBP/USD ≈1.303. Nota de calidad: un titular de FXStreet menciona 108.80 pero su texto interno dice 104.81; se descarta 108.80 como error tipográfico.",
+    "datos": [
+      {"concepto": "Apertura (ayer 1-dic)", "valor": "No disponible (se probó Trading Economics, Barchart, Investing, FXStreet)"},
+      {"concepto": "Apertura (hoy)", "valor": "No disponible"},
+      {"concepto": "Máximo (ayer 1-dic)", "valor": "~104.75 (toque intradía, Reuters/BigGo)"},
+      {"concepto": "Máximo (hoy, hasta 7:00 a. m. ET)", "valor": "104.81 (máximo del día reportado por FXStreet/FinScans)"},
+      {"concepto": "Mínimo (ayer 1-dic)", "valor": "No disponible"},
+      {"concepto": "Mínimo (hoy)", "valor": "No disponible"},
+      {"concepto": "Cierre ayer 1-dic", "valor": "~104.74 (+0.29 %; cierre previo calculado ≈104.44)"},
+      {"concepto": "Actual hoy (~6:00 a. m. CDMX / 7:00 a. m. ET)", "valor": "~104.70-104.77, prácticamente plano (-0.02 % en Trading Economics)"}
+    ]
+  },
+  "noticias": {
+    "ayer": "ISM manufacturero noviembre: 55.4 (previsto 55.0; previo 55.5); el componente de precios bajó a 70.2 desde 75.2. JOLTS octubre: 7.739 M vacantes (previsto ~7.43-7.46 M; previo 7.525 M revisado), máximo desde mayo de 2024. Rendimientos: el 10 años subió ~11 pb a ~5.05-5.07 % y el 2 años ~8 pb a ~4.85 % (FRED, con un día de retraso, solo trae 30-nov: 10 años 4.93 %, 2 años 4.74 %; el movimiento de ayer es de Saxo/Yahoo). Expectativas Fed (reunión 8-9 dic): ~88-94 % alza de 25 pb; ~9-12 % alza de 50 pb (CME FedWatch vía Yahoo/FXStreet); la Fed está en periodo de silencio previo a la reunión. Jensen Huang (Nvidia) testificó ~12 h a puerta cerrada ante la Cámara; legisladores hablaron de ceguera deliberada. Antes, Semafor reportó que Trump considera una participación del gobierno en Nvidia (NVDA +2.7 %). Se reportó el fallecimiento de Warren Buffett (96 años) tras el cierre. Cierres: Nasdaq-100 +1.69 % a 27,523.77; Nasdaq Composite +1.31 % a 24,800.05; S&P 500 +0.81 % a 7,404.20; Dow +0.22 % a 50,935.33. VIX ~19.26 (mínimo de 3 semanas). El Nasdaq cerró noviembre -3.8 % (peor noviembre desde 2008).",
+    "hoy": "Hasta las 7:00 a. m. ET: los futuros del Nasdaq-100 caen ~1 % porque el rebote de IA se pausa: Marvell -8 % pese a ingresos récord (preocupa la compra de Lumentum), Okta -8.7 % tras el cierre, Nvidia -2 % a -2.5 % en premercado. El rendimiento a 10 años se mantiene sobre 5 % (~5.06 %); Brent ~$95-96, WTI ~$87-88; oro ~$3,600-3,630. Eurozona: inflación flash de noviembre 3.7 % (desde 4.0 %), menor a lo previsto. El Dow sube (+0.1-0.4 %) mientras el Nasdaq cae."
+  },
+  "eventos_usd": [
+    {"bloque": "Ayer", "hora": "9:00 a. m. CDMX (10:00 a. m. ET), mar 1-dic", "evento": "ISM manufacturero nov", "impacto": "Alto (clasificación propia)", "anterior": "55.5", "pronostico": "55.0", "real": "55.4. Reacción observada: DXY y rendimientos subieron; oro cayó; Nasdaq-100 cerró +1.69 % (asociación, no causalidad)."},
+    {"bloque": "Ayer", "hora": "9:00 a. m. CDMX (10:00 a. m. ET), mar 1-dic", "evento": "JOLTS oct", "impacto": "Medio (clasificación propia)", "anterior": "7.525 M", "pronostico": "~7.43-7.46 M", "real": "7.739 M. Reacción observada: venta fuerte de bonos; DXY a máximo de ~21 meses."},
+    {"bloque": "Hoy", "hora": "Hasta las 7:00 a. m. ET", "evento": "Ningún evento USD de impacto medio o alto publicado todavía", "impacto": "n/a", "anterior": "-", "pronostico": "-", "real": "-"},
+    {"bloque": "Pendiente", "hora": "7:15 a. m. CDMX (8:15 a. m. ET)", "evento": "ADP empleo privado nov", "impacto": "Alto (clasificación propia)", "anterior": "86 K", "pronostico": "80 K (GS/DB: 75 K)", "real": "Pendiente"},
+    {"bloque": "Pendiente", "hora": "9:30 a. m. CDMX (10:30 a. m. ET)", "evento": "Inventarios de crudo EIA", "impacto": "Medio (clasificación propia)", "anterior": "No disponible", "pronostico": "No disponible", "real": "Pendiente (el API de ayer mostró una caída mayor a la esperada)"}
+  ],
+  "nota_eventos": "Ninguna fuente accesible rotuló el color del calendario (ForexFactory bloqueado; Investing mostró otra fecha); todas las clasificaciones son del reporte con criterio habitual (clasificación propia). Próximos: jue 3-dic ISM servicios; vie 4-dic 7:30 a. m. CDMX (8:30 a. m. ET) nóminas no agrícolas de noviembre (previsión ~90 K; previo 165 K; desempleo 4.1 %); CPI el 10-dic; FOMC 9-dic.",
+  "nasdaq": {
+    "texto": "Ayer el Nasdaq-100 subió 1.69 % pese a que el dólar y los rendimientos también subieron: la relación habitual no fue clara, porque dominó el flujo hacia chips e infraestructura de IA y la noticia de Nvidia. Hoy el Nasdaq-100 cede ~1 % mientras los rendimientos sobre 5 %, el dólar en máximos y noticias específicas (Marvell, Nvidia/Huang) coinciden con la baja; no se puede separar el peso de cada factor.",
+    "puntos": [
+      "Ayer: Nasdaq-100 +1.69 % a 27,523.77; Nasdaq Composite +1.31 % a 24,800.05; S&P 500 +0.81 % a 7,404.20; Dow +0.22 % a 50,935.33. Lideraron AMD +8.4 %, Broadcom +5.4 %, Micron +6 % y Nvidia +2.7 %.",
+      "Hoy: el Dow sube (+0.1-0.4 %) mientras el Nasdaq cae, una rotación fuera de tecnología (asociación observada, no causalidad).",
+      "VIX ayer ~19.26 (mínimo de 3 semanas); el Nasdaq cerró noviembre -3.8 % (peor noviembre desde 2008)."
+    ]
+  },
+  "niveles": [
+    {"concepto": "Contrato y sesión", "valor": "MNQZ6 (dic 2026), idéntico en puntos al NQZ6. Sesión CME Globex de 24 h (liquidación 4:00 p. m. CT; el día Globex del 1-dic va de 5:00 p. m. CT del 30-nov a 4:00 p. m. CT del 1-dic). Vencimiento: 18-dic; la fecha de roll no pudo verificarse (típicamente ~8 días antes). El volumen mayor sigue en dic."},
+    {"concepto": "Ayer 1-dic: apertura", "valor": "No disponible (se probó CME, Yahoo, Barchart, Investing). Referencia parcial: CME mostró apertura 27,082.00 a las 6:11 a. m. CT del 1-dic en MNQZ6"},
+    {"concepto": "Ayer 1-dic: máximo", "valor": "No disponible del día completo. Parcial al 1-dic 6:01 CT: 27,422.00"},
+    {"concepto": "Ayer 1-dic: mínimo", "valor": "No disponible del día completo. Parcial al 1-dic 6:01 CT: 27,036.75"},
+    {"concepto": "Ayer 1-dic: cierre / liquidación", "valor": "27,563.25 (liquidación NQZ6 reportada para martes; ≈ liquidación MNQ)"},
+    {"concepto": "Liquidación previa (30-nov)", "valor": "27,100.50 (CME); cambio del día calculado +462.75 pts (+1.71 %)"},
+    {"concepto": "Hoy: último CME 3:19 a. m. CT (4:19 a. m. ET), NQZ6", "valor": "27,313.75 (-249.50, -0.91 %); apertura 27,481.00; máximo 27,544.25; mínimo 27,233.75 (sesión Globex en curso)"},
+    {"concepto": "Hoy ~6:20 a. m. ET (Company Chronicle)", "valor": "27,302.00 (-0.95 % vs 27,563.25)"},
+    {"concepto": "Hoy: rango reportado ~5:00-7:00 a. m. ET", "valor": "27,342-27,356 (-0.8 % a -1.1 %)"},
+    {"concepto": "Hoy: actual a ~7:00 a. m. ET (aprox.)", "valor": "≈27,300 (≈-0.95 % a -1.1 % vs 27,563.25); no hay un precio exacto a las 7:00 en las fuentes consultadas"},
+    {"concepto": "Nota de calidad", "valor": "No hay datos fiables de Yahoo/Barchart (bloqueados o requieren JavaScript). Las cifras de futuros salen de CME y de notas de prensa; pueden diferir por tick."}
+  ],
+  "escenarios": [
+    {"tipo": "Alcista", "texto": "ADP flojo (menos de 80 K) baja los rendimientos y modera las apuestas de alza de la Fed: alivio para tecnología; recuperación del hueco hacia el cierre de ayer (27,563.25) si las acciones de chips se estabilizan."},
+    {"tipo": "Bajista", "texto": "ADP fuerte empuja el 10 años hacia 5.10 % o más, el dólar sobre 104.81 y mayor probabilidad de alza de 50 pb; sumado a la debilidad de Marvell y Nvidia, presión extendida sobre el Nasdaq; riesgo de petróleo con Brent sobre $96."},
+    {"tipo": "Neutral", "texto": "ADP en línea (~80 K): rango entre el mínimo de la madrugada (~27,234) y ~27,545 (máximo Globex reciente), con el mercado esperando las nóminas del viernes."}
+  ],
+  "agenda": [
+    {"hora": "Hoy, 7:15 a. m. CDMX (8:15 a. m. ET)", "evento": "ADP empleo privado de noviembre"},
+    {"hora": "Hoy, 8:30 a. m. CDMX (9:30 a. m. ET)", "evento": "Apertura de acciones en Nueva York"},
+    {"hora": "Hoy, 9:30 a. m. CDMX (10:30 a. m. ET)", "evento": "Inventarios de crudo EIA"},
+    {"hora": "Hoy, después del cierre", "evento": "Resultados de Salesforce y Snowflake"},
+    {"hora": "Jue 3-dic", "evento": "ISM de servicios; comparecencia adicional de Nvidia/Huang en el Senado reportada por TradingView"},
+    {"hora": "Vie 4-dic, 7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Nóminas no agrícolas de noviembre"},
+    {"hora": "9-dic", "evento": "Decisión de la Fed (FOMC)"},
+    {"hora": "10-dic", "evento": "CPI"}
+  ],
+  "conclusion": "Ayer el MNQ cerró fuerte (+~1.7 %) por IA a pesar de dólar y rendimientos al alza; hoy devuelve ~1 % en el premercado con el 10 años sobre 5 % y el dólar en máximos de 21 meses. El evento que más puede mover el precio antes de la apertura es ADP a las 7:15 a. m. CDMX (8:15 a. m. ET); luego la apertura de acciones (8:30 a. m. CDMX) y EIA a las 9:30 a. m. CDMX. Niveles a vigilar: 27,563.25 (liquidación de ayer), ~27,234 (mínimo Globex reciente), ~27,545 (máximo Globex reciente) y, en el entorno, DXY 104.81 y 10 años 5.10 %. Esperar confirmación del precio; no hay señales de compra o venta en este reporte.",
+  "fuentes": [
+    {"titulo": "Trading Economics – United States Dollar (DXY)", "url": "https://tradingeconomics.com/united-states/currency"},
+    {"titulo": "Trading Economics – US Stock Market", "url": "https://tradingeconomics.com/united-states/stock-market"},
+    {"titulo": "Saxo – Market Quick Take 2-dic-2026", "url": "https://www.home.saxo/en-gb/content/articles/macro/market-quick-take---chipmakers-extend-the-rally-as-tanker-attacks-lift-oil---2-december-2026-02122026"},
+    {"titulo": "CME Group – E-mini Nasdaq-100 Quotes", "url": "https://www.cmegroup.com/markets/equities/nasdaq/e-mini-nasdaq-100.quotes.html?videoId=6380604218112"},
+    {"titulo": "CME Group – Micro E-mini Nasdaq-100 Quotes", "url": "https://www.cmegroup.com/markets/equities/nasdaq/micro-e-mini-nasdaq-100.html"},
+    {"titulo": "FRED – DGS10", "url": "https://fred.stlouisfed.org/series/DGS10"},
+    {"titulo": "FRED – DGS2", "url": "https://fred.stlouisfed.org/series/DGS2"},
+    {"titulo": "Closing Look 1-dic-2026 (Capp Notes)", "url": "https://cappnotes.substack.com/p/closing-look-tuesday-december-1-2026"},
+    {"titulo": "CNBC – S&P 500, Nasdaq climb as AI trade surges", "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"},
+    {"titulo": "Reuters/Investing – Nasdaq futures slip as AI rebound loses momentum", "url": "https://au.investing.com/news/economy-news/nasdaq-futures-slip-as-ai-rebound-loses-momentum-4807130"},
+    {"titulo": "Yahoo Finance – Stock market today 2-dic", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html"},
+    {"titulo": "Company Chronicle – Before the bell 2-dic", "url": "https://thecompanychronicle.com/story/before-the-bell-december-2-2026"},
+    {"titulo": "FXStreet – Forex Today 2-dic", "url": "https://www.fxstreet.com/news/forex-today-us-dollar-steadies-near-21-month-high-us-adp-jobs-report-looms-202612020657"},
+    {"titulo": "FXStreet – DXY 21-month highs", "url": "https://www.fxstreet.com/news/us-dollar-index-dxy-hits-fresh-21-month-highs-with-adp-jobs-data-on-tap-202612021130"},
+    {"titulo": "BigGo Finance – Dollar climbs to 21-month high", "url": "https://finance.biggo.com/news/49dfe8e8-0ea6-4c27-87cb-b2f4d5b505c9"},
+    {"titulo": "Investing.com – Key economic data week Nov 30–Dec 4", "url": "https://investing.com/news/stock-market-news/key-economic-data-to-watch-the-week-of-nov-30dec-4-2026-93CH-5056669"},
+    {"titulo": "Economic Weekly – semana 29-nov-2026", "url": "https://economicweekly.substack.com/p/economic-weekly-november-27-2026"},
+    {"titulo": "BLS – calendario de diciembre 2026", "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"},
+    {"titulo": "FXEmpire – ISM y JOLTS", "url": "https://www.fxempire.com/forecasts/article/reaction-manufacturing-pmi-and-jolts-1648866"}
+  ],
+  "aviso": "Reporte informativo; no constituye asesoría financiera.",
+  "mapa": {
+    "titulo": "DXY: niveles a vigilar",
+    "actualizado": "Precio de ~7:00 a. m. ET (6:00 a. m. CDMX), aproximado",
+    "precio": {"valor": 104.74, "etiqueta": "Ahora ≈104,74"},
+    "niveles": [
+      {"valor": 104.81, "etiqueta": "104,81 Máximo de hoy (FXStreet)"},
+      {"valor": 104.75, "etiqueta": "104,75 Máximo de ayer (toque intradía)"},
+      {"valor": 104.44, "etiqueta": "104,44 Cierre previo calculado"}
+    ],
+    "flechas": [
+      {"dir": "arriba", "hasta": 104.81, "texto": "Si el dólar supera 104,81 (factor del escenario bajista del reporte para el MNQ)"}
+    ],
+    "nota": "Dibujo de niveles tomados del reporte; no es un pronóstico ni una señal. Las flechas muestran hacia dónde apuntan los niveles, no su probabilidad."
+  }
+}
