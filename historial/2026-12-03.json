@@ -1,0 +1,97 @@
+{
+  "titulo": "Reporte DXY y MNQ - 2026-12-03",
+  "fecha": "2026-12-03",
+  "generado": "Jueves 3-dic-2026, 6:00 a. m. CDMX (7:00 a. m. ET). Diferencia CDMX–ET en esta fecha: 1 h (EE. UU. en horario estándar).",
+  "resumen": "El dólar (DXY) sigue fuerte: cerró ayer cerca de 104.84 (+0.11 %) y hoy opera casi sin cambio, alrededor de 104.85-104.89. Los futuros del Nasdaq-100 abren a la baja (entre -0.2 % y -0.7 % según la fuente) tras caer ayer cerca de 0.6 % por Nvidia. Hoy se decide entre las 7:30 y las 9:00 a. m. CDMX con claims, ISM de servicios y el testimonio de Jensen Huang en el Senado.",
+  "dxy": {
+    "texto": "El dólar siguió fuerte en ambos periodos: el DXY cerró ayer cerca de 104.84 (+0.11 %) y hoy opera casi sin cambio (≈104.85-104.89 a las 7:00 a. m. ET), rondando los niveles más altos desde inicios de 2025. Contexto: el DXY cerró el 30 oct. en 101.88 (Yahoo), así que acumula ≈+2.9 % en un mes (calculado; Trading Economics reporta +3.27 %). Factores asociados: rendimientos cortos en máximos locales (bono a 2 años ≈4.86 %); expectativa de que la Fed suba tasas (≈91-92 % de probabilidad de +25 pb en la reunión de diciembre, decisión el 9 dic.; no se pudo verificar CME FedWatch directamente); datos laborales y manufactureros firmes citados por Trading Economics; presión sobre otras divisas: EUR/USD ≈1.0812 (mínimo reciente), GBP/USD por debajo de 1.3000 por primera vez desde abril de 2025 y USD/JPY entre 160 y 161.",
+    "datos": [
+      {"concepto": "Apertura (ayer 2-dic)", "valor": "No disponible (se probó Yahoo, Trading Economics, Investing)"},
+      {"concepto": "Apertura (hoy)", "valor": "No disponible"},
+      {"concepto": "Máximo (ayer 2-dic)", "valor": "≈105.00 (Saxo; sin hora ni segunda fuente)"},
+      {"concepto": "Máximo (hoy)", "valor": "No disponible"},
+      {"concepto": "Mínimo (ayer 2-dic)", "valor": "No disponible"},
+      {"concepto": "Mínimo (hoy)", "valor": "No disponible"},
+      {"concepto": "Cierre ayer 2-dic", "valor": "104.84 (ATFX), +0.11 %; cierre previo ≈104.73 (calculado)"},
+      {"concepto": "Actual hoy (7:00 a. m. ET / 6:00 a. m. CDMX)", "valor": "≈104.85 (Trading Economics, índice) / ≈104.89 (Trading Economics, página de divisa); variación +0.01 % a +0.05 % (las lecturas difieren por la hora de consulta)"}
+    ]
+  },
+  "noticias": {
+    "ayer": "ADP de noviembre: +76 mil empleos privados vs. 80 mil esperados; octubre se revisó a la baja (de 86 mil a 67 mil). Las fuentes lo leen como un dato que cambia poco la expectativa de la Fed. Rendimientos del Tesoro: 2 años ≈4.86 % y 10 años ≈5.06 % (ATFX/Saxo; FRED al 1 dic.: 4.84 % y 5.06 %, con un día de retraso). Renta variable: Dow +0.6 % (séptima alza seguida); S&P 500 casi plano (-0.04 %, ≈7,401); Nasdaq Composite -0.45 % (≈24,689); Nasdaq-100 ≈-0.6 %. Nvidia cayó ≈3 % por el escrutinio del Congreso sobre sus exportaciones de chips a China. El Dow cerró en ≈51,257 (ATFX) o ≈51,316 (Trading Economics): las fuentes discrepan. Materias primas: Brent ≈$91-96 y oro ≈$3,660; las fuentes difieren en el nivel exacto; se reportaron incidentes cerca del Estrecho de Ormuz. Después del cierre: Salesforce cayó más de 10 % tras dar una guía del 4T inferior al consenso, pese a superar estimaciones del 3T (ingresos $11.63 mil millones, +13 % anual).",
+    "hoy": "Hasta las 7:00 a. m. ET: futuros en premercado débiles, con lecturas distintas según fuente y hora: Nasdaq-100 entre -0.2 % y -0.7 % (Yahoo ≈-0.6 %, ic.com ≈-0.4 %, Trading Economics ≈-0.7 % en su última actualización tras estar +0.2 % antes). Rendimiento a 10 años ≈5.06-5.085 % (Yahoo: 5.08 %, +0.02). Hay reportes de que el secretario del Tesoro Bessent se reúne con el ministro de Finanzas japonés Katayama sobre la situación del yen (USD/JPY ≈160-161); hora no confirmada. Nvidia: Jensen Huang testifica ante el Comité Bancario del Senado a las 10:00 a. m. ET (9:00 a. m. CDMX); en su declaración preparada dice que Nvidia no vendió chips a clientes que los desviaron a China y se compromete a frenar el contrabando (Yahoo)."
+  },
+  "eventos_usd": [
+    {"bloque": "Ayer", "hora": "mié 2-dic, hora no verificada", "evento": "ADP empleo privado (nov)", "impacto": "Medio (clasificación propia)", "anterior": "67 mil (revisado desde 86 mil)", "pronostico": "80 mil", "real": "76 mil. Reacción observada: DXY +0.11 % y 10 años casi sin cambio; Nasdaq-100 ≈-0.6 % por razones que las fuentes ligan a Nvidia y rotación sectorial (asociación, no causalidad)."},
+    {"bloque": "Hoy", "hora": "Hasta las 7:00 a. m. ET", "evento": "Ninguno confirmado antes de las 7:00 a. m. ET. Challenger (despidos de nov.) figura para hoy (Yahoo) sin hora ni resultado verificados", "impacto": "n/a", "anterior": "-", "pronostico": "-", "real": "-"},
+    {"bloque": "Pendiente", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Solicitudes iniciales de desempleo (sem. al 28 nov.)", "impacto": "Alto (FinanceCalendar)", "anterior": "189 mil", "pronostico": "≈195-196 mil", "real": "Pendiente"},
+    {"bloque": "Pendiente", "hora": "8:45 a. m. CDMX (9:45 a. m. ET)", "evento": "PMI de servicios S&P Global EE. UU. (final, nov.)", "impacto": "Medio (clasificación propia; 2 estrellas en ATFX)", "anterior": "No disponible", "pronostico": "No disponible", "real": "Pendiente"},
+    {"bloque": "Pendiente", "hora": "9:00 a. m. CDMX (10:00 a. m. ET)", "evento": "ISM de servicios (nov.)", "impacto": "Alto (clasificación propia; ATFX le da 2 estrellas)", "anterior": "54.5 (subíndice de precios previo: 73.0)", "pronostico": "54.7", "real": "Pendiente"},
+    {"bloque": "Pendiente", "hora": "9:00 a. m. CDMX (10:00 a. m. ET)", "evento": "Órdenes de fábrica (oct.)", "impacto": "Medio (clasificación propia)", "anterior": "+1.8 %", "pronostico": "No disponible", "real": "Pendiente"}
+  ],
+  "nota_eventos": "Trading Economics, Investing y MarketWatch no cargaron el calendario (bloqueado o vacío) y ForexFactory no se pudo abrir. La tabla sale de FinanceCalendar, Yahoo, premarketdaily, Saxo, ATFX y Newsquawk. Donde la fuente no rotula el color, el reporte escribe clasificación propia. Fed y discursos: no se encontraron discursos de la Fed para hoy (Newsquawk y premarketdaily no listan ninguno). Mañana viernes 4 dic. a las 7:30 a. m. CDMX (8:30 a. m. ET): nóminas no agrícolas de noviembre (consenso ≈90 mil, anterior 165 mil; desempleo esperado ≈4.1 %), un evento alto que puede mover posicionamiento hoy.",
+  "nasdaq": {
+    "texto": "Ayer el Nasdaq-100 cayó ≈0.6 % mientras el dólar y los rendimientos largos estaban en máximos: una asociación consistente con presión sobre tecnología, aunque las fuentes atribuyen la caída sobre todo a factores propios del sector. Hoy en premercado, los futuros del Nasdaq-100 están entre -0.2 % y -0.7 % (según fuente y hora) con el DXY casi plano y el 10 años en ≈5.06-5.085 %: el dólar no es el motor de hoy; lo son Nvidia y la caída de Salesforce tras resultados (aunque Salesforce no forma parte del Nasdaq-100, puede contagiar el ánimo hacia software e IA).",
+    "puntos": [
+      "Coincidencia con dólar y tasas: DXY +0.11 % (≈104.84), 10 años ≈5.06 % (máximos locales) y Fed con alza casi descontada. Con tasas así de altas, el Nasdaq-100 ya acumulaba ≈4.8 % de caída en un mes (Trading Economics, índice US Tech 100).",
+      "Relación poco clara: el movimiento de ayer se explica en las notas por Nvidia (≈3 %, escrutinio del Congreso por exportaciones a China) y rotación de tecnología hacia salud y financieras (Dow +0.6 % mientras el Nasdaq caía). Con esos datos no se puede separar cuánto pesó el dólar.",
+      "Índice de referencia: US Tech 100 ≈27,069 a las 7:00 a. m. ET (-0.57 %, -156 puntos). Es un índice/CFD de Trading Economics, no un precio de liquidación del MNQ.",
+      "Otro dato: el Nasdaq Composite cerró ayer en ≈24,689 (-0.45 %)."
+    ]
+  },
+  "niveles": [
+    {"concepto": "Contrato analizado", "valor": "MNQZ6 (vencimiento dic. 2026). Contrato vigente por calendario; no se verificó volumen ni la fecha de roll (habitualmente unos días antes del 3.er viernes, 18 dic.)"},
+    {"concepto": "Sesión usada para ayer", "valor": "Sesión regular de EE. UU. del mié 2 dic. para el cambio porcentual; los niveles OHLC de Globex de 24 horas no están disponibles"},
+    {"concepto": "Apertura ayer", "valor": "No disponible (se probó Yahoo, CME, Barchart)"},
+    {"concepto": "Máximo ayer", "valor": "No disponible"},
+    {"concepto": "Mínimo ayer", "valor": "No disponible"},
+    {"concepto": "Cierre ayer", "valor": "≈27,225 (calculado: nivel actual + caída del día; de un índice, no del futuro). ATFX menciona ≈27,359 en un gráfico de otra hora"},
+    {"concepto": "Precio actual 7:00 a. m. ET (6:00 a. m. CDMX)", "valor": "≈27,069 (Trading Economics, US Tech 100)"},
+    {"concepto": "Variación vs. cierre previo", "valor": "-0.57 % (-156.2 puntos) en el índice de Trading Economics; futuros: -0.2 % a -0.7 % según fuente (Yahoo ≈-0.6 %, ic.com ≈-0.4 %, premarketdaily ≈-0.2 %)"},
+    {"concepto": "Nota de calidad", "valor": "No se pudo verificar apertura, máximo, mínimo ni cierre del MNQ/NQ de ayer (Yahoo, CME, Barchart, Investing y Trading Economics no dieron datos). Los niveles son de un índice, no del futuro: contrastar con el gráfico del MNQZ6."}
+  ],
+  "escenarios": [
+    {"tipo": "Alcista", "texto": "Claims por encima de lo esperado y ISM suave que enfríen las expectativas de alza; testimonio de Huang sin sorpresas negativas; DXY retrocede de ≈105 y el 10 años baja de ≈5.08 %. Qué vigilar: que el MNQ recupere ≈27,225 (cierre previo calculado del índice)."},
+    {"tipo": "Bajista", "texto": "ISM fuerte (sobre 54.7) y claims bajos refuerzan la alza de tasas; DXY rompe 105 y el 10 años sube; titulares negativos de Nvidia/IA. Qué vigilar: que se pierda ≈27,069 y el tono de las acciones de chips."},
+    {"tipo": "Neutral", "texto": "Datos en línea con lo esperado; mercado espera nóminas del viernes; rango estrecho. Qué vigilar: volumen bajo antes de nóminas."}
+  ],
+  "agenda": [
+    {"hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Solicitudes de desempleo (pron. ≈195-196 mil; anterior 189 mil)"},
+    {"hora": "8:30 a. m. CDMX (9:30 a. m. ET)", "evento": "Apertura de acciones en Nueva York"},
+    {"hora": "8:45 a. m. CDMX (9:45 a. m. ET)", "evento": "PMI de servicios S&P Global (final)"},
+    {"hora": "9:00 a. m. CDMX (10:00 a. m. ET)", "evento": "ISM de servicios (pron. 54.7; anterior 54.5), órdenes de fábrica y testimonio de Jensen Huang en el Senado; coinciden en el mismo minuto, esperar volatilidad"},
+    {"hora": "Sin hora confirmada", "evento": "Reunión Bessent-Katayama (yen) y despidos de Challenger"},
+    {"hora": "Hoy", "evento": "Resultados: Veeva, Kroger, Dollar General, Ulta, DocuSign, Brown-Forman, RBC y TD; ninguno es de peso grande en el Nasdaq-100 según lo verificado"},
+    {"hora": "Vie 4-dic, 7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Nóminas no agrícolas de noviembre"}
+  ],
+  "conclusion": "Ayer el dólar subió hasta cerca de 105 y los rendimientos largos quedaron en ≈5.06 %, mientras el Nasdaq-100 cayó ≈0.6 % con Nvidia como principal lastre. Hoy el premercado abre a la baja (-0.2 % a -0.7 %) y la sesión se decide entre las 7:30 y las 9:00 a. m. CDMX: claims, ISM de servicios y el testimonio de Huang. Vigila 105.00 en el DXY, 5.08 % en el 10 años y ≈27,069 / ≈27,225 como referencias del índice, confirmadas contra tu propio gráfico del MNQ. Espera confirmación del precio antes de cualquier decisión; nada aquí es una señal. Datos no disponibles: OHLC del DXY (ayer y hoy) y del MNQ/NQ de ayer; ISM y PMI sin consenso verificado en una segunda fuente; calendario completo.",
+  "fuentes": [
+    {"titulo": "Trading Economics, DXY", "url": "https://tradingeconomics.com/united-states/currency"},
+    {"titulo": "Trading Economics, Nasdaq-100 / US Tech 100", "url": "https://tradingeconomics.com/united-states/stock-market"},
+    {"titulo": "FRED, rendimiento 10 años (DGS10)", "url": "https://fred.stlouisfed.org/series/DGS10"},
+    {"titulo": "FRED, rendimiento 2 años (DGS2)", "url": "https://fred.stlouisfed.org/series/DGS2"},
+    {"titulo": "Saxo, Market Quick Take 3 dic. 2026", "url": "https://www.home.saxo/content/articles/macro/market-quick-take---jensen-huang-senate-hearing-bessent-katayama-meeting-in-focus---3-december-2026-03122026"},
+    {"titulo": "ATFX, resumen diario 3 dic. 2026", "url": "https://www.atfxcapital.com/en/analysis/market-news/20261203-daily-market-highlight"},
+    {"titulo": "Yahoo Finance, Stock market today 3 dic.", "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"},
+    {"titulo": "Premarket Daily, 3 dic. 2026", "url": "https://premarketdaily.com/2026/12/03/will-jensen-huangs-senate-testimony-tighten-the-screws-on-chip-exports/"},
+    {"titulo": "IC.com, 3 dic. 2026", "url": "https://www.ic.com/blog/dow-extends-winning-streak-as-u-s-futures-retreat-3rd-december-2026-ic/"},
+    {"titulo": "FinanceCalendar, solicitudes de desempleo", "url": "https://www.financecalendar.com/event/us-initial-jobless-claims-december-3-2026/"},
+    {"titulo": "Newsquawk, calendario semanal", "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-calendar---29th-november-4th-december-2026"},
+    {"titulo": "Yahoo Finance, historial DXY (hasta 30 oct.)", "url": "https://finance.yahoo.com/quote/DX-Y.NYB/history/"}
+  ],
+  "aviso": "Reporte informativo; no constituye asesoría financiera.",
+  "mapa": {
+    "titulo": "DXY: niveles a vigilar",
+    "actualizado": "Precio de las 7:00 a. m. ET (6:00 a. m. CDMX)",
+    "precio": {"valor": 104.85, "etiqueta": "Ahora ≈104,85"},
+    "niveles": [
+      {"valor": 105.0, "etiqueta": "105,00 Máximo de ayer (Saxo)"},
+      {"valor": 104.89, "etiqueta": "104,89 Lectura de hoy (página de divisa)"},
+      {"valor": 104.84, "etiqueta": "104,84 Cierre de ayer"},
+      {"valor": 104.73, "etiqueta": "104,73 Cierre previo calculado"}
+    ],
+    "flechas": [
+      {"dir": "arriba", "hasta": 105.0, "texto": "Si el DXY rompe 105 (condición del escenario bajista del reporte)"}
+    ],
+    "nota": "Dibujo de niveles tomados del reporte; no es un pronóstico ni una señal. Las flechas muestran hacia dónde apuntan los niveles, no su probabilidad."
+  }
+}
