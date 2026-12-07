@@ -1,0 +1,105 @@
+{
+  "titulo": "Reporte DXY y MNQ - 2026-12-04",
+  "fecha": "2026-12-04",
+  "generado": "Viernes 4-dic-2026, 6:02 a. m. CDMX (7:02 a. m. ET). Hora de México = hora de NY menos 1 h.",
+  "resumen": "El dólar (DXY) cerró ayer en 105.05 (+0.20 %), su nivel más alto desde marzo de 2025, y hoy cotiza entre 105.17 y 105.25, con máximo anual en 105.26. Los futuros del Nasdaq-100 llegaron a caer entre 2.3 % y 2.6 % por una noticia sobre ingresos de OpenAI y recortaban a cerca de -1.8 %. El foco de hoy es el reporte de empleo (NFP) a las 7:30 a. m. CDMX.",
+  "dxy": {
+    "texto": "El DXY se fortaleció en ambos periodos: cerró ayer en 105.05 (+0.20 %), su nivel más alto desde marzo de 2025, y hoy a las 7:00 a. m. ET cotiza en 105.17–105.25 (+0.13 % a +0.2 %), con un máximo anual en 105.26. Las fuentes difieren: el máximo de ayer fue 105.10 (Reuters, vía The Library Estate y Newsquawk), mientras que una nota de Admirals citaba 104.97. Una nota de dollarindex.org indica que el DXY sube 1.1 % en la semana y va hacia su sexta semana alcista seguida (una sola fuente, aproximado). Factores asociados: Fed restrictiva (tasa 3.75–4.00 %; 91 % a 94 % de probabilidad de alza de 25 pb el 8–9 de diciembre y cerca de 5 % a una de 50 pb); datos fuertes de EE. UU. (solicitudes de desempleo en 181 mil, mínimo desde 1969, e ISM de servicios en 55.8); rendimientos altos (10 años cerca de 5.06 %, 2 años cerca de 4.85 %); yen débil (USD/JPY cerca de 161, con riesgo de intervención japonesa); aversión al riesgo por la caída de activos de IA y bitcoin (asociación observada, no causalidad demostrada); GBP/USD en mínimo de 2026 en 1.2922 y EUR/USD cerca de 1.0796.",
+    "datos": [
+      {"concepto": "Apertura (ayer 3-dic)", "valor": "No disponible (se probó Investing, Trading Economics, Yahoo). Cierre previo calculado ≈ 104.84"},
+      {"concepto": "Máximo (ayer 3-dic)", "valor": "105.10"},
+      {"concepto": "Mínimo (ayer 3-dic)", "valor": "104.82"},
+      {"concepto": "Cierre ayer 3-dic", "valor": "105.05 (+0.20 %)"},
+      {"concepto": "Apertura (hoy)", "valor": "No disponible (se probó Newsquawk, Trading Economics, Investing)"},
+      {"concepto": "Máximo (hoy)", "valor": "105.26"},
+      {"concepto": "Mínimo (hoy)", "valor": "105.04"},
+      {"concepto": "Actual hoy (7:00 a. m. ET)", "valor": "105.17–105.25 según fuente (+0.13 % a +0.2 % vs. cierre de 105.04–105.05)"}
+    ]
+  },
+  "noticias": {
+    "ayer": "Solicitudes iniciales de desempleo: 181 mil en la semana al 28-nov (previo 191 mil), el nivel más bajo desde mayo de 1969; reclamos continuos 1.73 millones. ISM de servicios: 55.8 (consenso 54.5–54.6); subíndice de empleo 48.9 y de precios pagados 68.5. Despidos anunciados (Challenger) de noviembre: 75,321. Rendimientos al cierre: 10 años 5.059 % (-1.7 pb) según The Weekend Spread, aunque Globicus lo da en 5.08 % sin cambio; 2 años 4.852 %; 30 años 5.403 %. La reunión del FOMC es el 8–9 de diciembre; alza de 25 pb prácticamente descontada; un poll de Reuters a 93 economistas coincidía en un alza a 4.00–4.25 %.",
+    "hoy": "Hasta las 7:00 a. m. ET: un reporte del Wall Street Journal indica que OpenAI cerró noviembre con ingresos anualizados de unos 50 mil millones de dólares, cerca de 20 % por debajo de su meta interna. Las acciones de chips de IA caían en el premercado: AMD -6.4 %, Micron -4.6 %, Nvidia -4.3 % y Broadcom -4.3 % (CNBC, vía Kotak Neo). Asia: Kospi -4.8 % a -5 %, Nikkei -2.7 %; bitcoin cerca de 50–52 mil dólares; oro cerca de 3,640 dólares. Rendimiento a 10 años en 5.06 % (Newsquawk) / 5.064 % (Investing). Trump afirmó que el presidente de la Fed, Warsh, le dijo que las cifras de empleo se proyectan sobre cosas que no han ocurrido (Newsquawk); ruido político, sin efecto medido. No hay discursos de la Fed ni resultados corporativos relevantes listados para hoy."
+  },
+  "eventos_usd": [
+    {"bloque": "Ayer", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Solicitudes iniciales de desempleo", "impacto": "Medio (clasificación propia)", "anterior": "191 mil", "pronostico": "No disponible", "real": "181 mil. Reacción observada: datos fuertes junto a un DXY +0.20 %; no se distingue el efecto aislado."},
+    {"bloque": "Ayer", "hora": "9:00 a. m. CDMX (10:00 a. m. ET)", "evento": "ISM de servicios, noviembre", "impacto": "Alto (clasificación propia)", "anterior": "No disponible", "pronostico": "54.5–54.6", "real": "55.8. Reacción observada: dato por encima del consenso; DXY cerró alto y el Nasdaq subió en la sesión."},
+    {"bloque": "Hoy", "hora": "Antes de las 7:00 a. m. ET", "evento": "Ninguno de impacto medio o alto antes de las 7:00 a. m. ET", "impacto": "-", "anterior": "-", "pronostico": "-", "real": "-"},
+    {"bloque": "Pendiente", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Nóminas no agrícolas (NFP), noviembre", "impacto": "Alto", "anterior": "165 mil", "pronostico": "80–93 mil según fuente (92 mil en FXNX/ForexFactory)", "real": "Pendiente"},
+    {"bloque": "Pendiente", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Tasa de desempleo", "impacto": "Alto", "anterior": "4.1 %", "pronostico": "4.1 %", "real": "Pendiente"},
+    {"bloque": "Pendiente", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Salario por hora promedio m/m", "impacto": "Alto", "anterior": "0.4 %", "pronostico": "0.3 % (y/y: previo 3.1 %, pronóstico 3.0 %)", "real": "Pendiente"},
+    {"bloque": "Pendiente", "hora": "9:00 a. m. CDMX (10:00 a. m. ET)", "evento": "Sentimiento del consumidor U. Michigan, preliminar dic", "impacto": "Medio", "anterior": "51.0", "pronostico": "53.4", "real": "Pendiente"},
+    {"bloque": "Pendiente", "hora": "9:00 a. m. CDMX (10:00 a. m. ET)", "evento": "Expectativas de inflación U. Michigan, preliminar", "impacto": "Medio", "anterior": "4.3 %", "pronostico": "No disponible (se probó FXNX, Newsquawk, Library Estate)", "real": "Pendiente"}
+  ],
+  "nota_eventos": "Calendario de ForexFactory (vía FXNX) para hoy; los eventos de ayer no traían rótulo de impacto en las fuentes consultadas, así que se clasificaron con el criterio habitual. Los pronósticos de NFP varían entre fuentes: 80 mil (Unusual Whales), 86 mil (CNBC), 90 mil (Admirals), 92 mil (FXNX) y 93 mil (Yahoo); la comparación correcta es contra el consenso que muestre tu terminal. No hay discursos de la Fed ni subastas de bonos ni resultados corporativos de peso listados para hoy. Próximo evento mayor: decisión del FOMC el miércoles 9-dic, 1:00 p. m. CDMX (2:00 p. m. ET).",
+  "nasdaq": {
+    "texto": "Ayer el Nasdaq subió pese a un dólar fuerte y rendimientos altos, y hoy el MNQ cae con el dólar al alza; la relación con el DXY no fue clara en ninguno de los dos periodos, y el factor dominante parece ser el sentimiento hacia la IA.",
+    "puntos": [
+      "Ayer: el Nasdaq-100 (vía QQQ) subió 0.89 % y el Nasdaq Composite entre 0.34 % y 0.51 % según la fuente. Los chips lideraron la recuperación tras una caída temprana por una advertencia sobre criptografía poscuántica, y la ciberseguridad se disparó. Dólar +0.20 % y rendimiento a 10 años casi sin cambio: ni uno ni otro frenó al índice. Relación no clara.",
+      "Hoy: los futuros del Nasdaq-100 llegaron a caer entre 2.3 % y 2.6 % durante la madrugada y recortaban a cerca de -1.8 % entre 5:45 y 6:00 a. m. ET. La caída coincide con la noticia de OpenAI y la venta de semiconductores; el DXY subió al mismo tiempo (0.13 %–0.2 %), pero el movimiento del índice es mucho mayor que el del dólar, así que no se atribuye a este.",
+      "Rendimientos: el 10 años en 5.06 % es un nivel alto que suele pesar sobre las acciones de crecimiento, pero hoy no cambió de forma relevante; no hay evidencia de que haya empujado la caída.",
+      "Riesgo de la sesión: un NFP fuerte podría subir las apuestas de alza de la Fed (hay un 5 % asignado a 50 pb) y sumar presión por el lado del dólar y los rendimientos; es un escenario, no una conclusión."
+    ]
+  },
+  "niveles": [
+    {"concepto": "Contrato analizado", "valor": "MNQZ6 / NQZ6 (diciembre 2026), contrato continuo vigente según Yahoo Finance; vencimiento 18-dic y roll habitual una semana antes, sin verificar la fecha exacta. Las cotizaciones del NQ valen en puntos para el MNQ."},
+    {"concepto": "Nota de sesión", "valor": "Los OHLC de ayer vienen de la sesión regular (9:30 a. m.–4:00 p. m. ET) según Day Trader Report; los datos de la sesión Globex de 24 horas no están disponibles."},
+    {"concepto": "Apertura jue 3-dic (sesión regular)", "valor": "27,301 (Day Trader Report)"},
+    {"concepto": "Máximo jue 3-dic", "valor": "≈ 27,793 (alrededor de la 1:00 p. m. ET)"},
+    {"concepto": "Mínimo jue 3-dic", "valor": "No disponible (se probó Day Trader Report, Yahoo Finance, Investing). Solo hay el mínimo nocturno previo a la apertura: 27,012"},
+    {"concepto": "Cierre jue 3-dic (sesión regular)", "valor": "27,653.25 (Globex 24 h: No disponible)"},
+    {"concepto": "Jue 8:12 p. m. ET", "valor": "27,696.50 (+0.14 %) (Trading and Investment News)"},
+    {"concepto": "Mínimo premercado hoy", "valor": "≈ 26,948 (-2.55 % vs. cierre) (Investing.com; sello de hora ambiguo: 1:00 a. m. ET en el texto, 5:03 a. m. ET en la página)"},
+    {"concepto": "Actual, 5:45–6:00 a. m. ET", "valor": "≈ 27,155 (calculado, -1.8 %) (Newsquawk y CNBC); el nivel exacto a las 7:00 a. m. ET no está disponible"},
+    {"concepto": "Retrocesos de Fibonacci (Day Trader Report)", "valor": "Del máximo del 6-oct en 31,616 al mínimo del 20-nov en 24,976: 38.2 % en 27,513; 50 % en 28,296; 23.6 % en 26,544. El precio actual cotiza entre el 38.2 % y el 23.6 %."},
+    {"concepto": "Discrepancias en cierres del jueves", "valor": "S&P 500 7,405.98 (+0.06 %, NBC Palm Springs) frente a 7,411.87 (+0.14 %, The Weekend Spread); Nasdaq Composite 24,773.02 frente a 24,814.28; Dow 51,156.87 frente a 51,120.92. No se pudo abrir el cierre oficial, por eso se muestran ambos."}
+  ],
+  "escenarios": [
+    {"tipo": "Alcista", "texto": "NFP debajo o en línea con el consenso, que según ING solo provocaría una corrección contenida y breve del dólar; rendimientos a la baja y recuperación de los semiconductores. Un cierre recurrente sobre 27,513 (38.2 %) sería la confirmación que se vigila antes de considerar sesgo alcista."},
+    {"tipo": "Bajista", "texto": "NFP y salarios por encima del consenso, con más apuestas de alza de la Fed, DXY por encima de 105.26 y rendimientos al alza, sumado a nueva presión sobre Nvidia, AMD y Micron. En ese caso, el mínimo premercado (≈ 26,948) y luego 26,544 serían las referencias."},
+    {"tipo": "Neutral", "texto": "Cifra en línea, dólar sin cambios y consolidación entre 27,012 y 27,513 mientras el mercado espera el FOMC de la próxima semana."},
+    {"tipo": "Neutral", "texto": "Factores que cambiarían el panorama: una intervención japonesa sobre el yen (USD/JPY ≈ 161), nuevas noticias sobre ingresos de OpenAI o sobre la demanda de IA, y la revisión de las nóminas previas."}
+  ],
+  "agenda": [
+    {"hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "NFP, tasa de desempleo y salario por hora promedio"},
+    {"hora": "8:30 a. m. CDMX (9:30 a. m. ET)", "evento": "Apertura de la sesión regular de Nueva York"},
+    {"hora": "9:00 a. m. CDMX (10:00 a. m. ET)", "evento": "Sentimiento U. Michigan y expectativas de inflación, preliminares"},
+    {"hora": "Mié 9-dic, 1:00 p. m. CDMX (2:00 p. m. ET)", "evento": "Decisión del FOMC"}
+  ],
+  "conclusion": "El dólar está en máximos de 21 meses (≈ 105.2) y el MNQ amanece cerca de 1.8 % por debajo del cierre del jueves (27,653.25), golpeado por la noticia de OpenAI más que por el dólar. Antes de la apertura, vigila el NFP de las 7:30 a. m. CDMX (8:30 a. m. ET) y la reacción del DXY frente a 105.26 y de los rendimientos a 10 años frente a 5.06 %. En el MNQ, mira 27,012 y 27,513 como referencias de rango y 26,544 si el precio se extiende hacia abajo. No hay señal de compra o venta sin confirmación del precio; el panorama puede cambiar en minutos con el dato.",
+  "fuentes": [
+    {"titulo": "Yahoo Finance: Stock market today, Dec 4", "url": "https://sg.finance.yahoo.com/news/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"},
+    {"titulo": "Premarket Daily: OpenAI revenue miss drags Nasdaq futures", "url": "https://premarketdaily.com/2026/12/04/openai-revenue-miss-drags-nasdaq-futures-down-2-6-while-jobs-data-looms/"},
+    {"titulo": "Trading and Investment News: Nasdaq futures slide", "url": "https://www.tradingandinvestmentnews.co.uk/nasdaq-futures-slide-2-6-payrolls/"},
+    {"titulo": "Kotak Neo (CNBC): Nasdaq futures fall 1.8%", "url": "https://www.kotakneo.com/news/global-markets/nasdaq-futures-fall-1-8-as-openai-revenue-concerns-trigger-ai-stock-sell-off-ahead-of-us-jobs-data/"},
+    {"titulo": "MC Markets: S&P futures slip before payrolls", "url": "https://www.mcmarkets.com/en/insights/sp-futures-slip-before-payrolls"},
+    {"titulo": "Newsquawk: DXY at a fresh YTD high ahead of NFP", "url": "https://www.newsquawk.com/headlines/market-analysis-dxy-at-a-fresh-ytd-high-ahead-of-nfp-aud-lags-amid-ai-led-risk-aversion-gbpusd-prints-a-fresh-2026-low"},
+    {"titulo": "Newsquawk: Daily US Opening News, 4 dic 2026", "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---4th-december-2026"},
+    {"titulo": "FinScans: US dollar holds 21-month high", "url": "https://finscans.com/news/2026/12/04/us-dollar-holds-21-month-high-above-10500-ahead-of-november"},
+    {"titulo": "Dollarindex.org: dólar en máximo de 21 meses", "url": "https://dollarindex.org/2026/12/04/us-dollar-hits-21-month-high-as-yen-breaches-160-intervention-zone/"},
+    {"titulo": "The Library Estate: Forex day open briefing", "url": "https://thelibraryestate.com/forex-day-open-briefing-dollar-holds-above-105-ahead-of-us-payrolls-test-dec-4-2026/"},
+    {"titulo": "Trading Economics: US dollar", "url": "https://tradingeconomics.com/united-states/currency"},
+    {"titulo": "Admirals: DXY cerca de 105", "url": "https://admiralmarkets.com/analytics/traders-blog/dollar-index-near-105-highest-since-march-2025"},
+    {"titulo": "Unusual Whales: preview del reporte de empleo", "url": "https://unusualwhales.com/news/november-jobs-report-preview-fed-hike-odds-2026-12-03"},
+    {"titulo": "FXNX: calendario económico 4-dic-2026", "url": "https://fxnx.com/en/blog/economic-calendar-friday-4-december-2026-cad-employment"},
+    {"titulo": "The Weekend Spread: The Close, 3-dic-2026", "url": "https://theweekendspread.substack.com/p/the-close-thursday-december-3-2026"},
+    {"titulo": "NBC Palm Springs: cierre de Wall Street, 3-dic", "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/12/03/wall-street-closes-mixed-as-dow-falls-100-points-nasdaq-gains"},
+    {"titulo": "Day Trader Report: NQ Tape, 3-dic", "url": "https://daytraderreport.substack.com/p/nq-tape-december-3-the-nasdaq-clears"}
+  ],
+  "aviso": "Reporte informativo; no constituye asesoría financiera.",
+  "mapa": {
+    "titulo": "DXY: niveles a vigilar",
+    "actualizado": "Precio de las 7:00 a. m. ET (6:00 a. m. CDMX)",
+    "precio": {"valor": 105.2, "etiqueta": "Ahora ≈105,2"},
+    "niveles": [
+      {"valor": 105.26, "etiqueta": "105,26 Máximo de hoy / anual"},
+      {"valor": 105.1, "etiqueta": "105,10 Máximo de ayer"},
+      {"valor": 105.05, "etiqueta": "105,05 Cierre de ayer"},
+      {"valor": 105.04, "etiqueta": "105,04 Mínimo de hoy"},
+      {"valor": 104.82, "etiqueta": "104,82 Mínimo de ayer"}
+    ],
+    "flechas": [
+      {"dir": "arriba", "hasta": 105.26, "texto": "Si el DXY supera 105,26 (condición del escenario bajista del reporte)"}
+    ],
+    "nota": "Dibujo de niveles tomados del reporte; no es un pronóstico ni una señal. Las flechas muestran hacia dónde apuntan los niveles, no su probabilidad."
+  }
+}
