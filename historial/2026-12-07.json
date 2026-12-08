@@ -1,0 +1,111 @@
+{
+ "titulo": "Reporte DXY y MNQ - 2026-12-07",
+ "fecha": "2026-12-07",
+ "generado": "Lunes 7-dic-2026, consulta alrededor de las 6:00 a. m. CDMX (7:00 a. m. ET). Hoy CDMX va 1 hora detrás de Nueva York.",
+ "resumen": "El MNQ llega a la apertura bajo presión: 26,802.50 (-0.50%) a las 5:13 a. m. CDMX (6:13 a. m. ET), tras caer 2.6% el viernes. El DXY está casi plano, cerca de 105, a dos días de la Fed.",
+ "dxy": {
+  "texto": "El dólar se debilitó levemente el viernes y esta mañana se mantiene sin dirección clara cerca de 105. Como ayer fue domingo, el viernes 4 se usa como última sesión completa; no hay cotización verificada exactamente a las 7:00 a. m. ET. Viernes: marcó máximo de 21 meses antes de las nóminas y retrocedió tras el dato débil; aun así ganó cerca de 1% en la semana. Hoy: el mercado espera un alza de la Fed el miércoles, lo que sostiene al dólar; lo frenan el tono restrictivo del BCE y el riesgo de intervención en el yen (160.75). El euro cotizaba cerca de 1.0824 en la madrugada y una fuente marcaba el DXY en -0.16% a las 4:00 a. m. CDMX (5:00 a. m. ET).",
+  "datos": [
+   {"concepto": "Apertura (viernes 4)", "valor": "No disponible"},
+   {"concepto": "Máximo (viernes 4)", "valor": "105.16 (otra fuente: 105.30)"},
+   {"concepto": "Mínimo (viernes 4)", "valor": "104.65 (una sola fuente)"},
+   {"concepto": "Cierre (viernes 4)", "valor": "104.86, -0.22% (otras: 104.82 a 104.94)"},
+   {"concepto": "Cierre del jueves 3 (calculado)", "valor": "Cerca de 105.09"},
+   {"concepto": "Domingo 6 (ayer)", "valor": "No disponible"},
+   {"concepto": "Apertura, máximo y mínimo (hoy)", "valor": "No disponible"},
+   {"concepto": "Actual hoy, premercado", "valor": "104.95 a 105.03"}
+  ]
+ },
+ "noticias": {
+  "ayer": "Domingo 6: sin datos de EE. UU. Empezó la negociación de acciones de 23 horas y las dudas sobre la IA y la ciberseguridad pesaron sobre el sentimiento durante el fin de semana. Viernes 4 (última sesión completa): el empleo salió débil, con nóminas negativas y bonos al alza; el 2 años cerró cerca de 4.79%-4.80% y el 10 años cerca de 5.01% (bajas de 6 a 8 pb). Probabilidad de CME al viernes: 94.6% para +25 pb y 5.4% para +50 pb. Nvidia cayó cerca de 7.8% tras retrasar su informe trimestral y reportar debilidades de control interno; Oracle cayó 9.4% entre dudas sobre ingresos de OpenAI.",
+  "hoy": "Hasta las 6:00 a. m. CDMX (7:00 a. m. ET): el mercado sigue esperando un alza de 25 puntos base el miércoles, a 4.00%-4.25%. Rendimientos: 2 años 4.808% y 10 años 5.038%, casi sin cambio. Nvidia bajaba más de 3% en premercado tras un ataque a un centro de datos surcoreano que explotó un controlador de sus GPU. Brent en 92.58 USD, +1.04%. Sin discursos de la Fed por el periodo de silencio previo a la reunión."
+ },
+ "eventos_usd": [
+  {"bloque": "Ayer", "hora": "Vie 4, 7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Nóminas no agrícolas, noviembre", "impacto": "Alto", "anterior": "+144 mil (revisado)", "pronostico": "+86 a +90 mil", "real": "-6 mil. Asociación observada: el DXY y los rendimientos retrocedieron; los futuros del S&P 500 subieron al principio y el Nasdaq terminó con fuerte caída. Sin reacción minuto a minuto del MNQ."},
+  {"bloque": "Ayer", "hora": "Vie 4, 7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Tasa de desempleo", "impacto": "Alto", "anterior": "4.1%", "pronostico": "No disponible", "real": "4.0%"},
+  {"bloque": "Ayer", "hora": "Vie 4, 7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Salario por hora, mensual / anual", "impacto": "Alto", "anterior": "No disponible", "pronostico": "0.3% / 3.0%", "real": "0.2% / 3.0%"},
+  {"bloque": "Ayer", "hora": "Vie 4, 9:00 a. m. CDMX (10:00 a. m. ET)", "evento": "Confianza de Michigan, preliminar", "impacto": "Medio", "anterior": "51.0", "pronostico": "53.0", "real": "55.7. Las expectativas de inflación a 1 año bajaron a 3.5% desde 4.3%; sin reacción aislada disponible."},
+  {"bloque": "Hoy", "hora": "Hasta las 6:00 a. m. CDMX (7:00 a. m. ET)", "evento": "Ninguno de impacto medio o alto publicado", "impacto": "-", "anterior": "-", "pronostico": "-", "real": "-"},
+  {"bloque": "Pendiente", "hora": "10:00 a. m. CDMX (11:00 a. m. ET)", "evento": "Expectativas de inflación, Fed de Nueva York", "impacto": "Medio", "anterior": "3.9%", "pronostico": "No disponible", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "12:00 p. m. CDMX (1:00 p. m. ET)", "evento": "Subasta a 3 años, 58 mil millones USD", "impacto": "Medio", "anterior": "4.627%", "pronostico": "No aplica", "real": "Pendiente"}
+ ],
+ "nota_eventos": "La importancia es clasificación propia; no se pudieron leer los colores de ForexFactory ni de Investing. El bloque Ayer muestra los datos del viernes 4, porque el domingo 6 no hubo eventos USD de impacto medio o alto. El crédito al consumidor, 2:00 p. m. CDMX (3:00 p. m. ET), se considera de impacto bajo.",
+ "nasdaq": {
+  "texto": "La relación habitual no funcionó el viernes: dólar y rendimientos bajaron, y aun así el Nasdaq-100 cayó 2.59%, a 26,895.39.",
+  "puntos": [
+   "La caída coincidió con ventas concentradas en IA y chips. En el S&P 500 hubo más acciones al alza que a la baja.",
+   "El VIX subió 17.4%, a 21.67.",
+   "El futuro NQ ya caía cerca de 2.1% antes del dato de empleo (4:05 a. m. CDMX, 5:05 a. m. ET). La debilidad era previa a las nóminas.",
+   "Hoy el DXY casi no se mueve y los rendimientos están planos. La baja del MNQ se asocia más con Nvidia y la IA que con el dólar."
+  ]
+ },
+ "niveles": [
+  {"concepto": "Último dato verificable (hoy 5:13 a. m. CDMX, 6:13 a. m. ET, hora aproximada)", "valor": "26,802.50, -135.25 puntos (-0.50%) contra el cierre del viernes"},
+  {"concepto": "Contrato y sesión", "valor": "MNQZ6 (diciembre, vence el 18). El roll a marzo suele darse la semana del 14; no se verificó volumen por contrato. Precios del NQ, mismo nivel en puntos que el MNQ. Sesión CME Globex."},
+  {"concepto": "Apertura vie 4", "valor": "No disponible"},
+  {"concepto": "Máximo vie 4", "valor": "No disponible el de sesión completa; 27,737.00 hasta las 5:05 a. m. ET"},
+  {"concepto": "Mínimo vie 4", "valor": "No disponible el de sesión completa; 26,931.25 hasta las 5:05 a. m. ET"},
+  {"concepto": "Cierre vie 4", "valor": "26,937.75 (calculado; coincide con 26,938 publicado)"},
+  {"concepto": "Cierre del jueves 3", "valor": "27,656.50"},
+  {"concepto": "Domingo 5:57 p. m. CDMX (6:57 p. m. ET)", "valor": "27,093.50, +0.58%; rango 26,858.50 a 27,120.00 (fuente secundaria, baja confianza: confírmalo en tu gráfica)"},
+  {"concepto": "Domingo 6:47 p. m. CDMX (7:47 p. m. ET)", "valor": "-0.2% (otra fuente, contradice la anterior)"},
+  {"concepto": "Hoy 4:25 a. m. CDMX (5:25 a. m. ET)", "valor": "-90 puntos, -0.33% (cerca de 26,848, calculado)"}
+ ],
+ "escenarios": [
+  {"tipo": "Alcista", "texto": "Condición a confirmar con precio: recuperar y sostener 26,938. Zonas a vigilar: 27,120 y luego 27,656 a 27,737. Lo apoyaría: rebote de chips y rendimientos a la baja."},
+  {"tipo": "Bajista", "texto": "Condición a confirmar con precio: aceptación por debajo de 26,800. Zona a vigilar: 26,500 (nivel redondo, sin historial verificado). Lo apoyaría: más noticias negativas de Nvidia o IA y una subasta débil."},
+  {"tipo": "Neutral", "texto": "Condición a confirmar con precio: rotación entre 26,800 y 27,120, con 26,938 como pivote. Lo apoyaría: la espera de la Fed y del CPI. Factores que pueden cambiar el panorama: ciberseguridad y Nvidia, titulares sobre Irán y petróleo, y movimientos bruscos del 10 años."}
+ ],
+ "agenda": [
+  {"hora": "8:30 a. m. CDMX (9:30 a. m. ET)", "evento": "Apertura"},
+  {"hora": "10:00 a. m. CDMX (11:00 a. m. ET)", "evento": "Expectativas de inflación de la Fed de Nueva York"},
+  {"hora": "12:00 p. m. CDMX (1:00 p. m. ET)", "evento": "Subasta a 3 años"},
+  {"hora": "Tras el cierre", "evento": "Resultados de Toll Brothers; no se identificaron resultados de peso del Nasdaq-100 hoy"},
+  {"hora": "Mar 8, 12:00 p. m. CDMX (1:00 p. m. ET)", "evento": "Subasta a 10 años"},
+  {"hora": "Mié 9, 1:00 p. m. CDMX (2:00 p. m. ET)", "evento": "Decisión y proyecciones de la Fed; conferencia de Warsh a la 1:30 p. m. CDMX (2:30 p. m. ET). Broadcom y Adobe reportan al cierre; vence el plazo del informe de Nvidia"},
+  {"hora": "Jue 10, 7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "CPI de noviembre y solicitudes de desempleo"}
+ ],
+ "conclusion": "El viernes mandó la venta de tecnología, no el dólar. Hoy vigila 26,938 como pivote, 26,800 abajo y 27,120 arriba, además de Nvidia y la subasta de las 12:00 p. m. CDMX (1:00 p. m. ET). Espera confirmación del precio tras la apertura de las 8:30 a. m. CDMX; la cercanía de la Fed puede dar movimientos sin continuidad. Verifica los niveles en tu plataforma.",
+ "fuentes": [
+  {"titulo": "BLS: Employment Situation, noviembre", "url": "https://www.bls.gov/news.release/pdf/empsit.pdf"},
+  {"titulo": "Reuters vía WHTC: futuros del lunes", "url": "https://whtc.com/2026/12/07/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet/"},
+  {"titulo": "Reuters vía Freedom 96.9: dólar y la Fed", "url": "https://www.freedom969.com/business/dollar-stands-tall-as-traders-turn-to-the-fed"},
+  {"titulo": "Yahoo Finance: mercado en vivo del lunes", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html"},
+  {"titulo": "Yahoo Finance: mercado en vivo del viernes", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"},
+  {"titulo": "Saxo: Morning Brew", "url": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-7-2026-07122026"},
+  {"titulo": "The Library: cierre de divisas del viernes", "url": "https://thelibraryestate.com/forex-day-close-report-dollars-sixth-weekly-gain-survives-a-payrolls-shock-as-yen-closes-past-160-dec-4-2026/"},
+  {"titulo": "The Library: mañana de Londres", "url": "https://thelibraryestate.com/forex-london-morning-update-ecb-hawks-add-pressure-as-yen-intervention-watch-keeps-dollar-in-check-dec-7-2026/"},
+  {"titulo": "investingLive: cierre de América", "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-non-farm-payrolls-miss-estimates/"},
+  {"titulo": "FinancialJuice: cierre del viernes", "url": "https://features.financialjuice.com/2026/12/04/stocks-slide-as-technology-concerns-and-weak-us-payrolls-data-weigh-on-sentiment-us-market-wrap/"},
+  {"titulo": "The Weekend Spread: cierre", "url": "https://theweekendspread.substack.com/p/the-close-friday-december-4-2026"},
+  {"titulo": "Swingfolio: cierre", "url": "https://swingfolio.com/daily/us/2026-12-04/afternoon"},
+  {"titulo": "PremarketDaily", "url": "https://premarketdaily.com/2026/12/07/jobs-shock-nvidias-filing-crisis-and-a-fed-decision-collide-in-one-week/"},
+  {"titulo": "Orderflow Futures: NQ del viernes", "url": "https://orderflowfutures.com/en/sessions/nq/2026-12-04"},
+  {"titulo": "LiveIndex: futuros del domingo", "url": "https://liveindex.org/nasdaq-futures/"},
+  {"titulo": "SquawkNews: domingo", "url": "https://squawknews.com/news/1019414-nasdaq-futures-dip-0-2-s-and-p-500-futures-fall-0-1"},
+  {"titulo": "SquawkNews: sesión europea", "url": "https://squawknews.com/news/1020364-european-session-market-picture-s-and-p-500-0-06-nasdaq-100-0-23-eur-usd-0-2-wti-0-9-l"},
+  {"titulo": "Stocktwits: premercado", "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-as-investors-brace-for-fed-decision-msft-nvda-orcl-sofi-in-focus/cN5WWWKR9MP"},
+  {"titulo": "Morningbeat: rendimientos y subastas", "url": "https://morningbeat.net/article/finance/4699596/treasury-yields-hold-steady-ahead-of-fed-decision-and-119-billion-in-auctions"},
+  {"titulo": "FatTail: agenda semanal", "url": "https://fattail.ai/fattail-week-ahead-dec-7-11-2026/"},
+  {"titulo": "FatTail: reporte de empleo", "url": "https://fattail.ai/november-jobs-report-2026-payrolls-fall-6000/"},
+  {"titulo": "Louis Velazquez: Michigan", "url": "https://www.louisvelazquez.com/us-december-umich-prelim-consumer-sentiment-55-7-vs-53-0-expected/"},
+  {"titulo": "Finviz: calendario", "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-07"},
+  {"titulo": "Regards of Wall Street: semana", "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"},
+  {"titulo": "Stockdoz: DXY 2026", "url": "https://stockdoz.com/us-dollar-index/2026/"}
+ ],
+ "aviso": "Reporte informativo; no constituye asesoría financiera.",
+ "mapa": {
+  "titulo": "DXY: niveles a vigilar",
+  "actualizado": "Premercado de hoy; sin cotización exacta de las 7:00 a. m. ET",
+  "precio": {"valor": 105.0, "etiqueta": "Ahora ≈105"},
+  "niveles": [
+   {"valor": 105.16, "etiqueta": "105,16 Máximo del viernes"},
+   {"valor": 105.09, "etiqueta": "105,09 Cierre del jueves"},
+   {"valor": 105.03, "valor2": 104.95, "etiqueta": "104,95–105,03 Premercado"},
+   {"valor": 104.86, "etiqueta": "104,86 Cierre del viernes"},
+   {"valor": 104.65, "etiqueta": "104,65 Mínimo del viernes"}
+  ],
+  "flechas": [],
+  "nota": "Dibujo de niveles tomados del reporte; no es un pronóstico ni una señal. Las flechas muestran hacia dónde apuntan los niveles, no su probabilidad."
+ }
+}
