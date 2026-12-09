@@ -1,0 +1,110 @@
+{
+ "titulo": "Reporte DXY y MNQ - 2026-12-08",
+ "fecha": "2026-12-08",
+ "generado": "Martes 8-dic-2026, fuentes consultadas cerca de 6:00–6:20 a. m. CDMX (7:00–7:20 a. m. ET).",
+ "resumen": "El MNQ rebota en el premercado tras la caída del lunes. El DXY recupera parte de lo perdido. La Fed decide mañana.",
+ "dxy": {
+  "texto": "El dólar se debilitó ayer (cerca de -0.25%) y hoy se fortalece ligeramente. Factores asociados a la caída de ayer: ajuste de posiciones antes de la Fed; expectativas de inflación a un año de la Fed de Nueva York en 3.5% (antes 3.9%); apoyo al euro y riesgo de intervención en el yen (USD/JPY sobre 160); y crédito al consumo débil, publicado tarde en el día. No hay cotización verificada exactamente a las 6:00 a. m. CDMX (7:00 a. m. ET). Apertura, máximo y mínimo vienen de un solo agregador, cuyo corte diario puede no coincidir con 00:00–23:59 CDMX.",
+  "datos": [
+   {"concepto": "Apertura (lunes 7)", "valor": "104.95"},
+   {"concepto": "Máximo (lunes 7)", "valor": "105.06"},
+   {"concepto": "Mínimo (lunes 7)", "valor": "104.56"},
+   {"concepto": "Cierre (lunes 7)", "valor": "104.64 (otra lectura: 104.68)"},
+   {"concepto": "Apertura (hoy, parcial)", "valor": "104.65"},
+   {"concepto": "Máximo (hoy, parcial)", "valor": "104.92"},
+   {"concepto": "Mínimo (hoy, parcial)", "valor": "104.61"},
+   {"concepto": "Último (hoy, sin hora exacta)", "valor": "104.81 a 104.92 (las fuentes difieren)"}
+  ]
+ },
+ "noticias": {
+  "ayer": "Lunes 7: rendimientos al cierre, 2 años 4.794% (-1 pb) y 10 años cerca de 5.00% (-2 pb). Subasta a 3 años en 4.819% (anterior 4.627%), con demanda descrita como fuerte. Crédito al consumo de octubre: 6.15 mil millones frente a 14 mil millones esperados.",
+  "hoy": "El mercado descuenta una subida de 25 puntos base mañana, a 4.00%–4.25%, con cerca de 95% de probabilidad en CME FedWatch. Rendimientos en la madrugada: 2 años 4.82% y 10 años 5.01%–5.02%. Empieza la reunión de dos días de la Fed. El domingo, Trump pidió un recorte \"gigante\"; el gobernador Waller ha planteado la opción de subir medio punto."
+ },
+ "eventos_usd": [
+  {"bloque": "Ayer", "hora": "10:00 a. m. CDMX (11:00 a. m. ET)", "evento": "Expectativas de inflación, Fed de NY (nov)", "impacto": "Medio", "anterior": "3.9%", "pronostico": "No disponible", "real": "3.5%"},
+  {"bloque": "Ayer", "hora": "12:00 p. m. CDMX (1:00 p. m. ET)", "evento": "Subasta de notas a 3 años", "impacto": "Medio", "anterior": "4.627%", "pronostico": "No disponible", "real": "4.819%"},
+  {"bloque": "Hoy", "hora": "5:00 a. m. CDMX (6:00 a. m. ET)", "evento": "Optimismo de pequeñas empresas NFIB (nov)", "impacto": "Medio", "anterior": "97.8", "pronostico": "98.2 a 98.5", "real": "95.2"},
+  {"bloque": "Pendiente", "hora": "7:15 a. m. CDMX (8:15 a. m. ET)", "evento": "ADP semanal de empleo", "impacto": "Medio", "anterior": "21.0 mil", "pronostico": "No disponible", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Balanza comercial (oct)", "impacto": "Medio", "anterior": "-105 mil millones", "pronostico": "Cerca de -119 a -120 mil millones", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Productividad 3T, revisión", "impacto": "Medio", "anterior": "Fuentes discrepan: 3.6% preliminar o 2.1%", "pronostico": "4.5% (solo Finviz)", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Costos laborales unitarios 3T, revisión", "impacto": "Medio", "anterior": "Fuentes discrepan: -0.7% preliminar o 1.9%", "pronostico": "-1.6% (solo Finviz)", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "12:00 p. m. CDMX (1:00 p. m. ET)", "evento": "Subasta a 10 años, 42 mil millones", "impacto": "Medio", "anterior": "5.020%", "pronostico": "Sin pronóstico publicado", "real": "Pendiente"}
+ ],
+ "nota_eventos": "No se identificaron eventos de carpeta roja ni ayer ni hoy. La importancia es clasificación propia, porque las fuentes abiertas no mostraban el color. Ayer el DXY y el MNQ cayeron; no hay datos intradía para aislar la reacción a cada evento.",
+ "nasdaq": {
+  "texto": "Ayer el Nasdaq cayó con fuerza aunque el dólar y los rendimientos bajaron, así que la relación habitual no fue clara.",
+  "puntos": [
+   "Nasdaq-100: 26,454.18, -1.64% (una sola fuente).",
+   "Nasdaq Composite: 23,826.04, -1.49%.",
+   "La caída coincidió con noticias de empresas: Nvidia (cerca de -5.7%, retraso de su informe trimestral) y Tesla (más de -10%, fin de las conversaciones de fusión con SpaceX).",
+   "Hoy los futuros rebotan junto con las acciones de chips, con el DXY algo arriba y los rendimientos casi sin cambio. Tampoco aquí se ve un vínculo claro."
+  ]
+ },
+ "niveles": [
+  {"concepto": "Contrato", "valor": "MNQZ6 (diciembre 2026). El cambio a marzo (MNQH7) es el lunes 14 y vence el viernes 18. Los precios son del NQ, mismo nivel en puntos."},
+  {"concepto": "Hoy cerca de 3:15 a. m. CDMX (4:15 a. m. ET)", "valor": "26,726.25, +0.89%"},
+  {"concepto": "Hoy 4:06 a. m. CDMX (5:06 a. m. ET), última verificada", "valor": "Cerca de 26,607.50 (calculado), +0.44% (+116.75)"},
+  {"concepto": "Hoy 6:00 a. m. CDMX (7:00 a. m. ET)", "valor": "No disponible"},
+  {"concepto": "Apertura Globex lun 7", "valor": "No disponible"},
+  {"concepto": "Apertura sesión regular lun 7", "valor": "Cerca de 26,600 (calculada; otra fuente sitúa el rango de las 9:30 ET en 26,792–26,807)"},
+  {"concepto": "Máximo lun 7", "valor": "No disponible"},
+  {"concepto": "Mínimo lun 7", "valor": "No disponible (referencia del índice Nasdaq-100, no del futuro: cerca de 26,342, calculado)"},
+  {"concepto": "Cierre lun 7", "valor": "26,490.75"},
+  {"concepto": "Máximo vie 4", "valor": "27,306.75 (una sola fuente)"},
+  {"concepto": "Mínimo vie 4", "valor": "26,818.75 (una sola fuente)"},
+  {"concepto": "Cierre vie 4", "valor": "Cerca de 26,924 (calculado)"}
+ ],
+ "escenarios": [
+  {"tipo": "Alcista", "texto": "El MNQ se sostiene sobre 26,600 y supera 26,725; después, zona 26,819–26,924. Podría acompañarlo: chips firmes, 10 años bajo 5.00% y buena demanda en la subasta. Es interpretación, no pronóstico."},
+  {"tipo": "Bajista", "texto": "Pierde 26,490 (cierre previo) y no lo recupera. Podría acompañarlo: más noticias negativas de Nvidia o IA, rendimientos al alza y DXY sobre 105.06. Es interpretación, no pronóstico."},
+  {"tipo": "Neutral", "texto": "Oscila entre 26,490 y 26,725. Podría acompañarlo: la espera de la decisión de la Fed. Es interpretación, no pronóstico."}
+ ],
+ "agenda": [
+  {"hora": "7:15 a. m. CDMX (8:15 a. m. ET)", "evento": "ADP semanal"},
+  {"hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Balanza comercial, productividad y costos laborales"},
+  {"hora": "8:30 a. m. CDMX (9:30 a. m. ET)", "evento": "Apertura de Nueva York"},
+  {"hora": "12:00 p. m. CDMX (1:00 p. m. ET)", "evento": "Subasta a 10 años. No se identificaron discursos de la Fed ni resultados de gran peso del Nasdaq-100 para hoy"},
+  {"hora": "Mié 9, 1:00 p. m. CDMX (2:00 p. m. ET)", "evento": "Decisión de la Fed y proyecciones (alto)"},
+  {"hora": "Mié 9, 1:30 p. m. CDMX (2:30 p. m. ET)", "evento": "Conferencia de Kevin Warsh (alto)"},
+  {"hora": "Esta semana", "evento": "Resultados de Broadcom y Adobe; el jueves 10, comparecencia de Jensen Huang"}
+ ],
+ "conclusion": "Ayer pesaron más las noticias de tecnológicas que el dólar. Hoy vigila 26,490 abajo y 26,725 y 26,819 arriba, siempre con confirmación del precio. Los momentos sensibles son 7:30 a. m. CDMX (8:30 a. m. ET), la apertura y la subasta de las 12:00 p. m. CDMX (1:00 p. m. ET). El día previo a la Fed puede traer rangos cortos o movimientos bruscos. Confirma el precio actual en tu plataforma antes de usar estos niveles.",
+ "fuentes": [
+  {"titulo": "DealPlexus: US Dollar Index", "url": "https://www.dealplexus.com/markets/usd-index-dxy"},
+  {"titulo": "TokenPost: cierre del índice dólar", "url": "https://www.tokenpost.com/news/investing/70685"},
+  {"titulo": "Trading Economics: dólar", "url": "https://tradingeconomics.com/united-states/currency"},
+  {"titulo": "Trading Economics: bono a 10 años", "url": "https://tradingeconomics.com/united-states/government-bond-yield"},
+  {"titulo": "MQL5: Market Outlook 8 dic", "url": "https://www.mql5.com/en/blogs/post/783640"},
+  {"titulo": "The Library: cierre de divisas 7 dic", "url": "https://thelibraryestate.com/forex-day-close-report-dollar-gives-back-gains-ahead-of-fed-decision-as-consumer-borrowing-slows-sharply-dec-7-2026/"},
+  {"titulo": "FRED: DGS10", "url": "https://fred.stlouisfed.org/series/DGS10"},
+  {"titulo": "Yahoo Finance: la Fed y Trump", "url": "https://finance.yahoo.com/economy/policy/articles/fed-expected-hike-interest-rates-100000792.html"},
+  {"titulo": "Yahoo Finance: premercado 8 dic", "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"},
+  {"titulo": "Yahoo Finance: sesión 7 dic", "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"},
+  {"titulo": "Reuters vía WTBX: futuros", "url": "https://wtbx.com/2026/12/08/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus/"},
+  {"titulo": "Eurasia Business News", "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-futures-rise-before-the-fed-meeting-after-two-tech-sell-offs/"},
+  {"titulo": "FX Broker Trust: Nasdaq 7 dic", "url": "https://www.fxbrokertrust.com/insights/us-stocks-fall-monday-nasdaq-down-149-teslaspacex-merger-talks-end"},
+  {"titulo": "STL News: 7 dic, 6:30 p. m. ET", "url": "https://www.stl.news/stock-market-today-update-december-7-2026-630-pm-et/"},
+  {"titulo": "Day Trader Report: NQ", "url": "https://daytraderreport.substack.com/p/nq-has-lost-1163-points-in-two-days"},
+  {"titulo": "Today's Levels: NQ", "url": "https://todayslevels.substack.com/p/nq-es-gc-levels-dec-7th-2026"},
+  {"titulo": "CrossTrade: cambio de contrato", "url": "https://crosstrade.io/blog/futures-rollover-tradingview-alerts"},
+  {"titulo": "Finviz: calendario", "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-07"},
+  {"titulo": "XTB: calendario 8 dic", "url": "https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-what-will-tuesday-bring-ahead-of-the-fed-decision-08-12-2026"},
+  {"titulo": "JBizNews: NFIB", "url": "https://jbiznews.com/small-business-optimism-falls-more-than-expected-in-november-nfib-survey-shows/"}
+ ],
+ "aviso": "Reporte informativo; no constituye asesoría financiera.",
+ "mapa": {
+  "titulo": "DXY: niveles a vigilar",
+  "actualizado": "Premercado de hoy, sin hora exacta (fuentes: 104,81 a 104,92)",
+  "precio": {"valor": 104.81, "etiqueta": "Ahora ≈104,81"},
+  "niveles": [
+   {"valor": 105.06, "etiqueta": "105,06 Máximo del lunes"},
+   {"valor": 104.95, "etiqueta": "104,95 Apertura del lunes"},
+   {"valor": 104.92, "etiqueta": "104,92 Máximo de hoy"},
+   {"valor": 104.64, "etiqueta": "104,64 Cierre del lunes"},
+   {"valor": 104.61, "etiqueta": "104,61 Mínimo de hoy"},
+   {"valor": 104.56, "etiqueta": "104,56 Mínimo del lunes"}
+  ],
+  "flechas": [],
+  "nota": "Dibujo de niveles tomados del reporte; no es un pronóstico ni una señal. Las flechas muestran hacia dónde apuntan los niveles, no su probabilidad."
+ }
+}
