@@ -1,0 +1,111 @@
+{
+ "titulo": "Reporte DXY y MNQ - 2026-12-09",
+ "fecha": "2026-12-09",
+ "generado": "Miércoles 9-dic-2026, 6:02 a. m. CDMX (7:02 a. m. ET).",
+ "resumen": "El dólar (DXY) ronda 104.7–104.8, cerca de su máximo de 21 meses (105.31 del 4-dic), a la espera de la decisión de la Fed hoy a las 2:00 p. m. ET. El Nasdaq-100 subió ayer 0.84%, pero los futuros caen cerca de 0.9% en el premercado por nerviosismo en IA y chips, la fecha límite del 10-Q de Nvidia y los resultados de Broadcom.",
+ "dxy": {
+  "texto": "Las fuentes discrepan sobre el cierre de ayer: 104.76 (+0.12%), 104.74 (+0.10%), cerca de 104.70 plano, 104.81–104.88 (+0.2%) y 104.91 (+0.25%). Máximo, mínimo y cierre finales de ayer: No disponible. El DXY acumula cerca de +6.6% en el año y seis semanas seguidas al alza. Otros cruces en la madrugada: EUR/USD cerca de 1.0860, USD/JPY cerca de 160.6–160.9 (persiste riesgo de intervención) y GBP/USD cerca de 1.2985–1.30. El RBNZ subió tasas durante la noche. Factores asociados (no causalidad probada): se descuenta casi por completo un alza de 25 pb de la Fed hoy y el mercado mira el dot plot de 2027; demanda de refugio cuando las acciones tropiezan; corrección tras el máximo del 4-dic y nóminas de noviembre débiles. Un analista de Commonwealth Bank of Australia advierte que el dólar podría ceder si Warsh suena menos agresivo de lo esperado.",
+  "datos": [
+   {"concepto": "Vie 4-dic (apertura / máx. / mín. / cierre)", "valor": "105.12 / 105.31 / 104.65 / 104.90 (-0.13%)"},
+   {"concepto": "Lun 7-dic (apertura / máx. / mín. / cierre)", "valor": "104.95 / 105.06 / 104.56 / 104.64 (-0.25%)"},
+   {"concepto": "Ayer mar 8-dic (apertura / máx. / mín., parciales)", "valor": "104.65 / 104.78 / 104.61 (máximo real al menos 104.91)"},
+   {"concepto": "Ayer mar 8-dic, cierre", "valor": "Cerca de 104.70–104.76 (+0.1% a +0.2%)"},
+   {"concepto": "Hoy 7:00 a. m. ET", "valor": "Cerca de 104.73–104.77 (0.0% a +0.1%)"}
+  ]
+ },
+ "noticias": {
+  "ayer": "Rendimientos: el 10 años subió cerca de 2 pb a cerca de 5.03% intradía y cerró alrededor de 5.01–5.02%; el 2 años cerca de 4.83% (+3 pb). Subasta de notas a 10 años: rendimiento alto 5.020% frente a 5.010% esperado, cola de cerca de 1 pb. NFIB de noviembre: 95.2, el nivel más bajo desde oct-2024. Productividad y costos laborales del 3T revisados: No disponible. Fed: arrancó la reunión de dos días; Trump pidió tasas más bajas y Waller ha pedido una respuesta más agresiva a la inflación. Bolsa: S&P 500 +0.48% (7,257.08), Nasdaq Composite +0.84% (24,026.11), Dow +0.63% (50,738.80).",
+  "hoy": "Rendimiento a 10 años cerca de 4.99–5.00% (-4 pb frente al cierre). Futuros del Nasdaq-100 entre -0.8% y -1.1% según la fuente (Yahoo -0.92% a las 7:00 a. m. ET), con presión en chips y todos los Magnificent Seven a la baja. Hasta las 7:00 a. m. ET no se publicó ningún dato USD de impacto medio o alto. Petróleo: WTI cerca de $82 y Brent cerca de $90.6. Oro cerca de $3,766 spot."
+ },
+ "eventos_usd": [
+  {"bloque": "Ayer", "hora": "5:00 a. m. CDMX (6:00 a. m. ET)", "evento": "NFIB optimismo de pequeñas empresas (nov)", "impacto": "Medio (clasificación propia)", "anterior": "97.8", "pronostico": "No disponible", "real": "95.2"},
+  {"bloque": "Ayer", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Productividad y costos laborales 3T, revisión", "impacto": "Medio (clasificación propia)", "anterior": "+3.6% / ULC -0.7% (preliminar)", "pronostico": "No disponible", "real": "No disponible"},
+  {"bloque": "Ayer", "hora": "Cerca de 12:00 p. m. CDMX (cerca de 1:00 p. m. ET, no verificada)", "evento": "Subasta a 10 años", "impacto": "Medio (clasificación propia)", "anterior": "5.300% (subasta previa)", "pronostico": "5.010% (WI)", "real": "5.020%, cola de 1 pb"},
+  {"bloque": "Pendiente", "hora": "9:00 a. m. CDMX (10:00 a. m. ET)", "evento": "Ventas de viviendas existentes (nov, NAR)", "impacto": "Medio", "anterior": "-5.5% m/m (3.75 M)", "pronostico": "-2% m/m (cerca de 3.68 M)", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "1:00 p. m. CDMX (2:00 p. m. ET)", "evento": "Decisión de tasas de la Fed (FOMC) y comunicado", "impacto": "Alto", "anterior": "3.75%–4.00%", "pronostico": "Alza de 25 pb a 4.00%–4.25% (cerca de 95% según CME FedWatch; cerca de 5% para 50 pb)", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "1:00 p. m. CDMX (2:00 p. m. ET)", "evento": "Proyecciones económicas (SEP) y dot plot", "impacto": "Alto", "anterior": "No disponible", "pronostico": "BofA espera mediana 2027 con dos alzas más", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "1:30 p. m. CDMX (2:30 p. m. ET)", "evento": "Conferencia de prensa del presidente Kevin Warsh", "impacto": "Alto", "anterior": "No disponible", "pronostico": "No disponible", "real": "Pendiente"}
+ ],
+ "nota_eventos": "ForexFactory bloqueó el acceso automático y Trading Economics cargó sin tabla de eventos; se usaron Yahoo Finance, CNBC, NFIB y calendarios secundarios. Como ninguna fuente rotuló el color, las clasificaciones son propias. Contexto para mañana (jue 10-dic): IPC de noviembre a las 7:30 a. m. CDMX (8:30 a. m. ET), alto; consenso del WSJ: general -0.1% m/m (anterior +0.4%) y subyacente +0.3% (anterior +0.3%). Solicitudes de desempleo, pronóstico 190 mil (anterior 181 mil).",
+ "nasdaq": {
+  "texto": "La presión de hoy parece más ligada a factores propios de tecnología e IA que al dólar o a los rendimientos, que no empujaron en contra. Es una asociación, no causalidad.",
+  "puntos": [
+   "Lunes 7-dic: Nasdaq Composite -1.49% con el DXY -0.25%; el dólar cayó junto con las acciones, así que la relación no fue clara.",
+   "Martes 8-dic: Nasdaq-100 (MNQ/NQ) +0.84% (de 26,490.75 a 26,713.00), con el dólar ligeramente más alto y rendimientos 1–2 pb arriba; tampoco hubo relación limpia.",
+   "Noche de martes y madrugada de hoy: los futuros pasaron de -0.4% (7:04 p. m. ET) a -1.07% (10:30 p. m. ET) y rondan -0.9% a las 7:00 a. m. ET, con el DXY plano y el rendimiento a 10 años 4 pb abajo.",
+   "Temas citados por Bloomberg, Yahoo y OptionsPilot: fecha límite del 10-Q de Nvidia (miércoles 9-dic), resultados de Broadcom tras el cierre, preocupación por el fin del ciclo de memoria en Corea, caída de Cloudflare y rotación fuera de chips. Super Micro cayó 5.9% el martes tras la noticia de Nvidia."
+  ]
+ },
+ "niveles": [
+  {"concepto": "Contrato analizado", "valor": "MNQZ6 (Micro E-mini Nasdaq-100, diciembre 2026). Vence el 18-dic, 9:30 a. m. ET. La fecha de roll a MNQH7 no fue verificada; confírmala en tu plataforma. Las cotizaciones del NQ valen para el MNQ en puntos."},
+  {"concepto": "Cierre previo (liquidación lun 7-dic)", "valor": "26,490.75"},
+  {"concepto": "Apertura Globex del martes", "valor": "26,522.75 (instantánea de las 5:36 a. m. ET)"},
+  {"concepto": "Máximo del martes", "valor": "Al menos 26,743.50 (parcial); máximo del día completo: No disponible"},
+  {"concepto": "Mínimo del martes", "valor": "Como máximo 26,411.50 (parcial); mínimo del día completo: No disponible"},
+  {"concepto": "Cierre / liquidación del martes 8-dic", "valor": "26,713.00 (+222.25, +0.84%)"},
+  {"concepto": "Hoy 7:00 a. m. ET, precio actual", "valor": "26,466.50"},
+  {"concepto": "Hoy, variación frente a la liquidación de ayer", "valor": "-246.50 pts (-0.92%)"},
+  {"concepto": "Apertura de la sesión de hoy (Globex, 6:00 p. m. ET del martes)", "valor": "26,692.75"},
+  {"concepto": "Máximo / mínimo de la sesión hasta las 11:37 p. m. ET del martes", "valor": "26,692.75 / 26,408.75 (el rango posterior hasta las 7:00 a. m. ET: No disponible)"},
+  {"concepto": "Rango regular del lunes en NQ", "valor": "26,373.50–26,679.00"},
+  {"concepto": "Rango de apertura del martes (9:30 a. m. ET)", "valor": "26,650.25–26,693.25"},
+  {"concepto": "Otros niveles de referencia (7:00 a. m. ET)", "valor": "S&P 500 futuros 7,224.00 (-0.52%), Dow 50,571 (-0.41%), VIX 22.77 (+4.3%), 10 años 5.00%"}
+ ],
+ "escenarios": [
+  {"tipo": "Alcista", "texto": "El dot plot y Warsh suenan menos agresivos de lo descontado, el 10-Q de Nvidia llega a tiempo sin sorpresas y los chips recuperan. El mercado podría llenar parte del hueco hacia la liquidación de ayer (26,713.00) y los máximos nocturnos (cerca de 26,692.75). Es interpretación, no pronóstico."},
+  {"tipo": "Bajista", "texto": "Dot plot con más alzas en 2027 (BofA espera dos), rendimientos al alza, retraso del 10-Q o nuevo golpe en semiconductores. Podría probar los mínimos nocturnos (cerca de 26,409) y el mínimo del lunes (26,373.50). Es interpretación, no pronóstico."},
+  {"tipo": "Neutral", "texto": "Rango amplio y desordenado antes de las 2:00 p. m. ET por falta de catalizadores, con la volatilidad concentrada entre las 2:00 y 3:30 p. m. ET y la expectativa del IPC de mañana. Es interpretación, no pronóstico."}
+ ],
+ "agenda": [
+  {"hora": "9:00 a. m. CDMX (10:00 a. m. ET)", "evento": "Viviendas existentes (medio)"},
+  {"hora": "1:00 p. m. CDMX (2:00 p. m. ET)", "evento": "Decisión de la Fed, SEP y dot plot (alto)"},
+  {"hora": "1:30 p. m. CDMX (2:30 p. m. ET)", "evento": "Conferencia de Warsh (alto)"},
+  {"hora": "3:00 p. m. CDMX (4:00 p. m. ET)", "evento": "Cierre de la sesión regular"},
+  {"hora": "4:00 p. m. CDMX (5:00 p. m. ET)", "evento": "Resultados y llamada de Broadcom; también reportan Adobe, Chewy, Campbell's y Vail"},
+  {"hora": "Todo el día", "evento": "Posible presentación del 10-Q de Nvidia (fecha límite hoy); puede llegar a cualquier hora"}
+ ],
+ "conclusion": "Ayer el MNQ subió 0.84% y el dólar casi no se movió, pero de noche los futuros cayeron cerca de 1% por temas de IA y chips, no por dólar ni rendimientos. Hoy la sesión de NY empieza con gap a la baja (cerca de -0.9%) y con el evento de mayor riesgo (Fed, dot plot y Warsh) entre la 1:00 y 1:30 p. m. CDMX, además de la fecha límite de Nvidia y Broadcom tras el cierre. Vigila: liquidación de ayer 26,713.00, mínimos nocturnos cerca de 26,409, mínimo del lunes 26,373.50, rango de apertura del martes 26,650–26,693 y el DXY frente a 105.31. Conviene esperar la confirmación del precio y considerar la volatilidad alrededor de las 2:00 p. m. ET. Esto no es una señal de compra o venta.",
+ "fuentes": [
+  {"titulo": "Yahoo Finance: Stock market today, 9-dic", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"},
+  {"titulo": "CME Group: E-mini Nasdaq-100 quotes", "url": "https://www.cmegroup.com/markets/equities/nasdaq/e-mini-nasdaq-100.quotes.html"},
+  {"titulo": "CME Group: Micro E-mini Nasdaq-100 quotes", "url": "https://www.cmegroup.com/markets/equities/nasdaq/micro-e-mini-nasdaq-100.html"},
+  {"titulo": "OptionsPilot: Nasdaq 100 futures slide 1%", "url": "https://optionspilot.app/blog/nasdaq-100-futures-fall-1-percent-overnight-ai-trade-caution-fed-rate-hike-nvidia-10-q-deadline-broadcom-earnings-november-cpi-qqq-spy-dec-9-10-11-straddles-options-dec-8-2026"},
+  {"titulo": "Bloomberg: Stocks fall as tech worries swirl ahead of Fed", "url": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates"},
+  {"titulo": "TipRanks: Stock market today, Dec. 9", "url": "https://www.tipranks.com/news/stock-market-today-dec-9-futures-waver-ahead-of-feds-interest-rate-decision"},
+  {"titulo": "Portfolio Terminal: cierre del 8-dic", "url": "https://portfolio-terminal.com/markets/stock-market-close/december-8-2026"},
+  {"titulo": "Reuters vía AOL: Dollar near 21-month high ahead of Fed decision", "url": "https://www.aol.com/articles/dollar-near-21-month-high-014036000.html"},
+  {"titulo": "Reuters vía CNBC: Dollar holds firm ahead of expected Fed hike", "url": "https://www.cnbc.com/amp/2026/12/09/dollar-kiwi-federal-reserve-forex-rate.html"},
+  {"titulo": "FXStreet: Forex Today, 9-dic", "url": "https://www.fxstreet.com/news/forex-today-markets-brace-for-volatility-on-final-fed-rate-decision-of-2026-202612090745"},
+  {"titulo": "FXStreet: DXY consolida bajo 105.00", "url": "https://www.fxstreet.com/news/us-dollar-index-dxy-consolidates-below-10500-as-bulls-await-fed-rate-decision-202612090440"},
+  {"titulo": "Dealplexus: DXY datos históricos", "url": "https://www.dealplexus.com/markets/usd-index-dxy"},
+  {"titulo": "El Fondo: Dollar index rises 0.25% to 104.91", "url": "https://www.el-fondo.com/en/news/dollar-index-rises-025-to-10491-points-ahead-of-fed"},
+  {"titulo": "The Library: Forex New York afternoon update, 8-dic", "url": "https://thelibraryestate.com/forex-new-york-afternoon-update-dollar-holds-its-gain-into-the-fed-dec-8-2026/"},
+  {"titulo": "CNBC: Treasury yields edge higher ahead of Fed's December meeting", "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"},
+  {"titulo": "Federal Reserve: H.15 tasas diarias", "url": "https://www.federalreserve.gov/releases/h15/"},
+  {"titulo": "FRED: T10Y2Y", "url": "https://fred.stlouisfed.org/series/T10Y2Y"},
+  {"titulo": "Trading Economics: rendimiento del bono a 10 años", "url": "https://tradingeconomics.com/united-states/government-bond-yield"},
+  {"titulo": "Newsquawk: subasta de notas a 10 años", "url": "https://www.newsquawk.com/headlines/us-sells-usd-42bln-of-10-year-notes-tails-1bps"},
+  {"titulo": "NFIB: Small Business Optimism Declines in November", "url": "https://www.nfib.com/news/press-release/new-nfib-survey-small-business-optimism-declines-in-november/"},
+  {"titulo": "BLS: Productividad y costos, Q3 2026 preliminar", "url": "https://www.bls.gov/news.release/prod2.nr0.htm?stream=business"},
+  {"titulo": "Morningstar/Dow Jones: Data Week Ahead (IPC)", "url": "https://www.morningstar.com/news/dow-jones/202612046105/consumer-price-index-seen-down-01-over-month-data-week-ahead"},
+  {"titulo": "Todays Levels: NQ/ES/GC levels, 8-dic", "url": "https://todayslevels.substack.com/p/nq-es-gc-levels-dec-8th-2026"},
+  {"titulo": "FlashAlpha: MNQ GEX y movimiento esperado", "url": "https://flashalpha.com/futures/mnq"},
+  {"titulo": "FinScans: DXY, soportes técnicos", "url": "https://finscans.com/news/2026/12/08/us-dollar-index-steadies-at-10470-ahead-of-two-day-fomc"}
+ ],
+ "aviso": "Reporte informativo; no constituye asesoría financiera.",
+ "mapa": {
+  "titulo": "DXY: niveles a vigilar",
+  "actualizado": "Precio de las 7:00 a. m. ET (rango 104,73 a 104,77)",
+  "precio": {"valor": 104.75, "etiqueta": "Ahora ≈104,75"},
+  "niveles": [
+   {"valor": 105.31, "etiqueta": "105,31 Máximo del 4-dic"},
+   {"valor": 105.06, "etiqueta": "105,06 Máximo del lunes"},
+   {"valor": 104.95, "etiqueta": "104,95 Apertura del lunes"},
+   {"valor": 104.64, "etiqueta": "104,64 Cierre del lunes"},
+   {"valor": 104.61, "etiqueta": "104,61 Mínimo de ayer (parcial)"},
+   {"valor": 104.56, "etiqueta": "104,56 Mínimo del lunes"}
+  ],
+  "flechas": [],
+  "nota": "Dibujo de niveles tomados del reporte; no es un pronóstico ni una señal. Las flechas muestran hacia dónde apuntan los niveles, no su probabilidad."
+ }
+}
