@@ -1,0 +1,121 @@
+{
+ "titulo": "Reporte DXY y MNQ - 2026-12-11",
+ "fecha": "2026-12-11",
+ "generado": "Viernes 11-dic-2026; fuentes consultadas aprox. de 6:02 a 6:06 a. m. CDMX (7:02–7:06 a. m. ET).",
+ "resumen": "El dólar se fortaleció cerca de 1% ayer y hoy en la madrugada devuelve cerca de 0.5% (DXY ≈105.15). El Nasdaq-100 cayó 3.25% ayer, a 25,980.12. Hoy hay un rebote parcial, todavía frágil.",
+ "dxy": {
+  "texto": "Ayer, jueves 10: otras fuentes dan el cierre entre 105.69 y 105.76; el alza fue de 1.0% a 1.1%, el mejor día desde mayo de 2025 y el cierre más alto desde marzo de 2025. Impulsos: la subida de tasas de la Fed del miércoles, con proyecciones restrictivas, y la demanda de refugio ante la venta de acciones de IA; el alza ocurrió aunque los rendimientos terminaron planos o a la baja. Hoy el retroceso se asocia con rendimientos algo menores y la caída de la energía. Las barras diarias del DXY siguen el día del proveedor, no exactamente de 00:00 a 23:59 CDMX.",
+  "datos": [
+   {"concepto": "Ayer jue 10-dic, apertura", "valor": "104.70"},
+   {"concepto": "Ayer jue 10-dic, máximo", "valor": "105.76"},
+   {"concepto": "Ayer jue 10-dic, mínimo", "valor": "104.44"},
+   {"concepto": "Ayer jue 10-dic, cierre", "valor": "105.67"},
+   {"concepto": "Hoy vie 11-dic (madrugada), apertura", "valor": "105.63"},
+   {"concepto": "Hoy (madrugada), máximo", "valor": "105.69"},
+   {"concepto": "Hoy (madrugada), mínimo", "valor": "104.95"},
+   {"concepto": "Hoy (madrugada), actual", "valor": "105.13 (-0.51% calculado)"},
+   {"concepto": "Hoy 4:55 a. m. CDMX (5:55 a. m. ET)", "valor": "Cerca de 105.15"},
+   {"concepto": "Precio exacto a las 6:00 a. m. CDMX (7:00 a. m. ET)", "valor": "No disponible"}
+  ]
+ },
+ "noticias": {
+  "ayer": "Inflación (CPI de noviembre): bajó 0.1% mensual y subió 3.7% anual; la subyacente subió 0.2% mensual y 2.9% anual, desde 2.6%. Fed (miércoles 9, antecedente): subió 25 pb, a 4.00%–4.25%, con voto 12-0, y proyectó dos alzas más en 2027. El mercado daba 78.1% de probabilidad a un alza de al menos 25 pb en enero, desde 74.1%. Rendimiento a 10 años: tocó cerca de 4.99% tras el CPI y cerró entre 4.91% y 4.93%. A 2 años las fuentes discrepan: 4.757% (-4.6 pb) según TheStreet y 4.82% (+3 pb) según TokenPost; el dato oficial H.15 llega al miércoles: 2 años 4.78% y 10 años 4.92%. Acciones e IA: Nscale pausó un centro de datos para Anthropic por financiamiento; Nvidia cayó 5.5% y el índice de semiconductores 4.7%.",
+  "hoy": "Hasta las 6:00 a. m. CDMX (7:00 a. m. ET): Asia cayó con fuerza por los chips (Nikkei -3.76% y KOSPI -5.36%). El petróleo cayó cerca de 5% por señales de distensión en Medio Oriente. El rendimiento a 2 años bajaba unos 4.4 pb; del 10 años, el último dato visto fue 4.92% a las 11:03 p. m. CDMX del jueves (12:03 a. m. ET). El gobierno de EE. UU. enfrenta hoy a medianoche ET (11:00 p. m. CDMX) la fecha límite de financiamiento. Costco superó expectativas el jueves tras el cierre y casi no se movió. No se había publicado ningún dato USD de impacto medio o alto."
+ },
+ "eventos_usd": [
+  {"bloque": "Ayer", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "CPI mensual", "impacto": "Alto (clasificación propia)", "anterior": "0.4%", "pronostico": "-0.1%", "real": "-0.1%"},
+  {"bloque": "Ayer", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "CPI anual", "impacto": "Alto (clasificación propia)", "anterior": "3.7%", "pronostico": "3.7%", "real": "3.7%"},
+  {"bloque": "Ayer", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "CPI subyacente mensual", "impacto": "Alto (clasificación propia)", "anterior": "0.3%", "pronostico": "0.2%", "real": "0.2%"},
+  {"bloque": "Ayer", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "CPI subyacente anual", "impacto": "Alto (clasificación propia)", "anterior": "2.6%", "pronostico": "2.9%", "real": "2.9%"},
+  {"bloque": "Ayer", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Solicitudes iniciales de desempleo", "impacto": "Medio (clasificación propia)", "anterior": "181 mil", "pronostico": "193 mil", "real": "193 mil"},
+  {"bloque": "Ayer", "hora": "12:00 p. m. CDMX (1:00 p. m. ET)", "evento": "Subasta del bono a 30 años", "impacto": "Medio (clasificación propia)", "anterior": "5.441%", "pronostico": "Sin pronóstico (5.289% pre-subasta)", "real": "5.300%, demanda 2.57"},
+  {"bloque": "Pendiente", "hora": "8:40 a. m. CDMX (9:40 a. m. ET)", "evento": "Goolsbee (Fed de Chicago), charla", "impacto": "Medio (clasificación propia)", "anterior": "No disponible", "pronostico": "No disponible", "real": "No disponible"},
+  {"bloque": "Pendiente", "hora": "8:40 a. m. CDMX (9:40 a. m. ET)", "evento": "Barkin (Fed de Richmond), charla", "impacto": "Medio (clasificación propia)", "anterior": "No disponible", "pronostico": "No disponible", "real": "No disponible"},
+  {"bloque": "Pendiente", "hora": "1:00 p. m. CDMX (2:00 p. m. ET)", "evento": "Gobernador Waller, tema: pagos", "impacto": "Medio (clasificación propia)", "anterior": "No disponible", "pronostico": "No disponible", "real": "No disponible"},
+  {"bloque": "Pendiente", "hora": "1:15 p. m. CDMX (2:15 p. m. ET)", "evento": "Gobernadora Cook, estabilidad financiera", "impacto": "Medio (clasificación propia)", "anterior": "No disponible", "pronostico": "No disponible", "real": "No disponible"}
+ ],
+ "nota_eventos": "El impacto es clasificación propia; la reacción es una asociación observada, no causalidad. Tras el CPI el 10 años llegó a 4.99%, el Nasdaq quedó bajo presión y el DXY cerró +1%; la reacción a desempleo no es separable del CPI y la subasta no tuvo reacción separable en DXY o MNQ. Pronósticos según Investing.com; Babypips da 0.1% mensual y 3.8% anual para el CPI general; para desempleo, Reuters da 191 mil y Babypips 188 mil. Hoy no se había publicado ningún dato USD de impacto medio o alto; la confianza de Michigan salió el 4 de diciembre.",
+ "nasdaq": {
+  "texto": "Ayer el Nasdaq-100 cayó 3.25%, a 25,980.12, y el futuro NQ/MNQ cayó cerca de 3.2%.",
+  "puntos": [
+   "Dólar: su alza coincidió con la caída del índice, una asociación de presión.",
+   "Rendimientos: terminaron planos o a la baja, así que no explican bien la caída del día completo. El repunte inicial a 4.99% sí coincidió con presión.",
+   "Factor dominante según las fuentes: las dudas sobre el financiamiento de la IA, junto con la Fed restrictiva.",
+   "Hoy: el DXY retrocede, el rendimiento a 2 años baja y el futuro se recuperó desde su mínimo nocturno. La relación es compatible con un alivio, pero no es concluyente."
+  ]
+ },
+ "niveles": [
+  {"concepto": "Contrato analizado", "valor": "MNQZ6 (diciembre 2026). Vence el 18-dic y es semana de roll: revisa si el volumen ya pasó a marzo (MNQH7); no se verificó. Los puntos del NQ valen igual para el MNQ."},
+  {"concepto": "Sesión CME Globex", "valor": "De las 5:00 p. m. CDMX del día previo a las 4:00 p. m. CDMX (6:00 p. m. a 5:00 p. m. ET)"},
+  {"concepto": "Apertura del jue 10", "valor": "≈27,095.75 (calculada: cierre más 1,080.75 puntos de caída)"},
+  {"concepto": "Máximo del jue 10", "valor": "No disponible"},
+  {"concepto": "Mínimo del jue 10", "valor": "≈25,875 (aproximado, una sola fuente)"},
+  {"concepto": "Cierre del jue 10", "valor": "26,015.00 (calculado con dos fuentes; no es la liquidación oficial de CME)"},
+  {"concepto": "Cierre previo (mié 9)", "valor": "26,884.25 (liquidación, una fuente)"},
+  {"concepto": "Rango nocturno hasta la 1:30 a. m. CDMX (2:30 a. m. ET)", "valor": "25,724.75 – 26,012.25"},
+  {"concepto": "Último precio verificado, 5:28 a. m. CDMX (6:28 a. m. ET)", "valor": "26,047 (+0.12%)"},
+  {"concepto": "Precio a las 6:00 a. m. CDMX (7:00 a. m. ET)", "valor": "No disponible"},
+  {"concepto": "Otras lecturas de la madrugada", "valor": "Caídas de 0.6% a 1.2%; el futuro pasó a positivo (+0.2%) hacia las 4:53 a. m. CDMX (5:53 a. m. ET)"}
+ ],
+ "escenarios": [
+  {"tipo": "Alcista", "texto": "Qué tendría que verse: precio que se sostiene sobre 26,000–26,050, con DXY y rendimientos a la baja. Zonas: 26,310 (mínimo del miércoles), luego 26,884. Lo anularía: regreso bajo 25,875. Niveles del contrato de diciembre."},
+  {"tipo": "Neutral", "texto": "Qué tendría que verse: rotación entre 25,725 y 26,050 mientras se escucha a la Fed. Zonas: 25,800 y 25,875. Lo anularía: ruptura sostenida del rango. Niveles del contrato de diciembre."},
+  {"tipo": "Bajista", "texto": "Qué tendría que verse: pérdida de 25,725, con DXY de regreso hacia 105.70 o más noticias negativas de IA. Zonas: 25,500 y 25,000 (números redondos). Lo anularía: recuperación de 26,000. Niveles del contrato de diciembre."}
+ ],
+ "agenda": [
+  {"hora": "8:30 a. m. CDMX (9:30 a. m. ET)", "evento": "Apertura de Nueva York"},
+  {"hora": "8:40 a. m. CDMX (9:40 a. m. ET)", "evento": "Goolsbee y Barkin"},
+  {"hora": "1:00 p. m. y 1:15 p. m. CDMX (2:00 y 2:15 p. m. ET)", "evento": "Waller y Cook"},
+  {"hora": "11:00 p. m. CDMX (12:00 a. m. ET)", "evento": "Fecha límite de financiamiento del gobierno"}
+ ],
+ "conclusion": "Ayer el dólar subió cerca de 1% y el Nasdaq cayó más de 3%, con el miedo sobre la IA como motor principal. Hoy hay un rebote parcial en la madrugada, todavía frágil. Vigila 25,725 abajo y 26,000–26,050 arriba, el DXY en 105 y a la Fed a las 8:40 a. m. CDMX (9:40 a. m. ET). Espera confirmación del precio antes de actuar.",
+ "fuentes": [
+  {"titulo": "Dealplexus: DXY", "url": "https://www.dealplexus.com/markets/usd-index-dxy"},
+  {"titulo": "Trading Economics: DXY", "url": "https://tradingeconomics.com/dxy:cur"},
+  {"titulo": "FXStreet: DXY tras el CPI", "url": "https://www.fxstreet.com/news/us-dollar-index-tests-21-month-high-as-cpi-bolsters-fed-outlook-202612101703"},
+  {"titulo": "The Library: dólar, mañana de Londres", "url": "https://thelibraryestate.com/forex-london-morning-update-sterling-holds-near-yearly-lows-after-flat-uk-growth-dec-11-2026/"},
+  {"titulo": "Investing: dólar y monedas asiáticas", "url": "https://www.investing.com/news/forex-news/asian-currencies-slide-as-dollar-eyes-seventh-weekly-gain-yen-near-fourmonth-low-5080985"},
+  {"titulo": "Newsquawk (StockNow): apertura de EE. UU.", "url": "https://stocknow.ai/en/breaking-news/ff243n4tvshfdxdneozuhfab/newsquawk-daily-us-opening-news-11th-december-2026"},
+  {"titulo": "TheStreet: cierre del jueves", "url": "https://pro.thestreet.com/market-commentary/no-fed-put-and-no-relief-from-cpi-sink-stocks-as-ai-worries-mount"},
+  {"titulo": "TheStreet: subasta a 30 años", "url": "https://pro.thestreet.com/stock-market-today/2026-12-10"},
+  {"titulo": "Fed Up Report: cierre", "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday"},
+  {"titulo": "Babypips: recapitulación", "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-10"},
+  {"titulo": "Investing: calendario semanal", "url": "https://ca.investing.com/news/stock-market-news/fed-decision-and-cpi-key-economic-events-for-the-week-of-dec-811-2026-93CH-4999997"},
+  {"titulo": "Reuters (KFGO): solicitudes de desempleo", "url": "https://kfgo.com/2026/12/10/us-weekly-jobless-claims-increase-moderately-3/"},
+  {"titulo": "TokenPost: rendimiento a 2 años", "url": "https://www.tokenpost.com/news/investing/72617"},
+  {"titulo": "Reserva Federal: H.15", "url": "https://www.federalreserve.gov/releases/h15/"},
+  {"titulo": "Reserva Federal: decisión del 9 de diciembre", "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"},
+  {"titulo": "Reserva Federal: calendario de diciembre", "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"},
+  {"titulo": "TipRanks: oradores de la Fed", "url": "https://www.tipranks.com/news/four-fed-speakers-face-wall-street-on-friday-after-rate-hike-and-3-7-cpi-as-oil-rig-and-cftc-data-arrive"},
+  {"titulo": "StockAnalysis: proyecciones de la Fed", "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/"},
+  {"titulo": "GSM Global News: FedWatch", "url": "https://gsmglobalnews.com/article/d20261211-fedwatch1.html"},
+  {"titulo": "SquawkNews: madrugada", "url": "https://squawknews.com/brief/livecast/2026-12-11"},
+  {"titulo": "Verified Investing: Michigan", "url": "https://verifiedinvesting.com/blogs/us-economic-metrics/umich-sentiment-december-2026"},
+  {"titulo": "Upstox: cierre del Nasdaq-100", "url": "https://upstox.com/news/market-news/us-stocks/us-markets-crash-dow-s-and-p-500-nasdaq-tumble-around-3-as-sticky-inflation-ai-concerns-remain-nvidia-near-year-low/article-204850/"},
+  {"titulo": "Upstox: premercado", "url": "https://upstox.com/news/market-news/us-stocks/cautious-sentiment-on-wall-street-dow-s-and-p-500-nasdaq-futures-hint-at-a-flat-opening-on-dec-11-key-things-to-watch/article-204926/"},
+  {"titulo": "Yahoo Finance: futuros", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"},
+  {"titulo": "Yahoo Finance: Asia", "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-tumble-ai-funding-034638381.html"},
+  {"titulo": "InvestingLive: niveles del NQ", "url": "https://investinglive.com/stock-market-update/nasdaq-futures-fell-4-where-should-prop-traders-look-for-the-next-trade/"},
+  {"titulo": "AlgoIndex: liquidación del miércoles", "url": "https://algoindex.com/market-outlook/nasdaq-100-futures-26884-settle-short-27050-to-27150-december-10-2026"},
+  {"titulo": "Premarket Daily: premercado", "url": "https://premarketdaily.com/2026/12/11/nscale-halts-ai-data-centre-build-as-nasdaq-futures-slide-1/"},
+  {"titulo": "ChainCatcher: futuros en positivo", "url": "https://www.chaincatcher.com/en/article/2312288"},
+  {"titulo": "Invezz: 5 claves", "url": "https://invezz.com/news/2026/12/11/us-stock-futures-jump-today-5-things-to-know-before-wall-street-opens/"}
+ ],
+ "aviso": "Reporte informativo; no constituye asesoría financiera.",
+ "mapa": {
+  "titulo": "DXY: niveles a vigilar",
+  "actualizado": "Precio de las 5:55 a. m. ET",
+  "precio": {"valor": 105.15, "etiqueta": "Ahora ≈105,15"},
+  "niveles": [
+   {"valor": 105.76, "etiqueta": "105,76 Máximo de ayer"},
+   {"valor": 105.69, "etiqueta": "105,69 Máximo de hoy"},
+   {"valor": 105.67, "etiqueta": "105,67 Cierre de ayer"},
+   {"valor": 105.00, "etiqueta": "105,00 Nivel a vigilar"},
+   {"valor": 104.95, "etiqueta": "104,95 Mínimo de hoy"},
+   {"valor": 104.70, "etiqueta": "104,70 Apertura de ayer"},
+   {"valor": 104.44, "etiqueta": "104,44 Mínimo de ayer"}
+  ],
+  "flechas": [],
+  "nota": "Dibujo de niveles tomados del reporte; no es un pronóstico ni una señal. Las flechas muestran hacia dónde apuntan los niveles, no su probabilidad."
+ }
+}
