@@ -1,0 +1,118 @@
+{
+ "titulo": "Reporte DXY y MNQ - 2026-12-14",
+ "fecha": "2026-12-14",
+ "generado": "Lunes 14-dic-2026; fuentes consultadas aprox. de 6:00 a 6:10 a. m. CDMX (7:00–7:10 a. m. ET).",
+ "resumen": "El DXY cedió levemente el viernes (105.51) y hoy se fortalece a ~105.70, cerca de su máximo de 21 meses. El futuro del Nasdaq está casi plano tras rebotar 1.28% el viernes. Hoy es el roll de diciembre (MNQZ6) a marzo (MNQH7); los niveles del reporte son de diciembre.",
+ "dxy": {
+  "texto": "El DXY cedió levemente el viernes y hoy se fortalece, cerca de su máximo de 21 meses. Ayer, domingo 13, casi no hubo mercado, así que el viernes 11 es la última sesión completa. El cierre previo (jueves), calculado, es ~105.67; las fuentes dan el cierre del viernes entre 105.49 y 105.51. Los máximos y mínimos son niveles vistos en reportes intradía, no oficiales.",
+  "datos": [
+   {"concepto": "Viernes 11, apertura", "valor": "No disponible"},
+   {"concepto": "Viernes 11, máximo", "valor": "~105.63 observado"},
+   {"concepto": "Viernes 11, mínimo", "valor": "~104.95 observado"},
+   {"concepto": "Viernes 11, cierre", "valor": "105.51 (-0.15%)"},
+   {"concepto": "Domingo 13", "valor": "Sin sesión regular"},
+   {"concepto": "Hoy, apertura (Asia)", "valor": "~105.49"},
+   {"concepto": "Hoy, máximo", "valor": "105.76–105.80"},
+   {"concepto": "Hoy, mínimo", "valor": "~105.49 observado"},
+   {"concepto": "Hoy 5:09 a. m. CDMX (6:09 a. m. ET)", "valor": "~105.70 (+0.18% calculado)"}
+  ]
+ },
+ "noticias": {
+  "ayer": "Viernes 11 (última sesión): el petróleo cayó cerca de 6% y redujo la prima de riesgo por Irán, los rendimientos bajaron y las acciones rebotaron; aun así, el dólar sumó su séptima semana al alza. La Fed subió 25 puntos base el miércoles 9, a 4.00–4.25%. Rendimientos del viernes (Tesoro): 2 años 4.74% (antes 4.78%); 10 años 4.88% (antes 4.93%). Goolsbee dijo que el avance en inflación se estancó; Cook ve dos o tres alzas más; Waller respaldó el alza y habló de otra en enero. Domingo 13: Kashkari dijo en CBS que no ve señales de una burbuja completa en la IA, aunque espera tropiezos. Irán afirmó que varios tanqueros chocaron con minas en Ormuz; el Comando Central de EE. UU. lo niega.",
+  "hoy": "Hasta las 7:00 a. m. ET: pesan la expectativa de más alzas de la Fed, la demanda de refugio y el rebote del petróleo por los incidentes en Ormuz. Los mercados esperan las decisiones del BCE, el BoE y el BoJ de esta semana. Rendimientos: 2 años 4.775% y 10 años 4.899% a las 3:45 a. m. CDMX (4:45 a. m. ET); el 10 años marcaba 4.903% a las 4:30 a. m. CDMX (5:30 a. m. ET). Probabilidad de alza en enero (CME FedWatch): 83% según FXStreet hoy; el viernes se reportaba entre 71% y 73.5%. Se firmó un gasto temporal que financia al gobierno hasta el 19 de marzo. Trump ofrecerá una cena a Xi el martes; la Casa Blanca no espera anuncios mayores."
+ },
+ "eventos_usd": [
+  {"bloque": "Ayer", "hora": "Vie 11, 10:11 a. m. CDMX (11:11 a. m. ET)", "evento": "Goolsbee (Fed)", "impacto": "Medio (clasificación propia)", "anterior": "No disponible", "pronostico": "No disponible", "real": "No aplica; DXY en 105.58 a las 12:31 p. m. ET"},
+  {"bloque": "Ayer", "hora": "Vie 11, 1:17 p. m. CDMX (2:17 p. m. ET)", "evento": "Cook (Fed)", "impacto": "Medio (clasificación propia)", "anterior": "No disponible", "pronostico": "No disponible", "real": "No aplica; DXY cerró en 105.51"},
+  {"bloque": "Ayer", "hora": "Vie 11, 2:41 p. m. CDMX (3:41 p. m. ET)", "evento": "Waller (Fed)", "impacto": "Medio (clasificación propia)", "anterior": "No disponible", "pronostico": "No disponible", "real": "No aplica; NQ en 26,358.75 a las 4:23 p. m. ET"},
+  {"bloque": "Pendiente", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Musalem (Fed de San Luis), en CNBC", "impacto": "Medio (clasificación propia)", "anterior": "No disponible", "pronostico": "No disponible", "real": "No disponible"},
+  {"bloque": "Pendiente", "hora": "10:30 a. m. CDMX (11:30 a. m. ET)", "evento": "Subasta de letras a 13 semanas, US$95 mil millones", "impacto": "Medio (según Helious)", "anterior": "4.255%", "pronostico": "4.211%", "real": "No disponible"},
+  {"bloque": "Pendiente", "hora": "10:30 a. m. CDMX (11:30 a. m. ET)", "evento": "Subasta de letras a 26 semanas, US$82 mil millones", "impacto": "Medio (según Helious)", "anterior": "4.39%", "pronostico": "No disponible", "real": "No disponible"}
+ ],
+ "nota_eventos": "El viernes 11 no hubo datos de impacto medio o alto, solo de bajo impacto. El domingo 13 no hubo eventos USD de calendario. Hoy no se había publicado ninguno hasta las 7:00 a. m. ET y no hay eventos de carpeta roja. ForexFactory no se consultó con éxito; el calendario viene de Helious, TipRanks y Garliss.",
+ "nasdaq": {
+  "texto": "El viernes, un dólar y unos rendimientos algo más bajos coincidieron con un rebote del Nasdaq. Es una asociación, no una causa demostrada.",
+  "puntos": [
+   "Viernes: el NQ diciembre subió 1.28% a 26,348.50. El Nasdaq-100 habría cerrado en 26,312.85 (+1.28%, una sola fuente) y el Nasdaq Composite en 23,587.96 (+1.09%). Nvidia y Broadcom lideraron el rebote de chips, aunque Nvidia tocó antes un mínimo de 19 meses.",
+   "La semana: el Composite cayó 2.48%, con el dólar al alza y un alza de la Fed de por medio.",
+   "Hoy, relación poco clara: el futuro abrió con ganancias (+0.3% a +0.45%), pasó a -0.1% hacia las 4:30 a. m. CDMX (5:30 a. m. ET) con el DXY subiendo, y a las 5:34 a. m. CDMX (6:34 a. m. ET) volvió a estar ligeramente positivo sin que el dólar cediera de forma clara."
+  ]
+ },
+ "niveles": [
+  {"concepto": "Contrato analizado", "valor": "MNQZ6 (diciembre), vence el viernes 18. El volumen pasa hoy a MNQH7 (marzo), cuyo precio no se consiguió. Los puntos del NQ equivalen a los del MNQ."},
+  {"concepto": "Sesión", "valor": "CME Globex, casi 24 horas"},
+  {"concepto": "Apertura del vie 11", "valor": "No disponible (a las 8:29 a. m. CDMX cotizaba en 26,043)"},
+  {"concepto": "Máximo del vie 11", "valor": "26,518.75 (una fuente)"},
+  {"concepto": "Mínimo del vie 11", "valor": "25,638.25"},
+  {"concepto": "Cierre del vie 11", "valor": "26,348.50 (otra fuente da 26,314.75)"},
+  {"concepto": "Jue 10 (referencia, una fuente)", "valor": "Apertura 26,588.25, máximo 27,033.25, mínimo 25,970.00, cierre 26,015.00"},
+  {"concepto": "Último dato verificado, 5:34 a. m. CDMX (6:34 a. m. ET)", "valor": "26,370.75"},
+  {"concepto": "Variación vs. cierre del viernes (calculada)", "valor": "+22.25 puntos (+0.08%)"},
+  {"concepto": "Mínimo de la noche hasta esa hora", "valor": "26,247.25"},
+  {"concepto": "Máximo de la noche", "valor": "No disponible"}
+ ],
+ "escenarios": [
+  {"tipo": "Alcista", "texto": "Condición a confirmar: aceptación sobre 26,420–26,473. Zona a vigilar: 26,518.75. Lo acompañaría: DXY bajo 105.45 y 10 años bajo 4.88%. Niveles del contrato de diciembre."},
+  {"tipo": "Neutral", "texto": "Condición a confirmar: rango entre 26,247 y 26,473. Zona a vigilar: 26,300–26,390. Lo acompañaría: espera de PPI y ventas minoristas. Niveles del contrato de diciembre."},
+  {"tipo": "Bajista", "texto": "Condición a confirmar: pérdida sostenida de 26,247. Zonas a vigilar: 25,970–26,015 y luego 25,638. Lo acompañaría: DXY sobre 105.78 y 10 años sobre 4.93%. Niveles del contrato de diciembre."}
+ ],
+ "agenda": [
+  {"hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Musalem"},
+  {"hora": "8:30 a. m. CDMX (9:30 a. m. ET)", "evento": "Apertura de Nueva York"},
+  {"hora": "10:30 a. m. CDMX (11:30 a. m. ET)", "evento": "Subastas de letras"},
+  {"hora": "Tras el cierre", "evento": "Resultados de Oracle (cotiza en NYSE, no en el Nasdaq-100, pero influye en el ánimo sobre IA)"},
+  {"hora": "Martes, 7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "PPI y Empire State"},
+  {"hora": "Martes, 6:00 y 9:00 a. m. CDMX (7:00 y 10:00 a. m. ET)", "evento": "Discursos de Bowman"},
+  {"hora": "Martes, 12:15 p. m. CDMX (1:15 p. m. ET)", "evento": "Discurso de Williams"},
+  {"hora": "Miércoles, 7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Ventas minoristas"},
+  {"hora": "Miércoles, 8:45 a. m. CDMX (9:45 a. m. ET)", "evento": "PMI preliminar"},
+  {"hora": "Jueves, 7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Solicitudes de desempleo; resultados de Micron"}
+ ],
+ "conclusion": "El viernes el NQ rebotó 1.28% con dólar y rendimientos algo más bajos. Hoy el DXY vuelve a subir y el futuro está casi plano. Vigila 26,247 abajo y 26,473–26,519 arriba; Musalem a las 7:30 a. m. CDMX; DXY 105.78 y 10 años 4.93%. Antes de operar, confirma si tu gráfica está en diciembre o en marzo y espera confirmación del precio.",
+ "fuentes": [
+  {"titulo": "Reuters vía WBOW: futuros premercado", "url": "https://1027wbow.com/2026/12/14/us-stock-futures-muted-as-ai-stocks-steady-after-selloff/"},
+  {"titulo": "Newsquawk: apertura de EE. UU.", "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---14th-december-2026"},
+  {"titulo": "Newsquawk: apertura europea", "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---14th-december-2026"},
+  {"titulo": "investingLive: niveles de NQ", "url": "https://investinglive.com/education/nasdaq-prop-trading-today-three-setups-to-watch-but-don-t-chase-the-rebound/"},
+  {"titulo": "TipRanks: petróleo, Musalem y subastas", "url": "https://tipranks.com/news/oil-rebounds-on-hormuz-supply-fears-ahead-of-opec-report-as-markets-eye-feds-musalem-and-bill-auctions"},
+  {"titulo": "Saxo: Morning Brew", "url": "https://home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-14-2026-14122026"},
+  {"titulo": "FXStreet: oro y dólar", "url": "https://www.fxstreet.com/news/gold-struggles-to-attract-buyers-amid-hawkish-fed-outlook-strong-us-dollar-202612141109"},
+  {"titulo": "FXEmpire: DXY", "url": "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-holds-105-45-as-eur-usd-waits-on-ecb-gbp-usd-tests-1-2896-1651996"},
+  {"titulo": "Trading Economics: dólar", "url": "https://tradingeconomics.com/united-states/currency"},
+  {"titulo": "Business Recorder: dólar", "url": "https://www.brecorder.com/news/40453504/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions"},
+  {"titulo": "ATFX: cierre del DXY", "url": "https://www.atfxcapital.com/en/analysis/market-news/20261214-daily-market-highlight"},
+  {"titulo": "The Library: cierre forex 11 dic", "url": "https://thelibraryestate.com/forex-day-close-report-dollar-extends-weekly-winning-streak-as-oil-plunge-eases-risk-premium-dec-11-2026/"},
+  {"titulo": "The Fed Up Report: 11 dic", "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-friday"},
+  {"titulo": "Investrade: 11 dic", "url": "https://investrade.com/market-review-december-11-2026/"},
+  {"titulo": "Edge Consultancy: 11 dic", "url": "https://edgeconsultancykw.com/us-market-wrap-11-december-2026/"},
+  {"titulo": "Company Chronicle: cierres", "url": "https://thecompanychronicle.com/story/the-nightcap-december-11-2026"},
+  {"titulo": "Cove Trader: niveles NQ", "url": "https://covetrader.com/market-recap-friday-december-11-2026/"},
+  {"titulo": "ES/NQ Swing Trader", "url": "https://swingingfutures.substack.com/p/weekly-post-12122026"},
+  {"titulo": "The Shmuts: NQ del jueves", "url": "https://theshmuts.substack.com/p/nq-daily-brief-friday-121126"},
+  {"titulo": "TokenPost: rendimientos", "url": "https://www.tokenpost.com/news/investing/74505"},
+  {"titulo": "Fulton Sun: Kashkari", "url": "https://www.fultonsun.com/news/2026/dec/14/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-a-bubble/"},
+  {"titulo": "Premarket Daily: tasa de la Fed", "url": "https://premarketdaily.com/2026/12/14/oracle-earnings-test-ai-trade-while-crude-oils-collapse-lifts-futures/"},
+  {"titulo": "Helious: calendario semana actual", "url": "https://helious.io/calendar/2026-w51"},
+  {"titulo": "Helious: calendario semana previa", "url": "https://helious.io/calendar/2026-w50"},
+  {"titulo": "Garliss: calendario", "url": "https://cscottgarliss.substack.com/p/economic-calendar-for-the-week-of-f6b"},
+  {"titulo": "TalkMarkets: pronósticos", "url": "https://talkmarkets.com/article/economic-data-forecasts-for-the-week-of-dec-14-2026"},
+  {"titulo": "SpxyTrader: roll", "url": "https://spxytrader.com/nq-futures-rollover-calendar"}
+ ],
+ "aviso": "Reporte informativo; no constituye asesoría financiera.",
+ "mapa": {
+  "titulo": "DXY: niveles a vigilar",
+  "actualizado": "Precio de las 6:09 a. m. ET",
+  "precio": {"valor": 105.70, "etiqueta": "Ahora ≈105,70"},
+  "niveles": [
+   {"valor": 105.80, "valor2": 105.76, "etiqueta": "105,76–105,80 Máximo de hoy"},
+   {"valor": 105.78, "etiqueta": "105,78 Nivel a vigilar"},
+   {"valor": 105.63, "etiqueta": "105,63 Máximo del viernes"},
+   {"valor": 105.51, "etiqueta": "105,51 Cierre del viernes"},
+   {"valor": 105.49, "etiqueta": "105,49 Mínimo de hoy"},
+   {"valor": 105.45, "etiqueta": "105,45 Nivel a vigilar"},
+   {"valor": 104.95, "etiqueta": "104,95 Mínimo del viernes"}
+  ],
+  "flechas": [],
+  "nota": "Dibujo de niveles tomados del reporte; no es un pronóstico ni una señal. Las flechas muestran hacia dónde apuntan los niveles, no su probabilidad."
+ }
+}
