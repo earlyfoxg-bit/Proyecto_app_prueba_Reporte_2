@@ -1,0 +1,124 @@
+{
+ "titulo": "Reporte DXY y MNQ - 2026-12-15",
+ "fecha": "2026-12-15",
+ "generado": "Martes 15-dic-2026; fuentes consultadas aprox. de 5:00 a 6:10 a. m. CDMX (6:00–7:10 a. m. ET).",
+ "resumen": "El DXY cerró ayer en 105.92 (+0.39%) y hoy prueba 106.00, su nivel más alto en unos 21 meses. El Nasdaq-100 (QQQ) cayó 1.37% ayer y hoy los futuros rebotan cerca de 0.6% tras los resultados de Oracle. Hoy se publica el PPI de noviembre a las 7:30 a. m. CDMX (8:30 a. m. ET).",
+ "dxy": {
+  "texto": "El dólar cerró ayer con alza de 0.39% en 105.92 y hoy sigue firme, probando 106.00, su nivel más alto en unos 21 meses (desde marzo de 2025). Para hoy las fuentes difieren por el momento de captura (105.96 vs 106.04); el contrato de futuros del DXY cotizaba ~105.64 (+0.05%) a las 2:45 a. m. ET porque el futuro y el índice spot no marcan el mismo nivel. No hay segunda fuente para el máximo y mínimo de hoy.",
+  "datos": [
+   {"concepto": "Viernes 11-dic (referencia), apertura", "valor": "105.63"},
+   {"concepto": "Viernes 11-dic, máximo", "valor": "105.70"},
+   {"concepto": "Viernes 11-dic, mínimo", "valor": "104.95"},
+   {"concepto": "Viernes 11-dic, cierre", "valor": "105.51 (-0.15%)"},
+   {"concepto": "Ayer lunes 14-dic, apertura", "valor": "105.49"},
+   {"concepto": "Ayer lunes 14-dic, máximo", "valor": "105.96"},
+   {"concepto": "Ayer lunes 14-dic, mínimo", "valor": "105.45"},
+   {"concepto": "Ayer lunes 14-dic, cierre", "valor": "105.92 (+0.39%)"},
+   {"concepto": "Hoy martes 15-dic, apertura", "valor": "105.96"},
+   {"concepto": "Hoy, máximo (hasta ~6:00 a. m. ET)", "valor": "106.08"},
+   {"concepto": "Hoy, mínimo (hasta ~6:00 a. m. ET)", "valor": "105.89"},
+   {"concepto": "Hoy, última lectura citada", "valor": "105.96 (una fuente muestra 106.04); variación +0.04% a +0.11%"},
+   {"concepto": "Impulso: Fed restrictiva", "valor": "El 9-dic subió 25 pb a 4.00%–4.25%; su proyección mediana implica dos alzas más en 2027. Según LSEG, el mercado asigna 83% a otra alza en enero."},
+   {"concepto": "Impulso: aversión al riesgo", "valor": "La venta de acciones ligadas a IA (Nscale pausó un centro de datos) coincidió con un dólar más fuerte, aunque bajaron el petróleo y los rendimientos largos. Son asociaciones observadas, no causalidad demostrada."},
+   {"concepto": "Técnico (FXStreet)", "valor": "Resistencias 106.00, 106.50 y 107.15; soportes 104.55, 103.55 y 102.60; RSI ~72–74 (sobrecompra). ING ve un avance hacia 106.50 esta semana; Ebury y OCBC creen que el efecto de las expectativas de tasas ya está en buena parte descontado."}
+  ]
+ },
+ "noticias": {
+  "ayer": "Lunes 14-dic, cierre de Wall Street (CNBC vía StockTitan): S&P 500 -1.15% en 6,984.58; Nasdaq Composite -1.18% en 23,308.75; Dow -494.33 pts (-1.01%) en 48,499.55; QQQ -1.37%, tras haber subido 0.70% a las 11:01 a. m. ET. Cayeron JPMorgan (-2.91%), Bank of America (-2.36%) y Wells Fargo (-2.21%). Motivos citados: temor por ciberataques al sistema financiero, dudas sobre el financiamiento de la IA (Nscale pausó un centro de datos) y la perspectiva de más alzas de la Fed. La semana previa el S&P 500 cayó 3.2% y el Nasdaq Composite 2.5%. Los rendimientos a 2, 10 y 30 años cerraron 3 pb abajo. Oracle reportó después del cierre: ingresos del 2T fiscal de US$22.1 mil millones (+38% anual), ingresos de infraestructura en la nube de US$10.0 mil millones (+146%) y obligaciones de desempeño pendientes de US$638 mil millones; la acción subió 0.64%–1.37% en horario extendido. Contexto de la Fed: Waller dijo el viernes 11-dic que el SEP implica 2 o 3 alzas más en 2027.",
+  "hoy": "Hasta las 7:00 a. m. ET: rendimientos (CNBC, 2:26 a. m. ET) 10 años 4.8631% sin cambio, 2 años 4.7253% (-1 pb), 30 años 5.2487%; Trading Economics muestra 10 años 4.87% y 2 años 4.73% (diferencia de horario de captura). Futuros del Nasdaq-100: +0.63% (26,426.75) a las 4:59 a. m. ET según Finviz; CNBC citó +0.83% en algún momento de la madrugada; rebote tras Oracle. El dólar marca un máximo de ~21 meses cerca de 106.00 con el mercado descontando dos alzas más de la Fed en 2027. El diferencial 2-10 años es de ~12–13 pb, cercano a su mínimo de dos años. Subastas del Tesoro de hoy: No disponible. Ninguna publicación USD de impacto medio o alto había salido antes de las 7:00 a. m. ET."
+ },
+ "eventos_usd": [
+  {"bloque": "Pendiente", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "PPI m/m nov", "impacto": "Alto", "anterior": "0.3%", "pronostico": "-0.2%", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "PPI subyacente m/m nov", "impacto": "Alto", "anterior": "0.3%", "pronostico": "0.2%", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "PPI a/a nov (subyacente a/a: previo 5.0%, pron. 5.1% según Rio Times)", "impacto": "Alto", "anterior": "6.5% (ActionForex)", "pronostico": "No disponible", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Índice Empire State dic", "impacto": "Medio (clasificación propia)", "anterior": "7.8", "pronostico": "10.3 (Rio Times: 9.5)", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "9:00 a. m. CDMX (10:00 a. m. ET)", "evento": "Bowman (Fed) habla", "impacto": "Medio (clasificación propia)", "anterior": "No disponible", "pronostico": "No disponible", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "12:15 p. m. CDMX (1:15 p. m. ET)", "evento": "Williams (Fed de Nueva York) habla", "impacto": "Medio (clasificación propia)", "anterior": "No disponible", "pronostico": "No disponible", "real": "Pendiente"}
+ ],
+ "nota_eventos": "Ayer (14-dic) no se encontraron eventos USD de impacto medio o alto programados; el calendario de la semana comienza con el PPI de hoy. Hoy no había salido ninguno de impacto medio o alto antes de las 7:00 a. m. ET. Investing.com menciona una intervención de Bowman a las 7:00 a. m. ET, pero otra nota la sitúa solo a las 10:00 a. m. ET, así que no se toma como confirmada. Los PPI son la primera prueba de inflación tras el CPI de noviembre (-0.1% m/m, 3.7% a/a; subyacente +0.2% m/m, 2.9% a/a, publicado el 10-dic) y la alza de la Fed. La reacción de DXY y MNQ a estos datos todavía no existe: se publican después del corte de este reporte.",
+ "nasdaq": {
+  "texto": "Ayer el Nasdaq-100 cayó pese a que los rendimientos bajaron, así que la relación con el dólar y los bonos no fue clara; hoy los futuros rebotan con el dólar en máximos. Todo lo siguiente son asociaciones observadas, no causalidad demostrada.",
+  "puntos": [
+   "Ayer (14-dic): QQQ cerró -1.37% (era +0.70% a las 11:01 a. m. ET). El dólar subió 0.39% y el rendimiento a 10 años bajó ~3 pb. Pesaron más las ventas de bancos, el temor por la financiación de la IA y la expectativa de más alzas de la Fed. Lectura: relación no clara; el factor dominante parece haber sido la aversión al riesgo.",
+   "Hoy (15-dic, hasta 7:00 a. m. ET): los futuros del Nasdaq-100 suben (+0.63% a las 4:59 a. m. ET; CNBC citó +0.83%) mientras el DXY marca máximos de ~21 meses cerca de 106.00. Dólar y futuros subiendo a la vez también es una relación no clara; el rebote coincide con los resultados de Oracle y con rendimientos estables.",
+   "Presión de fondo: con tasas de la Fed en 4.00%–4.25%, un 10 años cerca de 4.86% y un dólar sobrecomprado según RSI, el entorno sigue siendo restrictivo para valoraciones de crecimiento. Si el PPI sorprende al alza, el escenario de más alzas y dólar fuerte ganaría peso; uno débil daría margen a un descenso de rendimientos (Investing.com plantea que un PPI negativo apoyaría la tesis de pausa tras enero)."
+  ]
+ },
+ "niveles": [
+  {"concepto": "Contrato y sesión", "valor": "El MNQ replica al NQ en puntos (1 punto MNQ = US$2, 1 punto NQ = US$20). CME cotizaba como contrato principal el NQH7 (marzo 2027) el 14-dic; el diciembre (MNQZ6) vence el viernes 18-dic y el relevo (roll) estaba en curso. No se pudo confirmar en una fuente oficial cuál contrato tuvo más volumen el 14-dic. Sesión: CME Globex de 24 horas."},
+  {"concepto": "Liquidación vie 11-dic (NQH7)", "valor": "26,599.00 (calculado: 26,705.75 menos 106.75)"},
+  {"concepto": "Apertura lun 14-dic", "valor": "No disponible"},
+  {"concepto": "Máximo lun 14-dic", "valor": "No disponible (se vio al menos 26,831.75 en una instantánea intradía, no es el máximo final)"},
+  {"concepto": "Mínimo lun 14-dic", "valor": "No disponible"},
+  {"concepto": "Liquidación lun 14-dic", "valor": "26,260.75 (CME: 26,343.50 menos 82.75); Finviz coincide en ~26,260.50"},
+  {"concepto": "Variación lun 14-dic", "valor": "-1.27% (calculada vs liquidación del viernes)"},
+  {"concepto": "Actual (4:59 a. m. ET, última lectura)", "valor": "26,426.75 (Finviz; no hay cotización exacta de las 7:00 a. m. ET)"},
+  {"concepto": "Variación hoy vs liquidación previa", "valor": "+0.63% (Finviz, 4:59 a. m. ET)"},
+  {"concepto": "Discrepancias descartadas", "valor": "Yahoo Finance (NQ=F, diciembre) muestra una fila del 14-dic con cierre 26,379.25 y máximo/mínimo 26,560.00/26,247.25, e Investing.com muestra 26,618.00 con -0.03%. Son capturas desactualizadas o de otro contrato y no cuadran con el -1.37% del QQQ, por lo que se descartaron como niveles."}
+ ],
+ "escenarios": [
+  {"tipo": "Alcista", "texto": "PPI m/m en -0.2% o menos y subyacente en 0.2% o menos; rendimientos a la baja; DXY sin superar 106.00 y rechazado. El rebote de premercado se sostiene y el índice puede acercarse a la liquidación del viernes (26,599), que actúa como referencia al alza."},
+  {"tipo": "Bajista", "texto": "PPI por encima del pronóstico; DXY rompe 106.00–106.50; vuelve la venta en bancos y en IA. El índice devuelve el rebote y retoma la zona de la liquidación de ayer (26,260.75) o la pierde."},
+  {"tipo": "Neutral", "texto": "PPI en línea; reacción pequeña; liquidez baja de fin de año. Rango entre la liquidación de ayer y la del viernes, con movimientos bruscos alrededor de Bowman y Williams."}
+ ],
+ "agenda": [
+  {"hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "PPI y PPI subyacente de noviembre; índice Empire State"},
+  {"hora": "8:30 a. m. CDMX (9:30 a. m. ET)", "evento": "Apertura de la sesión regular de Nueva York (cierra a las 3:00 p. m. CDMX / 4:00 p. m. ET)"},
+  {"hora": "9:00 a. m. CDMX (10:00 a. m. ET)", "evento": "Bowman, de la Fed"},
+  {"hora": "12:15 p. m. CDMX (1:15 p. m. ET)", "evento": "Williams, de la Fed de Nueva York"},
+  {"hora": "Hoy", "evento": "Resultados corporativos: Oracle ya reportó ayer; su reacción y la de otros nombres de IA pesan en el Nasdaq-100. No se encontraron otros resultados de peso hoy. Subastas del Tesoro: No disponible"},
+  {"hora": "Miércoles 16-dic, 7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Ventas minoristas de noviembre (pronóstico 0.0% vs 0.2% previo; subyacente -0.1% vs 0.6%)"},
+  {"hora": "Miércoles 16-dic, 8:45 a. m. CDMX (9:45 a. m. ET)", "evento": "PMI S&P Global flash"},
+  {"hora": "Jueves 17-dic", "evento": "Resultados de Micron"}
+ ],
+ "conclusion": "Ayer el Nasdaq-100 cayó ~1.4% con el dólar al alza y rendimientos a la baja; hoy los futuros rebotan ~0.6% con el DXY en máximos de 21 meses. La sesión depende del PPI de las 7:30 a. m. CDMX (8:30 a. m. ET), de si el DXY supera 106.00 o es rechazado, y de la reacción a Bowman (9:00 a. m. CDMX) y Williams (12:15 p. m. CDMX). Niveles a vigilar en NQH7/MNQH7: 26,260.75 (liquidación de ayer), ~26,427 (premercado) y 26,599.00 (liquidación del viernes); en el DXY: 106.00, 106.50 y 107.15 arriba y 104.55 abajo. Espera confirmación del precio antes de actuar. El reporte usa datos hasta ~7:00 a. m. ET; el máximo, mínimo y apertura del MNQ de ayer quedaron como No disponible.",
+ "fuentes": [
+  {"titulo": "DXY, historial diario (dealplexus.com)", "url": "https://www.dealplexus.com/markets/usd-index-dxy"},
+  {"titulo": "Dollar Index near 106 (FXStreet)", "url": "https://www.fxstreet.com/analysis/us-dollar-index-near-106-analyst-says-the-rally-is-becoming-increasingly-stretched-202612151111"},
+  {"titulo": "DXY 21-month high (FinScans)", "url": "https://finscans.com/news/2026/12/15/usdjpy-holds-near-16200-as-dollar-index-hits-21-month-high"},
+  {"titulo": "United States Dollar quote (Trading Economics)", "url": "https://tradingeconomics.com/united-states/currency"},
+  {"titulo": "DXY futures 105.64 (Investing.com vía coingabbar)", "url": "https://www.coingabbar.com/en/us-dollar-index-21-month-high-crypto-market-impact"},
+  {"titulo": "Stock Market Today, 14-dic (StockTitan, basado en CNBC)", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026"},
+  {"titulo": "Stock futures higher, live updates (CNBC)", "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"},
+  {"titulo": "Treasury yields steady (CNBC)", "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html"},
+  {"titulo": "Treasury yield spread (WSJ vía Yahoo Finance)", "url": "https://finance.yahoo.com/economy/policy/articles/u-two-10-yield-spread-095000016.html"},
+  {"titulo": "10-Year Treasury (FRED DGS10)", "url": "https://fred.stlouisfed.org/series/dgs10"},
+  {"titulo": "Treasury par yield (stockmarketwatch.com)", "url": "https://stockmarketwatch.com/bonds"},
+  {"titulo": "Tasa 10 años (Trading Economics)", "url": "https://tradingeconomics.com/united-states/government-bond-yield"},
+  {"titulo": "E-mini Nasdaq-100, cotización (CME Group)", "url": "https://www.cmegroup.com/markets/equities/nasdaq/e-mini-nasdaq-100/quotes"},
+  {"titulo": "E-mini Nasdaq-100, volumen e interés abierto (CME Group)", "url": "https://www.cmegroup.com/markets/equities/nasdaq/e-mini-nasdaq-100.volume.html"},
+  {"titulo": "Nasdaq 100 futures (Finviz)", "url": "https://finviz.com/futures?t=NQ&p=d"},
+  {"titulo": "Nasdaq 100 futures histórico (Investing.com)", "url": "https://www.investing.com/indices/nq-100-futures-historical-data"},
+  {"titulo": "NQ=F (Yahoo Finance)", "url": "https://finance.yahoo.com/quote/NQ=F/history/"},
+  {"titulo": "PPI y calendario (Investing.com)", "url": "https://ph.investing.com/news/stock-market-news/us-economic-data-and-fed-speakers-to-watch-this-week-93CH-2752541"},
+  {"titulo": "PPI en el día (Investing.com)", "url": "https://ph.investing.com/news/stock-market-news/ppi-data-and-fed-speakers-headline-tuesdays-us-economic-calendar-93CH-2752501"},
+  {"titulo": "Eco Data 15-dic (ActionForex)", "url": "https://actionforex.com/economic-calendar/663903-eco-data-12-15-26"},
+  {"titulo": "PPI y ventas minoristas (Admiral Markets)", "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/us-ppi-and-retail-sales-preview-15-16-december-2026"},
+  {"titulo": "Agenda semanal (Gotrade)", "url": "https://heygotrade.com/en/news/weekly-economic-outlook-2026-12-14"},
+  {"titulo": "Calendario 14–18 dic (Xoomar)", "url": "https://xoomar.com/markets/calendar"},
+  {"titulo": "Rio Times: briefing económico 15-dic", "url": "https://riotimesonline.com/global-economy-briefing-december-15-2026"},
+  {"titulo": "Waller, 11-dic (Newsquawk)", "url": "https://www.newsquawk.com/headlines/feds-waller-voter-asked-why-he-supported-a-25bps-rate-hike-says-sep-shows-fed-needs-to-hike-two-or-three-further-times-in-2027-decision-kept-market-pricing-where-it-should-be"},
+  {"titulo": "Decisión de la Fed del 9-dic (FedRateCalc)", "url": "https://fedratecalc.com/fomc-meeting-schedule/december-2026/"},
+  {"titulo": "Oracle y Micron esta semana (CryptoBriefing)", "url": "https://cryptobriefing.com/oracle-micron-earnings-ppi-inflation-data/"}
+ ],
+ "aviso": "Reporte informativo; no constituye asesoría financiera.",
+ "mapa": {
+  "titulo": "DXY: niveles a vigilar",
+  "actualizado": "Precio de las 6:00 a. m. ET",
+  "precio": {"valor": 105.96, "etiqueta": "Ahora ≈105,96"},
+  "niveles": [
+   {"valor": 107.15, "etiqueta": "107,15 Resistencia"},
+   {"valor": 106.50, "etiqueta": "106,50 Resistencia"},
+   {"valor": 106.08, "etiqueta": "106,08 Máximo de hoy"},
+   {"valor": 106.00, "etiqueta": "106,00 Resistencia"},
+   {"valor": 105.92, "etiqueta": "105,92 Cierre de ayer"},
+   {"valor": 105.89, "etiqueta": "105,89 Mínimo de hoy"},
+   {"valor": 105.45, "etiqueta": "105,45 Mínimo de ayer"},
+   {"valor": 104.55, "etiqueta": "104,55 Soporte"}
+  ],
+  "flechas": [
+   {"dir": "arriba", "hasta": 106.50, "texto": "Si el DXY supera 106,00: ING ve un avance hacia 106,50 esta semana"}
+  ],
+  "nota": "Dibujo de niveles tomados del reporte; no es un pronóstico ni una señal. Las flechas muestran hacia dónde apuntan los niveles, no su probabilidad."
+ }
+}
