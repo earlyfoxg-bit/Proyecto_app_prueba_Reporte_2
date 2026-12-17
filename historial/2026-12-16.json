@@ -1,0 +1,120 @@
+{
+ "titulo": "Reporte DXY y MNQ - 2026-12-16",
+ "fecha": "2026-12-16",
+ "generado": "Miércoles 16-dic-2026; corte 7:00 a. m. ET (6:00 a. m. CDMX). Fuentes consultadas hacia las 7:02 a 7:10 a. m. ET; algunas páginas eran copias almacenadas de horas previas.",
+ "resumen": "El dólar sube hoy y toca máximo desde marzo de 2025 (~106.3). Los futuros del Nasdaq rebotan cerca de +1% pese al dólar fuerte. Lo clave: ventas minoristas a las 7:30 a. m. CDMX (8:30 a. m. ET).",
+ "dxy": {
+  "texto": "Ayer (martes 15) ligera baja de ~-0.1%; hoy se fortalece ~+0.4% a +0.6%. Apertura y mínimo de ayer no disponibles (se probó Investing, Yahoo, Stooq, DealPlexus, TradingView y CNBC). La apertura, máximo y mínimo de hoy vienen de una sola fuente (DealPlexus), sin hora exacta.",
+  "datos": [
+   {"concepto": "Ayer mar 15, apertura", "valor": "No disponible"},
+   {"concepto": "Ayer mar 15, máximo", "valor": "106.11 (intradía reportado)"},
+   {"concepto": "Ayer mar 15, mínimo", "valor": "No disponible"},
+   {"concepto": "Ayer mar 15, cierre", "valor": "105.72 a 105.79 (dos fuentes); ligera baja, ~-0.1%"},
+   {"concepto": "Hoy mié 16, apertura", "valor": "105.82"},
+   {"concepto": "Hoy, máximo", "valor": "106.35"},
+   {"concepto": "Hoy, mínimo", "valor": "105.80"},
+   {"concepto": "Hoy, actual", "valor": "106.28 (Reuters); ~106.33 (otras); ~+0.4% a +0.6%"},
+   {"concepto": "Factor de ayer", "valor": "El PPI subyacente salió alto y Williams pidió más alzas. El DXY llegó a 106.11 y luego cedió."},
+   {"concepto": "Factor de hoy", "valor": "El mercado sigue descontando más alzas de la Fed (cerca de 80% de probabilidad para enero). La libra y el euro se debilitan tras sus datos, según Reuters."}
+  ]
+ },
+ "noticias": {
+  "ayer": "PPI general -0.1% mensual; subyacente +0.4%, el doble del 0.2% esperado. Anual: 5.7%. Williams (Fed de Nueva York): probablemente hará falta algo más de restricción el próximo año. Bowman no habló de política monetaria en su testimonio preparado ante el Senado. Rendimientos al cierre: 2 años ~4.69%, 10 años ~4.84% (el 10 años llegó cerca de 4.87% en la sesión). Contexto: la Fed subió la tasa 25 puntos base el 9 de diciembre, a 4.00%-4.25%.",
+  "hoy": "Rendimientos: 10 años ~4.84% a 4.85%, 2 años ~4.69%, casi sin cambio. Las bolsas asiáticas salieron mixtas, con rebote en tecnología. No se encontraron datos de EE. UU. de impacto medio o alto publicados antes de las 7:00 a. m. ET."
+ },
+ "eventos_usd": [
+  {"bloque": "Ayer", "hora": "6:00 a. m. CDMX (7:00 a. m. ET)", "evento": "Bowman, evento del FSB", "impacto": "Medio", "anterior": "No disponible", "pronostico": "No disponible", "real": "No disponible"},
+  {"bloque": "Ayer", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "PPI mensual, nov", "impacto": "Alto", "anterior": "0.3%", "pronostico": "-0.2%", "real": "-0.1%"},
+  {"bloque": "Ayer", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "PPI subyacente mensual", "impacto": "Alto", "anterior": "0.3%", "pronostico": "0.2%", "real": "0.4%"},
+  {"bloque": "Ayer", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Empire State, dic", "impacto": "Medio", "anterior": "7.8", "pronostico": "10.4 (otras: 9.5 y 10.7)", "real": "15.9"},
+  {"bloque": "Ayer", "hora": "9:00 a. m. CDMX (10:00 a. m. ET)", "evento": "Bowman en el Senado", "impacto": "Medio", "anterior": "No disponible", "pronostico": "No disponible", "real": "Sin guía monetaria"},
+  {"bloque": "Ayer", "hora": "12:15 p. m. CDMX (1:15 p. m. ET)", "evento": "Williams", "impacto": "Medio", "anterior": "No disponible", "pronostico": "No disponible", "real": "Apunta a más alzas"},
+  {"bloque": "Pendiente", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Ventas minoristas, nov (mensual)", "impacto": "Alto", "anterior": "0.2%", "pronostico": "0.0%", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Ventas sin autos", "impacto": "Alto", "anterior": "0.6%", "pronostico": "-0.1%", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Ventas subyacentes", "impacto": "Alto", "anterior": "0.6%", "pronostico": "0.4%", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "8:00 a. m. CDMX (9:00 a. m. ET)", "evento": "Bowman, cumbre de Yale", "impacto": "Medio", "anterior": "No disponible", "pronostico": "No disponible", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "8:15 a. m. CDMX (9:15 a. m. ET)", "evento": "Producción industrial, nov", "impacto": "Medio", "anterior": "-0.4%", "pronostico": "0.1%", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "8:45 a. m. CDMX (9:45 a. m. ET)", "evento": "PMI manufacturero S&P Global, dic (prelim.)", "impacto": "Alto", "anterior": "53.8", "pronostico": "54.0", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "8:45 a. m. CDMX (9:45 a. m. ET)", "evento": "PMI servicios S&P Global, dic (prelim.)", "impacto": "Alto", "anterior": "53.8", "pronostico": "54.5", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "9:00 a. m. CDMX (10:00 a. m. ET)", "evento": "Índice de vivienda NAHB, dic", "impacto": "Medio", "anterior": "25", "pronostico": "25", "real": "Pendiente"}
+ ],
+ "nota_eventos": "La importancia es clasificación propia; ForexFactory no se pudo consultar. Hoy no se encontró ningún dato de impacto medio o alto ya publicado. Reacciones de ayer: tras el PPI el DXY se mantuvo firme y el Nasdaq terminó a la baja; el 10 años subió hacia 4.87%; la del Empire State no es separable del PPI; Williams coincidió con la caída de la tarde. Los pronósticos de hoy vienen sobre todo de un solo calendario; la cifra general y sin autos coinciden con Invezz. Dato anterior del PPI mensual: el calendario muestra 0.3%, pero Quartz da 0.1% para octubre. El pronóstico 9.5 del Empire State es de Newsquawk.",
+ "nasdaq": {
+  "texto": "Los futuros suben cerca de 1% mientras el dólar también sube; no se observa la relación inversa habitual.",
+  "puntos": [
+   "Ayer: el Nasdaq-100 cerró en 25,728.48 (-0.86%) y el Composite en 23,106.43 (-0.87%). Oracle subió ~9.9%, pero Nvidia cayó ~3.6% a mínimo de 2026.",
+   "Dólar y rendimientos ayer: la presión se asoció más con el PPI, los rendimientos altos y el tono de la Fed. El DXY cerró casi plano, así que su relación con la caída no fue clara.",
+   "Hoy: los futuros suben cerca de 1% mientras el dólar también sube. No se observa la relación inversa habitual. Los rendimientos estables no han presionado."
+  ]
+ },
+ "niveles": [
+  {"concepto": "Contrato", "valor": "Marzo 2027 (MNQH7). El roll fue el lunes 14 y el de diciembre (MNQZ6) vence el viernes 18. Las cotizaciones son del NQ; el MNQ marca el mismo nivel en puntos."},
+  {"concepto": "Apertura de ayer", "valor": "No disponible"},
+  {"concepto": "Máximo de ayer", "valor": "No disponible"},
+  {"concepto": "Mínimo de ayer", "valor": "No disponible"},
+  {"concepto": "Cierre previo", "valor": "~26,016 (calculado: Yahoo 26,318.75 menos 302.50; TradingView implica ~26,057)"},
+  {"concepto": "Precio premercado", "valor": "26,318.75, +1.16% (Yahoo, hacia las 4:36 a. m. ET / 3:36 CDMX)"},
+  {"concepto": "Otra lectura", "valor": "26,286, +0.88% (TradingView, sin hora)"},
+  {"concepto": "Máximo nocturno", "valor": "26,363 (InvestingLive, hasta 2:00 a. m. ET)"},
+  {"concepto": "Mínimo nocturno", "valor": "25,811.50 (InvestingLive)"},
+  {"concepto": "Zona de valor del martes", "valor": "26,188 a 26,426; punto de control 26,280 (no son máximo ni mínimo)"},
+  {"concepto": "Aviso de precio", "valor": "No hay cotización del futuro fechada exactamente a las 7:00 a. m. ET; confirma en tu plataforma. El índice contado (25,728) queda por debajo del futuro de marzo; no mezcles sus niveles."}
+ ],
+ "escenarios": [
+  {"tipo": "Alcista", "texto": "Sostener sobre 26,363 y 26,426 tras los datos, con rendimientos a la baja. Referencias: 26,525, luego 26,650 (de un plan publicado para el martes; secundarias)."},
+  {"tipo": "Neutral", "texto": "Rotación entre 26,188 y 26,426. Referencia: punto de control 26,280."},
+  {"tipo": "Bajista", "texto": "Perder 26,188 con dólar y rendimientos subiendo. Referencias: ~26,016 a 26,057 y 25,811.50."}
+ ],
+ "agenda": [
+  {"hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Ventas minoristas de noviembre"},
+  {"hora": "8:00 a. m. CDMX (9:00 a. m. ET)", "evento": "Bowman, cumbre de Yale"},
+  {"hora": "8:15 a. m. CDMX (9:15 a. m. ET)", "evento": "Producción industrial de noviembre"},
+  {"hora": "8:45 a. m. CDMX (9:45 a. m. ET)", "evento": "PMI S&P Global de diciembre (preliminar)"},
+  {"hora": "9:00 a. m. CDMX (10:00 a. m. ET)", "evento": "Índice de vivienda NAHB"},
+  {"hora": "Hoy", "evento": "Resultados: Jabil antes de la apertura y Lennar al cierre (no son de gran peso en el Nasdaq-100)"},
+  {"hora": "Jueves 17-dic", "evento": "Resultados de Micron; sí puede mover al sector"}
+ ],
+ "conclusion": "Ayer hubo caída fuerte con inflación subyacente alta y Fed restrictiva. Hoy hay rebote en el premercado con el dólar en máximos. La sesión llega cargada: el dato de las 7:30 CDMX cae antes de la apertura, y los PMI a las 8:45 CDMX, 15 minutos después de ella. Vigila 26,188, 26,426 y 25,811.50, y espera confirmación del precio. Puede cambiar el panorama: ventas minoristas muy lejos del pronóstico, sorpresa en los PMI, comentarios de Bowman o noticias de Nvidia y del sector de IA. Esto no es una señal de compra o venta.",
+ "aviso": "Reporte informativo; no constituye asesoría financiera.",
+ "fuentes": [
+  {"titulo": "Reuters en Investing: dólar (actualizado)", "url": "https://www.investing.com/news/economy-news/dollarholds-groundas-traders-brace-for-more-rate-rises-5088739"},
+  {"titulo": "Reuters en Yahoo: dólar en Asia", "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-holds-ground-traders-brace-021115277.html"},
+  {"titulo": "DealPlexus: DXY", "url": "https://www.dealplexus.com/markets/usd-index-dxy"},
+  {"titulo": "Trading Economics: dólar", "url": "https://tradingeconomics.com/united-states/currency"},
+  {"titulo": "Trading Economics: rendimientos", "url": "https://tradingeconomics.com/united-states/government-bond-yield"},
+  {"titulo": "Brisk Markets: DXY", "url": "https://www.briskmarkets.com/blog/us-dollar-price-action-dxy-hits-21-month-high-before-retreating/"},
+  {"titulo": "The Fed Up Report: cierre del martes", "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c"},
+  {"titulo": "Eurasia Business News: cierre", "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/"},
+  {"titulo": "Saxo: Market Quick Take", "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"},
+  {"titulo": "Finviz: NDX", "url": "https://finviz.com/index/NDX"},
+  {"titulo": "Yahoo Finance: futuros en vivo", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"},
+  {"titulo": "TradingView: NQH2027", "url": "https://www.tradingview.com/symbols/CME_MINI-NQH2027/"},
+  {"titulo": "InvestingLive: NQ", "url": "https://investinglive.com/technical-analysis/prop-trading-nasdaq-today-as-an-early-major-bullish-reversal-may-be-in-play/"},
+  {"titulo": "InvestingLive: roll", "url": "https://investinglive.com/education/rollover-week-on-a-prop-challenge-why-yesterday-s-levels-can-cost-you-today"},
+  {"titulo": "NQ Wizard: plan del 15", "url": "https://thenqmarketwizard.substack.com/p/nq-trade-plan-1215-86b"},
+  {"titulo": "Invezz: antes de la apertura", "url": "https://invezz.com/news/2026/12/16/nasdaq-futures-surge-250-points-5-things-to-know-before-wall-street-opens/"},
+  {"titulo": "ZeroHedge (réplica): calendario semanal", "url": "https://ifttt.itbehere.com/2026/12/14/key-events-this-busy-week-ppi-retail-sales-pmis-oracle-and-central-banks-galore/"},
+  {"titulo": "FinScans: DXY y PMI", "url": "https://finscans.com/news/2026/12/16/us-dollar-index-holds-above-10600-as-fed-hike-bets-rise-to"},
+  {"titulo": "Quartz: PPI", "url": "https://qz.com/wholesale-prices-november-core-inflation-ppi-121526"},
+  {"titulo": "Advisor Perspectives: Empire State", "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/15/empire-state-manufacturing-survey-december-2026"},
+  {"titulo": "Kitco: Williams", "url": "https://www.kitco.com/news/off-the-wire/2026-12-15/feds-williams-says-some-further-tightening-us-monetary-policy-likely"},
+  {"titulo": "Newsquawk: Bowman", "url": "https://www.newsquawk.com/headlines/feds-bowman-does-not-comment-on-monetary-policy-economic-outlook-in-prepared-testimony"},
+  {"titulo": "Newsquawk: Empire State", "url": "https://www.newsquawk.com/headlines/us-ny-empire-state-manufacturing-index-dec-1590-vs-exp-95-prev-780"},
+  {"titulo": "Reserva Federal: calendario FOMC", "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"},
+  {"titulo": "US News: decisión de la Fed", "url": "https://www.usnews.com/news/economy/articles/2026-12-09/fed-raises-rates-says-more-to-come-in-2027"}
+ ],
+ "mapa": {
+  "titulo": "DXY: niveles a vigilar",
+  "actualizado": "Corte de las 7:00 a. m. ET",
+  "precio": {"valor": 106.28, "etiqueta": "Ahora ≈106,28"},
+  "niveles": [
+   {"valor": 106.35, "etiqueta": "106,35 Máximo de hoy"},
+   {"valor": 106.11, "etiqueta": "106,11 Máximo de ayer"},
+   {"valor": 105.82, "etiqueta": "105,82 Apertura de hoy"},
+   {"valor": 105.80, "etiqueta": "105,80 Mínimo de hoy"},
+   {"valor": 105.79, "valor2": 105.72, "etiqueta": "105,72–105,79 Cierre de ayer"}
+  ],
+  "flechas": [],
+  "nota": "Dibujo de niveles tomados del reporte; no es un pronóstico ni una señal. Las flechas muestran hacia dónde apuntan los niveles, no su probabilidad."
+ }
+}
