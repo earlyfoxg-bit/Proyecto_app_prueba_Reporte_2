@@ -1,0 +1,367 @@
+{
+ "titulo": "Reporte DXY y MNQ - 2026-12-21",
+ "fecha": "2026-12-21",
+ "generado": "Lunes 21-dic-2026, 6:07 a. m. CDMX (7:07 a. m. ET); fuentes consultadas entre las 6:08 y las 6:25 a. m. CDMX (7:08 y 7:25 a. m. ET).",
+ "resumen": "El dólar sigue fuerte pero hoy corrige ligeramente desde máximos de 21 meses: el DXY ronda 106.3 tras ocho semanas seguidas de alzas. Hoy no hay datos USD de impacto medio o alto antes de la apertura; el foco de la semana es el PCE de noviembre del miércoles. El Nasdaq-100 incorpora hoy a Anthropic y los futuros abrieron el domingo con +0.23%.",
+ "dxy": {
+  "texto": "El dólar sigue fuerte pero hoy corrige ligeramente desde máximos de 21 meses: el DXY cotiza alrededor de 106.3 (rango 106.27–106.39 según la fuente) tras ocho semanas seguidas de alzas, la racha más larga desde julio de 2023.",
+  "datos": [
+   {
+    "concepto": "Viernes 18-dic (última sesión completa)",
+    "valor": "Mínimo intradía 105.81; ~106.28 a media sesión; cierre exacto: No disponible. Octava alza semanal consecutiva"
+   },
+   {
+    "concepto": "Máximo reciente",
+    "valor": "106.65 (miércoles 16-dic), máximo de 21 meses (FXStreet)"
+   },
+   {
+    "concepto": "Ayer, domingo 20-dic (CDMX)",
+    "valor": "Sin sesión regular; una fuente de agregación muestra 106.09 (+0.12%) a las 6:00 p. m. CDMX (7:00 p. m. ET). Dato no confirmado por otra fuente"
+   },
+   {
+    "concepto": "Hoy, 7:00 a. m. ET",
+    "valor": "~106.27 (-0.2%) a 106.39 (plano), según Reuters e IC. Toma de utilidades antes de la semana corta de Navidad"
+   },
+   {
+    "concepto": "Apertura, máximo y mínimo de hoy",
+    "valor": "No disponible"
+   },
+   {
+    "concepto": "Fed",
+    "valor": "El 9-dic subió la tasa 25 pb a 4.00%–4.25% por unanimidad (12-0); la mediana de proyecciones apunta a 4.6% a finales de 2027. CME FedWatch: ~84%–85% de probabilidad de otra alza en la reunión del 26–27 de enero"
+   },
+   {
+    "concepto": "Rendimientos",
+    "valor": "Bono a 10 años ~4.98%; bono a 2 años ~4.81%"
+   },
+   {
+    "concepto": "Divisas rivales",
+    "valor": "EUR/USD ~1.067–1.069, cerca de mínimos de 21 meses; USD/JPY ~161.70"
+   },
+   {
+    "concepto": "Matiz",
+    "valor": "Analistas citados por Reuters (Goldman Sachs) esperan un dólar más débil en 2027, pero hoy los datos y el diferencial de tasas favorecen al dólar"
+   }
+  ]
+ },
+ "noticias": {
+  "ayer": "Domingo 20-dic: sin datos ni publicaciones de EE. UU.; solo operó el arranque de futuros en la tarde-noche. Referencia del viernes 18-dic (última sesión completa): vencimiento récord de opciones y futuros (quadruple witching), con rebalanceo del S&P 500 y reconstitución anual del Nasdaq-100; Anthropic (ANT) cerró en 155.07 dólares (+12.78%). John Williams (Fed, con voto) dijo que hacen falta tasas algo más altas y que la demanda presiona la inflación. Micron cerró -6.22% pese a un trimestre récord; Nike -6.65%. Rendimientos al cierre semanal: 10 años ~4.98% (+~10 pb en la semana) y 2 años ~4.81% (+~6 pb); cierres exactos: No disponible.",
+  "hoy": "Hasta las 7:00 a. m. ET: sin datos USD de impacto medio o alto publicados. Reuters/Business Recorder reporta el 10 años en 4.9832% (+0.8 pb) en la mañana de Asia. Petróleo Brent ~90.6 dólares; oro ~3,660–3,678 dólares. Hoy hay anuncio de la tasa LPR de China (se espera sin cambios) y habla Lane (BCE), ambos no USD."
+ },
+ "eventos_usd": [
+  {
+   "bloque": "Ayer",
+   "hora": "—",
+   "evento": "Sin eventos USD medio/alto (domingo 20-dic)",
+   "impacto": "—",
+   "anterior": "—",
+   "pronostico": "—",
+   "real": "—"
+  },
+  {
+   "bloque": "Ayer",
+   "hora": "No disponible",
+   "evento": "Declaraciones de Williams (Fed, con voto), referencia viernes 18-dic",
+   "impacto": "Medio (clasificación propia)",
+   "anterior": "—",
+   "pronostico": "—",
+   "real": "Tono restrictivo; DXY ~106.3 y Nasdaq-100 +1.53% ese día (asociación, no causalidad)"
+  },
+  {
+   "bloque": "Hoy",
+   "hora": "—",
+   "evento": "Ya publicados: ninguno medio/alto",
+   "impacto": "—",
+   "anterior": "—",
+   "pronostico": "—",
+   "real": "—"
+  },
+  {
+   "bloque": "Pendiente",
+   "hora": "7:30 a. m. CDMX (8:30 a. m. ET)",
+   "evento": "Índice de Actividad Nacional de la Fed de Chicago (nov.)",
+   "impacto": "Bajo (clasificación propia; solo contexto)",
+   "anterior": "No disponible",
+   "pronostico": "No disponible",
+   "real": "—"
+  },
+  {
+   "bloque": "Pendiente",
+   "hora": "Por confirmar",
+   "evento": "Discursos de funcionarios de la Fed",
+   "impacto": "Medio",
+   "anterior": "—",
+   "pronostico": "—",
+   "real": "No encontré ninguno programado"
+  },
+  {
+   "bloque": "Pendiente",
+   "hora": "Martes 22-dic, 9:00 a. m. CDMX (10:00 a. m. ET)",
+   "evento": "Confianza del consumidor, Conference Board (dic.)",
+   "impacto": "Alto (clasificación propia)",
+   "anterior": "103.3",
+   "pronostico": "No disponible",
+   "real": "—"
+  },
+  {
+   "bloque": "Pendiente",
+   "hora": "Martes 22-dic, 12:00 p. m. CDMX (1:00 p. m. ET)",
+   "evento": "Subasta de notas a 20 años (16 mil millones de dólares)",
+   "impacto": "Medio (clasificación propia)",
+   "anterior": "—",
+   "pronostico": "—",
+   "real": "—"
+  },
+  {
+   "bloque": "Pendiente",
+   "hora": "Miércoles 23-dic, 7:30 a. m. CDMX (8:30 a. m. ET)",
+   "evento": "PCE general y subyacente (nov.), ingresos y gasto personal",
+   "impacto": "Alto",
+   "anterior": "Subyacente 0.3% m/m y 3.3% a/a; general 3.8% a/a",
+   "pronostico": "Subyacente 0.2% m/m y 3.3% a/a (algunas estimaciones 3.4%); general 3.7% a/a",
+   "real": "—"
+  },
+  {
+   "bloque": "Pendiente",
+   "hora": "Miércoles 23-dic, 7:30 a. m. CDMX (8:30 a. m. ET)",
+   "evento": "PIB 3T, tercera estimación",
+   "impacto": "Alto",
+   "anterior": "4.3% anualizado",
+   "pronostico": "No disponible",
+   "real": "—"
+  },
+  {
+   "bloque": "Pendiente",
+   "hora": "Miércoles 23-dic, 7:30 a. m. CDMX (8:30 a. m. ET)",
+   "evento": "Pedidos de bienes duraderos (nov.)",
+   "impacto": "Medio (clasificación propia)",
+   "anterior": "No disponible",
+   "pronostico": "No disponible",
+   "real": "—"
+  },
+  {
+   "bloque": "Pendiente",
+   "hora": "Miércoles 23-dic, 9:00 a. m. CDMX (10:00 a. m. ET)",
+   "evento": "Ventas de viviendas nuevas (nov.)",
+   "impacto": "Medio (clasificación propia)",
+   "anterior": "Octubre +14.2%",
+   "pronostico": "Cerca de -6%",
+   "real": "—"
+  },
+  {
+   "bloque": "Pendiente",
+   "hora": "Miércoles 23 o jueves 24-dic, 7:30 a. m. CDMX (8:30 a. m. ET)",
+   "evento": "Solicitudes de subsidio por desempleo (las fuentes discrepan en el día: Plus500 dice miércoles; Newsquawk jueves)",
+   "impacto": "Medio",
+   "anterior": "181,000",
+   "pronostico": "No disponible",
+   "real": "—"
+  },
+  {
+   "bloque": "Pendiente",
+   "hora": "Miércoles 30-dic, 1:00 p. m. CDMX (2:00 p. m. ET)",
+   "evento": "Actas de la Fed (reunión 8–9 dic.)",
+   "impacto": "Medio/alto",
+   "anterior": "—",
+   "pronostico": "—",
+   "real": "—"
+  }
+ ],
+ "nota_eventos": "Clasificación del impacto: la fuente consultada (Investrade, Plus500, Newsquawk) no rotula el color, por lo que es clasificación propia. ForexFactory abrió pero no mostró eventos USD para hoy; Trading Economics no cargó el detalle. Eventos de impacto medio/alto de hoy: ninguno confirmado antes de la sesión de Nueva York; el siguiente dato fuerte es la confianza del consumidor de mañana.",
+ "nasdaq": {
+  "texto": "La semana pasada el Nasdaq subió con fuerza pese a un dólar firme y rendimientos cerca de 5%, así que la relación dólar/rendimientos contra Nasdaq no fue clara; lo que dominó fue el rebote de chips e IA.",
+  "puntos": [
+   "Viernes 18-dic: Nasdaq-100 +1.53%, QQQ +1.57%, Nasdaq Composite +1.92% a 24,888.18 y S&P 500 +1.46% a 7,301.33. Mejor racha de tres días desde abril de 2025 (S&P 500 +5.9%, Nasdaq +7.7%); en la semana, Nasdaq Composite +5.51%. El VIX cerró en 17.39 (23.25 una semana antes).",
+   "Dólar y rendimientos: en la misma semana el DXY marcó máximos de 21 meses y el 10 años subió ~10 pb, lo que normalmente es un viento en contra para tecnología; esta vez no frenó el rebote.",
+   "Dentro del índice: Micron -6.22% el viernes tras un trimestre récord, aunque los semiconductores (SOXX) quedaron planos (-0.03%).",
+   "Hoy: el Nasdaq-100 incorpora a Anthropic, General Motors, Hilton y Kimberly-Clark y retira a CoreWeave, Alnylam, DexCom, Microchip y Old Dominion antes de la apertura. Los fondos indexados ya compraron al cierre del viernes (JPMorgan estimó ~18.7 mil millones de dólares en ANT); sin compradores forzados puede haber volatilidad en un componente de gran peso.",
+   "Los futuros del Nasdaq-100 abrieron la tarde-noche del domingo con +0.23%, mientras el DXY corrigió ligeramente: asociación observada, no causalidad."
+  ]
+ },
+ "niveles": [
+  {
+   "concepto": "Contrato analizado",
+   "valor": "MNQH7 (Micro E-mini Nasdaq-100, marzo 2027). El contrato de diciembre venció el 18-dic y el roll fue ese mismo día. Los micro futuros cotizan en los mismos puntos que el NQ; valor del punto: 2 dólares en MNQ, 20 en NQ"
+  },
+  {
+   "concepto": "Sesión usada para día anterior",
+   "valor": "Sesión Globex completa del viernes 18-dic; ayer domingo solo hubo reapertura en la tarde-noche (6:00 p. m. CDMX / 7:00 p. m. ET)"
+  },
+  {
+   "concepto": "Apertura, máximo y mínimo del viernes 18-dic",
+   "valor": "No disponible"
+  },
+  {
+   "concepto": "Cierre/liquidación del viernes 18-dic",
+   "valor": "~28,119 (calculado: 28,184.00 ÷ 1.0023); derivado del dato de domingo, no es precio de liquidación oficial de CME"
+  },
+  {
+   "concepto": "Reapertura domingo 20-dic, 7:00 p. m. ET",
+   "valor": "28,184.00 (+0.23%); ES 7,381.00 (+0.12%), YM 50,044.00 (+0.08%)"
+  },
+  {
+   "concepto": "Precio actual 7:00 a. m. ET de hoy",
+   "valor": "No disponible. Último dato verificado: 28,184.00 (+0.23%) del domingo por la noche"
+  },
+  {
+   "concepto": "Índice Nasdaq-100 contado, cierre vie 18-dic",
+   "valor": "Variación +1.53%; nivel No disponible"
+  },
+  {
+   "concepto": "Advertencia",
+   "valor": "El cierre previo calculado es una derivación; verifica la liquidación oficial en CME Group antes de usarlo como referencia"
+  }
+ ],
+ "escenarios": [
+  {
+   "tipo": "Alcista",
+   "texto": "Qué lo sostendría: DXY sigue corrigiendo desde 106.65, rendimientos estables bajo ~5%, continuidad del rebote de chips/IA; precio sosteniéndose sobre el cierre previo (~28,119, calculado). Qué lo invalidaría: rendimiento a 10 años superando 5%, rebote del dólar."
+  },
+  {
+   "tipo": "Bajista",
+   "texto": "Qué lo sostendría: 10 años por encima de 5% y DXY recuperando máximos recientes; debilidad de ANT y de memoria/chips (Micron -6.22% el viernes). Qué lo invalidaría: rendimientos a la baja y dólar cediendo."
+  },
+  {
+   "tipo": "Neutral",
+   "texto": "Qué lo sostendría: rango corto por baja liquidez antes del PCE del miércoles y del cierre anticipado del jueves; posicionamiento cauteloso. Qué lo invalidaría: un movimiento brusco de tasas o un titular de la Fed."
+  }
+ ],
+ "agenda": [
+  {
+   "hora": "7:30 a. m. CDMX (8:30 a. m. ET)",
+   "evento": "Índice de Actividad Nacional de Chicago (bajo impacto)"
+  },
+  {
+   "hora": "8:30 a. m. CDMX (9:30 a. m. ET)",
+   "evento": "Apertura de acciones de EE. UU."
+  },
+  {
+   "hora": "3:00 p. m. CDMX (4:00 p. m. ET)",
+   "evento": "Cierre regular de EE. UU."
+  },
+  {
+   "hora": "Mar 22-dic, 9:00 a. m. CDMX (10:00 a. m. ET)",
+   "evento": "Confianza del consumidor"
+  },
+  {
+   "hora": "Mar 22-dic, 12:00 p. m. CDMX (1:00 p. m. ET)",
+   "evento": "Subasta de notas a 20 años"
+  },
+  {
+   "hora": "Mié 23-dic, 7:30 a. m. CDMX (8:30 a. m. ET)",
+   "evento": "PCE de noviembre y PIB 3T"
+  },
+  {
+   "hora": "Jue 24-dic, 12:00 p. m. CDMX (1:00 p. m. ET)",
+   "evento": "Cierre anticipado de bolsas de EE. UU."
+  },
+  {
+   "hora": "Vie 25-dic",
+   "evento": "Bolsas de EE. UU. cerradas"
+  }
+ ],
+ "conclusion": "El dólar está en máximos de 21 meses pero hoy corrige ligeramente; el Nasdaq cerró la semana con un rebote fuerte, y los futuros abrieron el domingo con ligera alza. Sin datos USD relevantes hoy, vigila el rendimiento a 10 años alrededor de 5%, la reacción del DXY frente a 106.65 (máximo de 21 meses) y el comportamiento de Anthropic en su primer día dentro del índice. Espera confirmación del precio antes de cualquier decisión; la liquidez de fin de año puede amplificar movimientos. Este reporte no genera señales ni promete resultados. Nota de calidad de datos: no pude verificar el OHLC del viernes ni el precio de las 7:00 a. m. ET del MNQ; hay una discrepancia menor entre fuentes sobre el nivel del DXY (106.09–106.39).",
+ "fuentes": [
+  {
+   "titulo": "Plus500: Week Ahead 21 Dec (PCE, PIB, rendimientos)",
+   "url": "https://us.plus500.com/en/newsandmarketinsights/21-dec-week-ahead-pce-inflation-gdp-yields"
+  },
+  {
+   "titulo": "Reuters vía Euronext: Dollar off highs but supported",
+   "url": "https://live.euronext.com/en/financial-news/dollar-highs-supported-traders-prepare-stand-down-holidays"
+  },
+  {
+   "titulo": "Business Recorder (Reuters): Dollar retreats from highs",
+   "url": "https://www.brecorder.com/news/40454581/dollar-retreats-from-highs-as-traders-prepare-to-stand-down-for-holidays"
+  },
+  {
+   "titulo": "IC: Europe Fundamental Forecast 21 Dec 2026",
+   "url": "https://ic.com/blog/europe-fundamental-forecast-21-december-2026-ic"
+  },
+  {
+   "titulo": "FXStreet: DXY eyes eighth weekly gain",
+   "url": "https://www.fxstreet.com/news/united-states-dollar-index-eyes-eighth-straight-weekly-gain-amid-hawkish-fed-outlook-202612181405"
+  },
+  {
+   "titulo": "FXStreet: Dollar pinned near 21-month highs",
+   "url": "https://www.fxstreet.com/analysis/dollar-pinned-near-21-month-highs-on-bets-of-a-hawkish-fed-202612181207"
+  },
+  {
+   "titulo": "Finexus: Nasdaq leads Sunday advance (futuros domingo)",
+   "url": "https://api.finexus.net/api/news/earnings/139960/html"
+  },
+  {
+   "titulo": "StockTitan: Stock Market Today, Dec 18, 2026",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-18-2026"
+  },
+  {
+   "titulo": "News Daily About Equities: Market Close Dec 18, 2026",
+   "url": "https://ndaq.com/market-close-friday-december-18-2026/"
+  },
+  {
+   "titulo": "Investrade: Weekly Event Calendar 12/21–12/25/2026",
+   "url": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"
+  },
+  {
+   "titulo": "Newsquawk: Weekly Economic Release 21–25 Dec 2026",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026"
+  },
+  {
+   "titulo": "Trading Economics: Week Ahead Dec 21",
+   "url": "https://tradingeconomics.com/articles/12182026183700.htm"
+  },
+  {
+   "titulo": "Reuters vía Investing.com: Anthropic joins Nasdaq 100",
+   "url": "https://www.investing.com/news/stock-market-news/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21-5083213"
+  },
+  {
+   "titulo": "Investing.com: Nasdaq 100 Futures (NQH27, roll 18-dic)",
+   "url": "https://www.investing.com/indices/nq-100-futures"
+  },
+  {
+   "titulo": "CME Group: calendario E-mini Nasdaq-100",
+   "url": "https://www.cmegroup.com/markets/equities/nasdaq/e-mini-nasdaq-100/calendar"
+  },
+  {
+   "titulo": "Truist: Fed hikes and sees more in 2027",
+   "url": "https://www.truist.com/wealth/insights/economic-commentary/ec-6"
+  },
+  {
+   "titulo": "CTOL: Fed December 2026 hike",
+   "url": "https://ctol.digital/news/fed-december-2026-rate-hike-dot-plot-refinancing-risk/"
+  },
+  {
+   "titulo": "TheStreet: Stock Market Today Dec 18, 2026",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-18"
+  },
+  {
+   "titulo": "ForexFactory: calendario 21-dic (sin eventos USD listados)",
+   "url": "https://www.forexfactory.com/calendar?day=dec21.2026"
+  }
+ ],
+ "aviso": "Este reporte es informativo y no constituye asesoría financiera. Calidad de los datos: los precios de las páginas de cotización (Barchart, Investing, TradingView, FRED) no cargaron datos del día; las cifras provienen de notas de prensa y agregadores, por lo que algunas son aproximadas.",
+ "mapa": {
+  "titulo": "DXY: niveles a vigilar",
+  "actualizado": "Precio de las 7:00 a. m. ET",
+  "precio": {
+   "valor": 106.3,
+   "etiqueta": "Ahora ≈106,3"
+  },
+  "niveles": [
+   {
+    "valor": 106.65,
+    "etiqueta": "106,65 Máximo de 21 meses (16-dic)"
+   },
+   {
+    "valor": 106.09,
+    "etiqueta": "106,09 Dato del domingo (no confirmado)"
+   },
+   {
+    "valor": 105.81,
+    "etiqueta": "105,81 Mínimo del viernes 18-dic"
+   }
+  ],
+  "flechas": [],
+  "nota": "Dibujo de niveles tomados del reporte; no es un pronóstico ni una señal. Las flechas muestran hacia dónde apuntan los niveles, no su probabilidad."
+ }
+}
