@@ -1,0 +1,241 @@
+{
+ "titulo": "Reporte DXY y MNQ - 2026-12-22",
+ "fecha": "2026-12-22",
+ "generado": "Martes 22-dic-2026; corte de datos a las 6:00 a. m. CDMX (7:00 a. m. ET).",
+ "resumen": "El DXY cerró ayer prácticamente plano (entre -0.01% y -0.22% según la fuente), cerca de máximos de 21 meses, y hoy rebota levemente a ~106.28. El premercado del Nasdaq cae cerca de 1% por la noticia de controles a exportaciones de chips hacia China, no por un dato macro. Hoy los eventos clave son la Confianza del Consumidor a las 9:00 a. m. CDMX y la subasta de bonos a 20 años; mañana el PCE.",
+ "dxy": {
+  "texto": "El DXY cerró ayer prácticamente plano a ligeramente a la baja (entre -0.01% y -0.22% según la fuente), cerca de máximos de ~21 meses, y hoy rebota levemente (~106.28, +0.1%). Tendencia: ocho semanas consecutivas al alza, la racha más larga desde julio de 2023. Factores: tono restrictivo de la Fed (~83% de probabilidad de otra alza en enero según CME FedWatch citado por Investrade/Aktiencheck), inflación firme y rendimientos del Tesoro arriba de 5%. Goldman Sachs espera dólar fuerte hasta fin de año y más débil en 2027 (Reuters vía Bloomingbit).",
+  "datos": [
+   {
+    "concepto": "Apertura ayer (lun 21-dic)",
+    "valor": "106.21–106.32 (las fuentes discrepan)"
+   },
+   {
+    "concepto": "Máximo ayer",
+    "valor": "106.43 (Dealplexus); 106.35 (Investing)"
+   },
+   {
+    "concepto": "Mínimo ayer",
+    "valor": "106.05 (Dealplexus); 106.23 (Investing)"
+   },
+   {
+    "concepto": "Cierre ayer",
+    "valor": "106.21 (Babypips, Dealplexus); 106.32 (Investing)"
+   },
+   {
+    "concepto": "Hoy mar 22-dic (hasta ~7:00 a. m. ET)",
+    "valor": "~106.28 (+0.12–0.13%, Trading Economics, hora de consulta aprox.); apertura, máximo y mínimo de hoy: No disponible"
+   },
+   {
+    "concepto": "Máximo 52 semanas",
+    "valor": "106.65 (Dealplexus)"
+   }
+  ]
+ },
+ "noticias": {
+  "ayer": "Rendimientos al alza: el bono a 10 años cerró en 5.02% (+4 pb, primer cierre sobre 5% desde el 8-dic) y el de 2 años en 4.86% (+5 pb) (Aktiencheck; CNBC y Babypips coinciden en ~5.0%). Acciones: cuarta alza consecutiva; S&P 500 ~7,349–7,351 (+0.5% a +0.65%), Nasdaq Composite 25,017 (+0.52%), Dow 49,799 (Investrade, Babypips). El oro cayó ~1.2% con los rendimientos sobre 5%. Williams (Fed de NY) comentó el viernes que la inversión en IA podría añadir presión inflacionaria (Babypips, parafraseado).",
+  "hoy": "La Cámara de Representantes aprobó legislación amplia de controles a exportaciones de chips hacia China; los semiconductores caen en premercado (Nvidia -4.3%, AMD -4.7%, Broadcom -3.5%, Micron -3.5%, Intel -3.2%; Reuters, 4:43 a. m. ET). Pendiente de la firma presidencial. Rendimientos sin cambios relevantes: 10 años apenas sobre 5%, 2 años ~4.85%, 30 años ~5.39% (CNBC). Se espera el PCE del miércoles (inflación preferida de la Fed)."
+ },
+ "eventos_usd": [
+  {
+   "bloque": "Ayer",
+   "hora": "—",
+   "evento": "Sin eventos USD de impacto medio/alto encontrados (solo Índice de Actividad Nacional de la Fed de Chicago, bajo)",
+   "impacto": "Bajo",
+   "anterior": "0",
+   "pronostico": "No disponible",
+   "real": "-0.15"
+  },
+  {
+   "bloque": "Hoy",
+   "hora": "—",
+   "evento": "Ningún evento de impacto medio/alto antes de las 7:00 a. m. ET",
+   "impacto": "—",
+   "anterior": "—",
+   "pronostico": "—",
+   "real": "—"
+  },
+  {
+   "bloque": "Pendiente",
+   "hora": "9:00 a. m. CDMX (10:00 a. m. ET)",
+   "evento": "Confianza del Consumidor, Conference Board (dic)",
+   "impacto": "Alto (clasificación propia)",
+   "anterior": "103.3",
+   "pronostico": "101.6 (rango 101.5–102.0; Goldman 105.0)",
+   "real": "Pendiente"
+  },
+  {
+   "bloque": "Pendiente",
+   "hora": "12:00 p. m. CDMX (1:00 p. m. ET)",
+   "evento": "Subasta de bonos a 20 años (US$13 mil millones; bid-to-cover anterior 2.63)",
+   "impacto": "Medio (clasificación propia)",
+   "anterior": "5.459%",
+   "pronostico": "No disponible",
+   "real": "Pendiente"
+  }
+ ],
+ "nota_eventos": "No pude abrir una fuente que rotule colores (ForexFactory, Investing y Trading Economics no cargaron datos del día); la clasificación es propia. Reacción: ayer DXY casi plano y MNQ al alza, sin dato que lo explicara; hoy no hay dato publicado, la caída del MNQ se asocia con la noticia de chips, no con el dólar. Mañana (miércoles 23-dic, 7:30 a. m. CDMX / 8:30 a. m. ET): PIB final 3T (consenso 4.3%) y PCE de noviembre (núcleo +0.2% m/m, 3.3% a/a esperado); las fuentes difieren en el dato previo del PIB.",
+ "nasdaq": {
+  "texto": "Ayer el NQ subió ~0.55% mientras el DXY quedó plano y los rendimientos subieron; la relación habitual dólar/rendimientos vs. tecnología no fue clara: dominó el apetito por chips y megacaps. Hoy el NQ cae ~1.0–1.15% en premercado por el sector de semiconductores (control de exportaciones), con el DXY ligeramente al alza y rendimientos altos como telón de fondo; es una asociación observada y el factor principal citado por las fuentes es idiosincrático del sector, no el dólar.",
+  "puntos": [
+   "Rendimientos sobre 5% y probabilidad alta de alza en enero son un viento en contra de valuación para tecnología, pero ayer no frenaron el rally.",
+   "Contrato analizado: MNQH7 / NQH7 (marzo 2027); el contrato de diciembre (NQZ26) venció el 18-dic. Las cotizaciones del NQ valen para el MNQ en puntos.",
+   "Discrepancia: Aktiencheck cita 27,853.50 (-1.15%) a las ~5:50 a. m. ET, lo que no cuadra con el cierre de Yahoo (implicaría -1.5%); no pude reconciliarlo. Nivel exacto a las 7:00 a. m. ET: No disponible.",
+   "Índice Nasdaq-100 de contado: 27,826.76 al cierre del viernes 18-dic (+1.53%); cierre del lunes no confirmado."
+  ]
+ },
+ "niveles": [
+  {
+   "concepto": "Apertura lun 21-dic (MNQ/NQ mar-2027, Yahoo Finance)",
+   "valor": "28,126.00"
+  },
+  {
+   "concepto": "Máximo lun 21-dic",
+   "valor": "28,342.25"
+  },
+  {
+   "concepto": "Mínimo lun 21-dic",
+   "valor": "27,988.75"
+  },
+  {
+   "concepto": "Cierre lun 21-dic",
+   "valor": "28,271.75 (+0.55%)"
+  },
+  {
+   "concepto": "Cierre previo vie 18-dic (liquidación CME)",
+   "valor": "28,118.25"
+  },
+  {
+   "concepto": "7:00 a. m. ET hoy (aprox.)",
+   "valor": "~27,990 (calculado: 28,271.75 - 280.25 pts de Reuters a las 4:43 a. m. ET); variación -1.0% (Reuters) a -1.15% (CNBC/TipRanks/Aktiencheck)"
+  }
+ ],
+ "escenarios": [
+  {
+   "tipo": "Alcista",
+   "texto": "Chips recuperan el gap bajista y el MNQ recupera el cierre de ayer (~28,270). Factores: compras en la caída por rally de fin de año; Microsoft, Apple y Meta suben ~0.4–0.7% en premercado; confianza del consumidor mejor a 101.6."
+  },
+  {
+   "tipo": "Bajista",
+   "texto": "La venta de semiconductores se extiende y el MNQ no recupera el mínimo de ayer (27,988.75). Factores: firma del proyecto de controles de exportación, rendimientos sobre 5%, apuestas de alza de la Fed en enero (~83%), dólar firme."
+  },
+  {
+   "tipo": "Neutral",
+   "texto": "Rango entre el mínimo de ayer (27,988.75) y el cierre de ayer (28,271.75). Factores: liquidez reducida por la semana de Navidad y espera del PCE del miércoles."
+  }
+ ],
+ "agenda": [
+  {
+   "hora": "9:00 a. m. CDMX (10:00 a. m. ET)",
+   "evento": "Confianza del Consumidor del Conference Board (consenso 101.6 vs. 103.3)"
+  },
+  {
+   "hora": "12:00 p. m. CDMX (1:00 p. m. ET)",
+   "evento": "Subasta de bonos a 20 años (US$13 mil millones)"
+  },
+  {
+   "hora": "Durante el día",
+   "evento": "ADP semanal e índice Richmond Fed (bajo impacto); resultados de Paychex antes de la apertura y KB Home después del cierre (no son pesos del Nasdaq-100). Sin discursos de la Fed confirmados hoy."
+  },
+  {
+   "hora": "24-dic y 25-dic",
+   "evento": "Cierre de bonos el 24-dic a las 2:00 p. m. ET y mercado cerrado el 25-dic"
+  }
+ ],
+ "conclusion": "Ayer el MNQ subió por cuarta sesión seguida con el dólar casi plano; hoy el premercado cae ~1% por el temor a restricciones a exportaciones de chips, no por un dato macro. Vigilar: la reacción de Nvidia y chips tras la apertura, el cierre de ayer (~28,272) como techo y el mínimo de ayer (27,988.75) como piso de referencia, la lectura de las 9:00 a. m. CDMX (10:00 a. m. ET) y la subasta de las 12:00 p. m. CDMX. Con rendimientos sobre 5% y liquidez delgada, esperar confirmación del precio; el reporte no genera señales ni promete resultados.",
+ "fuentes": [
+  {
+   "titulo": "Trading Economics, DXY",
+   "url": "https://tradingeconomics.com/united-states/currency"
+  },
+  {
+   "titulo": "Dealplexus, DXY",
+   "url": "https://www.dealplexus.com/markets/usd-index-dxy"
+  },
+  {
+   "titulo": "Investing.com, histórico DXY",
+   "url": "https://www.investing.com/indices/usdollar-historical-data"
+  },
+  {
+   "titulo": "Babypips, resumen 21-dic",
+   "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"
+  },
+  {
+   "titulo": "Investrade, Market Review 21-dic",
+   "url": "https://investrade.com/market-review-december-21-2026/"
+  },
+  {
+   "titulo": "Bloomingbit/Reuters, DXY",
+   "url": "https://en.bloomingbit.io/feed/news/127003"
+  },
+  {
+   "titulo": "Reuters vía KFGO, futuros y chips",
+   "url": "https://kfgo.com/2026/12/22/sp-500-nasdaq-futures-slip-as-chip-export-control-bill-rekindles-ai-jitters"
+  },
+  {
+   "titulo": "TipRanks, Stock Market Today 22-dic",
+   "url": "https://www.tipranks.com/news/stock-market-today-dec-22-futures-waver-as-house-advances-bill-to-curb-chinas-ai-chip-access"
+  },
+  {
+   "titulo": "Aktiencheck, Nasdaq 100 premercado",
+   "url": "https://aktiencheck.de/en/artikel/nasdaq-100-vorboerse-22-12-2026"
+  },
+  {
+   "titulo": "Yahoo Finance, NQ=F histórico",
+   "url": "https://finance.yahoo.com/quote/NQ=F/history/"
+  },
+  {
+   "titulo": "CME Group, liquidaciones E-mini Nasdaq-100",
+   "url": "https://www.cmegroup.com/markets/equities/nasdaq/e-mini-nasdaq-100/settlements"
+  },
+  {
+   "titulo": "CNBC, rendimientos 22-dic",
+   "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+  },
+  {
+   "titulo": "Aktiencheck, bonos y subasta a 20 años",
+   "url": "https://aktiencheck.de/en/artikel/us-anleihen-zehnjaehrige-5-02-prozent-20-jahres-auktion-pce"
+  },
+  {
+   "titulo": "XTB, calendario 22-dic",
+   "url": "https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-uk-gdp-revised-down-us-consumer-confidence-data-22-12-2026"
+  },
+  {
+   "titulo": "Finpip, semana 21-25 dic",
+   "url": "https://finpip.com/news/economic-calendar-dec-21-25-2026/"
+  },
+  {
+   "titulo": "ZeroHedge, eventos de la semana",
+   "url": "https://www.zerohedge.com/markets/key-events-holiday-shortened-week-core-pce-gdp-and-durable-goods"
+  }
+ ],
+ "aviso": "Reporte informativo; no constituye asesoría financiera.",
+ "mapa": {
+  "titulo": "DXY: niveles a vigilar",
+  "actualizado": "Precio de las 7:00 a. m. ET",
+  "precio": {
+   "valor": 106.28,
+   "etiqueta": "Ahora ≈106,28"
+  },
+  "niveles": [
+   {
+    "valor": 106.65,
+    "etiqueta": "106,65 Máximo 52 semanas"
+   },
+   {
+    "valor": 106.43,
+    "etiqueta": "106,43 Máximo de ayer"
+   },
+   {
+    "valor": 106.21,
+    "etiqueta": "106,21 Cierre de ayer"
+   },
+   {
+    "valor": 106.05,
+    "etiqueta": "106,05 Mínimo de ayer"
+   }
+  ],
+  "flechas": [],
+  "nota": "Dibujo de niveles tomados del reporte; no es un pronóstico ni una señal. Las flechas muestran hacia dónde apuntan los niveles, no su probabilidad."
+ }
+}
