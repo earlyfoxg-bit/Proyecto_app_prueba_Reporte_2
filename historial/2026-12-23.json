@@ -1,0 +1,85 @@
+{
+ "titulo": "Reporte DXY y MNQ - 2026-12-23",
+ "fecha": "2026-12-23",
+ "generado": "Miércoles 23-dic-2026; corte de datos a las 6:00 a. m. CDMX (7:00 a. m. ET).",
+ "resumen": "El DXY cerró ayer prácticamente sin cambio en 106.12 (-0.03%), cerca del máximo de 21 meses, y hoy se describe estable antes del PCE. El Nasdaq-100 cayó 1.33% ayer por la caída de chips (controles de exportación a China), no por el dólar. Hoy a las 7:30 a. m. CDMX (8:30 a. m. ET) salen PIB 3T, PCE, ingreso/gasto personal y bienes duraderos.",
+ "dxy": {
+  "texto": "Ayer (martes 22): el DXY cerró prácticamente sin cambio, en 106.12 (Fed Up Report) con variación de -0.03% (Barchart/Nasdaq), cerca del máximo de 21 meses. Cierre previo calculado: ~106.15. Por la mañana cotizaba cerca de 106.25 (FXStreet). Apertura, máximo y mínimo del día: No disponible. Hoy (hasta 7:00 a. m. ET): titulares de la mañana describen un dólar estable cerca del máximo de 21 meses antes del PCE; nivel exacto de las 7:00 a. m. ET: No disponible. Factores: (a) presión leve por temor a represalias comerciales de China tras el paso de la ley de controles de exportación de chips; (b) confianza del consumidor muy por debajo de lo esperado; (c) soporte por el petróleo (WTI +3.3% a ~84.3 dólares), que alimenta expectativas de inflación y de más alzas de la Fed; (d) contexto: la Fed subió 25 pb el 9-dic a 4.00–4.25% y el mercado descuenta ~80% de otra alza de 25 pb en enero (BigGo/CME FedWatch según medios). El DXY lleva 8 semanas al alza (Reuters vía agregador).",
+  "datos": [
+   {"concepto": "Cierre ayer (mar 22-dic)", "valor": "106.12 (-0.03%) (Fed Up Report / Barchart)"},
+   {"concepto": "Cierre previo calculado", "valor": "~106.15"},
+   {"concepto": "Cotización matutina de ayer", "valor": "cerca de 106.25 (FXStreet)"},
+   {"concepto": "Apertura, máximo y mínimo de ayer", "valor": "No disponible"},
+   {"concepto": "Hoy (hasta 7:00 a. m. ET)", "valor": "No disponible (estable cerca del máximo de 21 meses según titulares)"},
+   {"concepto": "Semanas consecutivas al alza", "valor": "8"}
+  ]
+ },
+ "noticias": {
+  "ayer": "Confianza del consumidor (Conference Board) de diciembre: 92.2 vs. pronóstico ~101.9 (consenso entre 101.6 y 101.9 según fuente); el dato previo aparece como 102.4 (Fed Up Report) o 103.3 (TD/ActionForex): las fuentes discrepan. Rendimientos al cierre: bono a 2 años ~4.85% (-1 pb); bono a 10 años ~5.01–5.02% (casi sin cambio). Subasta de bonos a 20 años por 13,000 M: rendimiento máximo 5.440%, cobertura 2.80x (Fed Up Report). Chips: el Congreso aprobó restricciones de exportación de chips de IA a China; S&P bajó la calificación de Nvidia a AA-; Nvidia -4.6%; el ETF SMH cayó ~4–5%. Petróleo: WTI +3.3% y Brent +3.6% por reportes de ataques a buques cerca del Estrecho de Ormuz.",
+  "hoy": "Hasta las 7:00 a. m. ET: sin datos USD de impacto medio/alto publicados aún; el protagonista es el PCE de las 8:30 a. m. ET. Un reporte matutino menciona una evaluación sobre salvaguardas de agentes de IA de Anthropic (ANT), componente nuevo del Nasdaq-100 desde el 21-dic."
+ },
+ "eventos_usd": [
+  {"bloque": "Ayer", "hora": "9:00 a. m. CDMX (10:00 a. m. ET)", "evento": "Confianza del consumidor Conference Board (dic)", "impacto": "Medio (clasificación propia)", "anterior": "102.4 / 103.3 (fuentes difieren)", "pronostico": "~101.9", "real": "92.2"},
+  {"bloque": "Ayer", "hora": "12:00 p. m. CDMX (1:00 p. m. ET)", "evento": "Subasta bonos 20 años (13,000 M)", "impacto": "Medio (clasificación propia)", "anterior": "n/d", "pronostico": "n/d", "real": "5.440%, cola +0.1 pb"},
+  {"bloque": "Hoy", "hora": "—", "evento": "Ninguno de impacto medio/alto antes de las 7:00 a. m. ET", "impacto": "—", "anterior": "—", "pronostico": "—", "real": "—"},
+  {"bloque": "Pendiente", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "PIB EE. UU. 3T, tercera estimación (anualizado)", "impacto": "Alto", "anterior": "4.3%", "pronostico": "4.3%", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Índice de precios PCE, nov (a/a)", "impacto": "Alto", "anterior": "3.8% (m/m 0.3%)", "pronostico": "~3.7%", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "PCE subyacente, nov (a/a)", "impacto": "Alto", "anterior": "3.3% (m/m 0.3%)", "pronostico": "3.3–3.4% (m/m 0.2%)", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Ingreso personal / Gasto personal, nov", "impacto": "Medio", "anterior": "0.7% / 0.3%", "pronostico": "0.3% / 0.3%", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "Órdenes de bienes duraderos, nov (y sin transporte)", "impacto": "Medio", "anterior": "0.2% (0.5%)", "pronostico": "-0.5% (0.4%)", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "9:00 a. m. CDMX (10:00 a. m. ET)", "evento": "Ventas de casas nuevas, nov", "impacto": "Medio", "anterior": "701 mil", "pronostico": "655 mil", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "9:30 a. m. CDMX (10:30 a. m. ET)", "evento": "Inventarios de crudo EIA", "impacto": "Medio (clasificación propia)", "anterior": "-2.1 M", "pronostico": "-2.1 M", "real": "Pendiente"},
+  {"bloque": "Pendiente", "hora": "Hora no verificada", "evento": "Subastas: FRN 2 años (28,000 M) y TIPS 5 años (24,000 M)", "impacto": "Medio (clasificación propia)", "anterior": "n/d", "pronostico": "n/d", "real": "Pendiente"}
+ ],
+ "nota_eventos": "Fuente del calendario: ActionForex, TD Economics y Finviz; la importancia es clasificación propia (las fuentes abiertas no rotulan color). Horas: GMT 13:30 = 8:30 a. m. ET = 7:30 a. m. CDMX. Reacción observada ayer: tras la confianza del consumidor, DXY -0.03% en el día y Nasdaq-100 -1.33% (dominado por la caída de chips, asociación no clara); la subasta de 20 años no tuvo reacción distinguible. Una nota de un medio menciona minutos del FOMC de diciembre en esta semana; no se pudo confirmar la fecha oficial. Mañana jueves 24: solicitudes de desempleo (8:30 a. m. ET = 7:30 a. m. CDMX), previo 181 mil, con cierre bursátil a la 1:00 p. m. ET.",
+ "nasdaq": {
+  "texto": "Ayer el Nasdaq-100 cayó 1.33% a 27,528.26 (lunes: 27,897.92) y el Nasdaq Composite 1.08% a ~24,746, rompiendo cuatro sesiones al alza; el S&P 500 bajó 0.42% a ~7,318. El motor fue idiosincrático del sector chips (controles de exportación, rebaja de Nvidia, SMH -4%), más que el dólar, que casi no se movió. Rendimientos altos (10 años ~5.0%) y petróleo al alza son un telón de fondo de presión para valuaciones de tecnología (asociación observada, no causalidad). La relación dólar–Nasdaq ayer no fue clara: dólar plano y Nasdaq -1.3%. Hoy (premercado): las lecturas de futuros del Nasdaq-100 divergen entre fuentes: sin cambio (Yahoo Finance, 5:30 a. m. ET), -0.02% (Longbridge), +0.4% (IC Markets, martes por la noche), -0.47% (Tipranks vía Archyde, 1:32 a. m. ET) y ~+49 pts a ~27,864 (Goodreturns). Es un mercado delgado y la lectura final de las 7:00 a. m. ET no pudo confirmarse.",
+  "puntos": [
+   "Contrato analizado: MNQH27 (marzo 2027), inferido porque el vencimiento de diciembre fue el 18-dic y Barchart ya lista NQH27; no se verificó volumen ni la fecha exacta de roll. Las cotizaciones del NQ valen para el MNQ en puntos.",
+   "Apertura, máximo, mínimo y cierre del MNQH27/NQH27 del 22-dic: No disponible.",
+   "No se pudo calcular el precio actual del MNQ ni su variación a las 7:00 a. m. ET respecto al cierre previo.",
+   "Futuro Nasdaq-100 premercado hoy: ~27,864 (+49) según Goodreturns; otras fuentes discrepan; no confirmado a las 7:00 a. m. ET."
+  ]
+ },
+ "niveles": [
+  {"concepto": "Índice Nasdaq-100 (referencia, no futuro) cierre 22-dic", "valor": "27,528.26 (-1.33%)"},
+  {"concepto": "Índice Nasdaq-100 cierre previo (21-dic)", "valor": "27,897.92"},
+  {"concepto": "ETF QQQ cierre / previo", "valor": "669.19 / 677.99 (~-1.3%, calculado)"},
+  {"concepto": "Futuro Nasdaq-100 premercado hoy", "valor": "~27,864 (+49) según Goodreturns; no confirmado a las 7:00 a. m. ET"},
+  {"concepto": "MNQH27 / NQH27: apertura, máximo, mínimo, cierre (22-dic)", "valor": "No disponible"},
+  {"concepto": "DXY cierre 22-dic", "valor": "106.12 (-0.03%)"},
+  {"concepto": "Rendimiento 2 años / 10 años (22-dic)", "valor": "~4.85% / ~5.02%"}
+ ],
+ "escenarios": [
+  {"tipo": "Alcista", "texto": "PCE a/a igual o por debajo de lo esperado (~3.7% general, 3.3% subyacente) → alivio en rendimientos y dólar, rebote de chips tras la caída de ayer."},
+  {"tipo": "Bajista", "texto": "PCE por encima, con alza en enero ya ~80% descontada y petróleo alto → rendimientos y dólar al alza; continuidad de la venta de semiconductores por controles de exportación."},
+  {"tipo": "Neutral", "texto": "Datos en línea y volumen escaso de víspera de Navidad → rango, con movimientos bruscos solo a las 8:30 a. m. ET."}
+ ],
+ "agenda": [
+  {"hora": "7:30 a. m. CDMX (8:30 a. m. ET)", "evento": "PIB 3T, PCE, ingreso/gasto personal, bienes duraderos"},
+  {"hora": "9:00 a. m. CDMX (10:00 a. m. ET)", "evento": "Ventas de casas nuevas"},
+  {"hora": "9:30 a. m. CDMX (10:30 a. m. ET)", "evento": "Inventarios de crudo EIA"},
+  {"hora": "Hora no verificada", "evento": "Subastas de FRN 2 años (28,000 M) y TIPS 5 años (24,000 M)"},
+  {"hora": "Todo el día", "evento": "Cierre normal hoy; resultados corporativos de peso: ninguno identificado. Factores que cambian el panorama: reacción de China a las restricciones de chips, petróleo y Ormuz, flujos de rebalanceo del Nasdaq-100 (ingreso de Anthropic) y liquidez baja."},
+  {"hora": "Mañana jueves 24-dic", "evento": "Solicitudes de desempleo a las 7:30 a. m. CDMX (previo 181 mil); NYSE cierra a la 1:00 p. m. ET; viernes 25 mercado cerrado"}
+ ],
+ "conclusion": "Ayer el Nasdaq-100 cayó ~1.3% por chips y no por el dólar, que quedó plano en ~106.1. Hoy el evento dominante es el paquete PCE/PIB a las 7:30 a. m. CDMX (8:30 a. m. ET), antes de la apertura. Vigila la reacción de rendimientos (2 y 10 años), el DXY y los semiconductores, el nivel de cierre del Nasdaq-100 de ayer (27,528) como referencia de índice, y espera confirmación del precio antes de cualquier decisión; liquidez baja por Navidad. No hay señal de compra ni de venta. Limitaciones: faltan OHLC del MNQ/NQ y del DXY y el premercado a las 7:00 a. m. ET; algunas fuentes son agregadores secundarios y sus cifras no coinciden.",
+ "fuentes": [
+  {"titulo": "Fed Up Report, cierre 22-dic", "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-1eb"},
+  {"titulo": "Strategitz, Global Markets Close 12/22/26", "url": "https://strategitz.substack.com/p/global-markets-close-122226-chip"},
+  {"titulo": "Barchart/Nasdaq: dólar presionado por comercio y confianza", "url": "https://www.nasdaq.com/articles/dollar-pressured-trade-concerns-and-weak-us-consumer-confidence"},
+  {"titulo": "ActionForex, calendario 21–25 dic", "url": "https://www.actionforex.com/economic-calendar/664649-summary-12-21-12-25-2/"},
+  {"titulo": "TD Economics, próximos eventos 21–24 dic", "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-18/upcoming.htm"},
+  {"titulo": "FXStreet, Forex Today 22-dic", "url": "https://www.fxstreet.com/news/forex-today-us-dollar-holds-firm-on-fed-rate-hike-bets-markets-await-us-adp-employment-data-202612220654"},
+  {"titulo": "Motley Fool, Stock Market Today 22-dic", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/"},
+  {"titulo": "CNBC, mercado 22-dic", "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"},
+  {"titulo": "Aktiencheck, Nasdaq 100 del 21-dic", "url": "https://aktiencheck.de/en/artikel/nasdaq-100-aktuell-21-12-2026-abend"},
+  {"titulo": "Yahoo Finance, futuros 23-dic", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-mixed-ahead-key-110850178.html"},
+  {"titulo": "Goodreturns, futuros 23-dic", "url": "https://www.goodreturns.in/news/us-stock-futures-rally-pce-prices-december-23-dow-jones-nasdaq-sp500-wall-street-us-stock-market-1556047.html"},
+  {"titulo": "Longbridge, preapertura 23-dic", "url": "https://longbridge.com/en/news/309588179"},
+  {"titulo": "BigGo Finance, PCE y PIB", "url": "https://finance.biggo.com/news/0f494b17-ed61-462a-af50-3e7763d18c39"},
+  {"titulo": "Kalshi, resumen DXY", "url": "https://kalshi.com/markets/KXUSDX"},
+  {"titulo": "Finviz, semana por delante", "url": "https://finviz.com/news/434897/the-week-ahead-inflation-gdp-data-close-out-christmas-week"}
+ ],
+ "aviso": "Reporte informativo; no constituye asesoría financiera."
+}
