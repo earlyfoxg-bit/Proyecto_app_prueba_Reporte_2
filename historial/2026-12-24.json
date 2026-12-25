@@ -1,0 +1,323 @@
+{
+ "titulo": "Reporte DXY y MNQ - 2026-12-24",
+ "fecha": "2026-12-24",
+ "generado": "Jueves 24-dic-2026 (Nochebuena); 6:07 a. m. CDMX (7:07 a. m. ET); datos hasta las 6:00 a. m. CDMX (7:00 a. m. ET).",
+ "resumen": "El DXY cerró ayer en torno a 106.33–106.37, cerca de su máximo de 21 meses, y hoy retrocede apenas a ~106.25 (−0.08%) en un mercado delgado. El Nasdaq-100 subió ~1.25% ayer por un rebote de semiconductores y el futuro NQ sube ~0.3% en premercado. Hoy NYSE/Nasdaq cierran a las 12:00 p. m. CDMX (1:00 p. m. ET) y el dato pendiente son las solicitudes de desempleo a las 7:30 a. m. CDMX.",
+ "dxy": {
+  "texto": "El DXY cerró ayer en torno a 106.33–106.37, cerca de su máximo de 21 meses, y hoy retrocede apenas a ~106.25 (−0.08%) en un mercado delgado por la Nochebuena. Referencias: cierre del lun 21-dic ≈106.21; mar 22-dic ≈106.11 a las 3 p. m. ET (Xinhua), así que ayer subió ≈+0.2% (calculado). El máximo reciente es 106.65 del 16-dic (máximo de 21 meses; el dólar acumula ≈+8% en 2026). Qué lo impulsó (asociación observada): el PCE núcleo de noviembre llegó a 3.4% a/a (máximo en tres años) y las probabilidades de que la Fed suba tasas en enero subieron a ~85–87% (CME FedWatch ~86.1% según FXStreet); el rendimiento del bono a 10 años quedó en ~5.03%. El USD/JPY opera ~161.9, cerca de 162, con vigilancia por posible intervención japonesa. Hoy el leve retroceso coincide con mejor apetito de riesgo tras la confirmación china de la extensión de seis meses de la tregua comercial con EE. UU.",
+  "datos": [
+   {
+    "concepto": "AYER mié 23-dic: apertura",
+    "valor": "No disponible (probé: Yahoo, Investing, Barchart-búsqueda)"
+   },
+   {
+    "concepto": "AYER mié 23-dic: máximo",
+    "valor": "No disponible (mismas fuentes)"
+   },
+   {
+    "concepto": "AYER mié 23-dic: mínimo",
+    "valor": "No disponible (mismas fuentes)"
+   },
+   {
+    "concepto": "AYER mié 23-dic: cierre",
+    "valor": "106.33 (Yahoo DX-Y.NYB); 106.37 (futuro DXY, según Reuters/fxbrokertrust); ≈106.4 (Investrade). Fuentes difieren ~0.04"
+   },
+   {
+    "concepto": "HOY jue 24-dic (hasta ~7 a. m. ET): apertura",
+    "valor": "No disponible"
+   },
+   {
+    "concepto": "HOY: máximo",
+    "valor": "~106.42 en Asia (IC Markets, referencia)"
+   },
+   {
+    "concepto": "HOY: mínimo",
+    "valor": "106.17 (fxbrokertrust citando Reuters)"
+   },
+   {
+    "concepto": "HOY: actual",
+    "valor": "~106.25 (FXStreet / Reuters, −0.08%)"
+   },
+   {
+    "concepto": "Cierre lun 21-dic",
+    "valor": "≈106.21"
+   },
+   {
+    "concepto": "Máximo reciente (16-dic)",
+    "valor": "106.65 (máximo de 21 meses)"
+   }
+  ]
+ },
+ "noticias": {
+  "ayer": "Inflación: PCE de noviembre: general +0.1% m/m y 3.8% a/a; núcleo +0.2% m/m (0.246% sin redondear) y 3.4% a/a, máximo desde nov-2023 (BEA vía Fed Up / Investrade / Reuters). Crecimiento y consumo: PIB del 3T (tercera estimación) 4.3% anualizado; gasto personal +0.4%; GDPNow del 4T cayó a ~0.78%. Vivienda y manufactura: ventas de casas nuevas −11.1% a 562 mil (mínimo desde 2022); órdenes de bienes duraderos −1.6%. Bonos del Tesoro: 10 años ≈5.02–5.03% (sexta alza diaria seguida); 2 años ≈4.86% (Investrade; referencia 4.858% el 21-dic). Subastas: FRN a 2 años por $28 mil M (cobertura 2.84x) y TIPS a 5 años por $24 mil M (cobertura 2.62x, rendimiento real 2.712%). Fed: sin discursos. Se descuenta alza de 25 pb en la reunión del 27-ene (Kalshi ~87%). La Fed subió 25 pb el 9-dic a 4.00%–4.25%; las minutas salen el 30-dic. Otros: petróleo a la baja (WTI ≈$81.3, −3.5%) tras decir Trump que no hay plan inmediato de atacar Irán; oro ≈$3,618–3,635.",
+  "hoy": "China confirmó la extensión de seis meses de la tregua comercial; Taiwán subió ~2% (The Company Chronicle). Futuros al alza moderada. Dólar levemente más débil (~106.25); USD/JPY ~161.9; oro ~$3,622. No hay discursos de la Fed programados esta semana según las fuentes revisadas (una fuente lista un discurso de Cook sin fecha clara; sin confirmar)."
+ },
+ "eventos_usd": [
+  {
+   "bloque": "Ayer",
+   "hora": "7:30 a. m. CDMX (8:30 a. m. ET)",
+   "evento": "PCE núcleo m/m nov",
+   "impacto": "Alto (clasificación propia)",
+   "anterior": "0.3%",
+   "pronostico": "0.2%",
+   "real": "0.2%. Reacción DXY/MNQ: acciones cayeron al inicio y luego se recuperaron; DXY ≈106.3 al cierre"
+  },
+  {
+   "bloque": "Ayer",
+   "hora": "7:30 a. m. CDMX (8:30 a. m. ET)",
+   "evento": "PCE núcleo a/a nov",
+   "impacto": "Alto (clasificación propia)",
+   "anterior": "3.3%",
+   "pronostico": "3.3% (Reuters: en línea con 3.4%; fuentes difieren)",
+   "real": "3.4%. Reacción: sube probabilidad de alza de la Fed en enero a ~85–87%"
+  },
+  {
+   "bloque": "Ayer",
+   "hora": "7:30 a. m. CDMX (8:30 a. m. ET)",
+   "evento": "PCE general a/a nov",
+   "impacto": "Alto (clasificación propia)",
+   "anterior": "3.8%",
+   "pronostico": "3.7%",
+   "real": "3.8%. Reacción: idem"
+  },
+  {
+   "bloque": "Ayer",
+   "hora": "7:30 a. m. CDMX (8:30 a. m. ET)",
+   "evento": "PIB 3T, tercera estimación",
+   "impacto": "Alto (clasificación propia)",
+   "anterior": "4.3%",
+   "pronostico": "4.3%",
+   "real": "4.3%. Reacción: sin sorpresa"
+  },
+  {
+   "bloque": "Ayer",
+   "hora": "7:30 a. m. CDMX (8:30 a. m. ET)",
+   "evento": "Ingreso / gasto personal nov",
+   "impacto": "Medio (clasificación propia)",
+   "anterior": "0.7% / 0.3%",
+   "pronostico": "0.3% / 0.3%",
+   "real": "0.3% / 0.4%. Reacción: gasto algo mayor"
+  },
+  {
+   "bloque": "Ayer",
+   "hora": "7:30 a. m. CDMX (8:30 a. m. ET)",
+   "evento": "Bienes duraderos nov",
+   "impacto": "Medio (clasificación propia)",
+   "anterior": "+0.1% a +0.2% (fuentes difieren)",
+   "pronostico": "−0.5% (ActionForex) / −0.7% (Investrade)",
+   "real": "−1.6%. Reacción: dato débil, sin reacción clara"
+  },
+  {
+   "bloque": "Ayer",
+   "hora": "7:30 a. m. CDMX (8:30 a. m. ET)",
+   "evento": "Solicitudes iniciales de desempleo (ver nota)",
+   "impacto": "Medio",
+   "anterior": "187 mil",
+   "pronostico": "190 mil",
+   "real": "181 mil. Reacción: mejor que lo esperado"
+  },
+  {
+   "bloque": "Ayer",
+   "hora": "9:00 a. m. CDMX (10:00 a. m. ET)",
+   "evento": "Ventas de casas nuevas nov",
+   "impacto": "Medio (clasificación propia)",
+   "anterior": "701 mil (ActionForex)",
+   "pronostico": "650–655 mil",
+   "real": "562 mil. Reacción: débil; atenuó temores de alza de tasas según Investrade"
+  },
+  {
+   "bloque": "Hoy",
+   "hora": "—",
+   "evento": "Ninguno de impacto medio o alto antes de las 7:00 a. m. ET",
+   "impacto": "—",
+   "anterior": "—",
+   "pronostico": "—",
+   "real": "—"
+  },
+  {
+   "bloque": "Pendiente",
+   "hora": "7:30 a. m. CDMX (8:30 a. m. ET)",
+   "evento": "Solicitudes iniciales y continuas de desempleo",
+   "impacto": "Medio",
+   "anterior": "181 mil",
+   "pronostico": "190 mil",
+   "real": "Pendiente"
+  }
+ ],
+ "nota_eventos": "El calendario se armó con ActionForex, TD Economics, Newsquawk y recapitulaciones de cierre; las fuentes no rotulan el color, por eso la clasificación es propia (criterio habitual). Las reacciones son asociaciones observadas, no causalidad. Nota sobre las solicitudes de desempleo: hay conflicto entre fuentes. Los calendarios (TD Economics, Newsquawk, StrongBuy) las ubican hoy 8:30 a. m. ET, pero dos recapitulaciones de ayer (Fed Up, Investrade) reportan 181 mil con 190 mil esperado y The Company Chronicle dice que ya salieron. Verificar a las 7:30 a. m. CDMX. No hay otros eventos USD de impacto medio o alto pendientes hoy; la liquidez cae por el cierre anticipado.",
+ "nasdaq": {
+  "texto": "Ayer el Nasdaq-100 subió ~+1.25% (cierre del índice 27,865.04, una sola fuente) y el futuro NQ +1.18%; el Nasdaq Composite +1.14% a 25,028.96. Los semiconductores lideraron: Nvidia +4.4%, Broadcom +2.8%, AMD +2.5%, SOX +1.7%; Anthropic (ANT) +10.9%.",
+  "puntos": [
+   "Rebote tras la caída del martes (22-dic): ese día los chips cayeron por el proyecto de ley de controles a exportaciones y la rebaja de crédito de Nvidia por S&P Global (Composite −1.08%). El rebote del miércoles refleja recuperación de ese castigo.",
+   "Dólar y rendimientos: el PCE núcleo en máximo de tres años, el 10 años sobre 5% y el dólar firme eran factores adversos para tecnología, pero el índice subió de todos modos; en este caso la relación no fue clara. Las acciones cayeron al 8:30 a. m. ET y se recuperaron desde la apertura.",
+   "Hoy: el dólar retrocede levemente y el NQ sube ~0.3% en premercado, coherente con un tono de mayor apetito de riesgo por la extensión de la tregua con China; el rendimiento a 10 años ronda 5.02% (Reuters, referencia de la madrugada)."
+  ]
+ },
+ "niveles": [
+  {
+   "concepto": "Contrato analizado",
+   "valor": "MNQH27 (marzo 2027). El contrato de diciembre (MNQZ6) venció el 18-dic-2026 (TradingView). Las cotizaciones del NQ valen para el MNQ en puntos."
+  },
+  {
+   "concepto": "Apertura 23-dic",
+   "valor": "No disponible (probé: Fed Up, Barchart, Yahoo, Double Wide Capital)"
+  },
+  {
+   "concepto": "Máximo 23-dic",
+   "valor": "No disponible (mismas fuentes)"
+  },
+  {
+   "concepto": "Mínimo 23-dic",
+   "valor": "No disponible (mismas fuentes)"
+  },
+  {
+   "concepto": "Cierre 23-dic",
+   "valor": "28,143.50 (+1.18%, Yahoo NQ=F vía Fed Up; consistente con 28,142 implícito en The Company Chronicle)"
+  },
+  {
+   "concepto": "Actual hoy ~6:25 a. m. ET (5:25 a. m. CDMX)",
+   "valor": "28,226.75, +83.25 pts (+0.30%) vs cierre de ayer (calculado; The Company Chronicle). El valor exacto de las 7:00 a. m. ET no está disponible"
+  },
+  {
+   "concepto": "ES (S&P 500, marzo) ~6:25 a. m. ET",
+   "valor": "7,458.25 (+0.21%)"
+  },
+  {
+   "concepto": "Índice Nasdaq-100 (referencia, no futuro)",
+   "valor": "21-dic 27,897 (+0.26%, Newsquawk); 22-dic ≈27,521 (calculado); 23-dic 27,865.04 (+1.25%, una sola fuente). La diferencia con el futuro se debe a la base/prima del contrato."
+  },
+  {
+   "concepto": "Referencia técnica (una sola fuente, Double Wide Capital, escrita el 21-dic, contrato sin precisar; usar con cautela)",
+   "valor": "Resistencias 28,130–28,140 (máximos semanales iguales, ya superados), 28,215, 28,448 (VWAP anual) y 28,455; soportes 27,817 (VWAP del 18-dic), 27,450/27,400 y 27,001."
+  }
+ ],
+ "escenarios": [
+  {
+   "tipo": "Alcista",
+   "texto": "Los futuros mantienen la ventaja de premercado (+0.3%), las solicitudes de desempleo salen estables, los chips sostienen el rebote y el 10 años no sube más. El flujo de fin de año favorece subidas, pero con poco volumen."
+  },
+  {
+   "tipo": "Bajista",
+   "texto": "El 10 años se mantiene sobre 5% o sube, el dólar se fortalece, resurgen las noticias sobre controles a chips (el proyecto de ley espera decisión de Trump) o hay un dato de empleo que refuerce la tesis de alza en enero. Cualquier giro puede amplificarse por la baja liquidez."
+  },
+  {
+   "tipo": "Neutral",
+   "texto": "Rango estrecho y volumen bajo antes del cierre anticipado, con liquidez que se agota después de las 11:00 a. m. CDMX (12:00 p. m. ET)."
+  }
+ ],
+ "agenda": [
+  {
+   "hora": "7:30 a. m. CDMX (8:30 a. m. ET)",
+   "evento": "Solicitudes de desempleo (ver nota)"
+  },
+  {
+   "hora": "8:30 a. m. CDMX (9:30 a. m. ET)",
+   "evento": "Apertura de acciones"
+  },
+  {
+   "hora": "12:00 p. m. CDMX (1:00 p. m. ET)",
+   "evento": "Cierre anticipado de NYSE/Nasdaq. Hay subastas de letras de 4 y 8 semanas ($90 mil M y $95 mil M, Newsquawk)"
+  },
+  {
+   "hora": "12:15 p. m. CDMX (1:15 p. m. ET)",
+   "evento": "Cierre de futuros de acciones de CME, sin sesión nocturna"
+  },
+  {
+   "hora": "Dom 27-dic, 4:00 p. m. CDMX (5:00 p. m. CT)",
+   "evento": "Reabren los futuros. Mañana 25-dic hay feriado; minutas de la Fed el 30-dic"
+  }
+ ],
+ "conclusion": "Ayer el MNQ subió ~1.2% por un rebote de semiconductores pese a un PCE núcleo en 3.4% y un 10 años sobre 5%; hoy abre con ligera ventaja en una sesión corta que termina a las 12:15 p. m. CDMX. Vigila el dato de las 7:30 a. m. CDMX, el 10 años, el DXY (~106.17–106.42) y la reacción de precio en la zona de 28,130–28,215 del NQ/MNQ (referencia, una fuente) antes de pensar en cualquier escenario. No hay señal sin confirmación del precio, y el riesgo es mayor por la poca liquidez. Mañana no hay mercado. Calidad de datos: apertura/máximo/mínimo del DXY y del MNQ de ayer no se pudieron verificar; el cierre del NQ proviene de una fuente secundaria. Varias cifras del calendario difieren entre fuentes y se rotulan así.",
+ "fuentes": [
+  {
+   "titulo": "The Fed Up Report, cierre 23-dic",
+   "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-wednesday-e8d"
+  },
+  {
+   "titulo": "Investrade, Market Review 23-dic",
+   "url": "https://investrade.com/market-review-december-23-2026/"
+  },
+  {
+   "titulo": "Global Signal, inflación núcleo",
+   "url": "https://globalsignalorg.substack.com/p/core-inflation-hit-a-three-year-high"
+  },
+  {
+   "titulo": "Anadolu, cierre 22-dic",
+   "url": "https://aa.com.tr/en/economy/us-stocks-close-lower-as-chipmakers-tumble-over-export-restrictions/4167915"
+  },
+  {
+   "titulo": "Newsquawk, cierre 21-dic",
+   "url": "https://www.newsquawk.com/headlines/us-market-wrap---stocks-and-yields-climb-in-quiet-holiday-trade-as-attention-turns-to-pce"
+  },
+  {
+   "titulo": "ActionForex, calendario 21–25 dic",
+   "url": "https://www.actionforex.com/economic-calendar/664649-summary-12-21-12-25-2/"
+  },
+  {
+   "titulo": "TD Economics, calendario",
+   "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-18/upcoming.htm"
+  },
+  {
+   "titulo": "FXStreet, Forex Today 24-dic",
+   "url": "https://www.fxstreet.com/news/forex-today-us-dollar-softens-in-subdued-pre-christmas-trading-202612240654"
+  },
+  {
+   "titulo": "Reuters vía Economy Middle East, dólar 24-dic",
+   "url": "https://economymiddleeast.com/news/u-s-dollar-falls-0-08-percent-to-106-25-after-inflation-data-but-heads-for-strongest-annual-gain-since-2022/"
+  },
+  {
+   "titulo": "fxbrokertrust, oro y dólar 24-dic",
+   "url": "https://www.fxbrokertrust.com/insights/spot-gold-rebounds-above-us3650-as-us-dollar-rally-pauses"
+  },
+  {
+   "titulo": "The Company Chronicle, Before the bell 24-dic",
+   "url": "https://thecompanychronicle.com/story/before-the-bell-december-24-2026"
+  },
+  {
+   "titulo": "Double Wide Capital, NQ Weekly Plan",
+   "url": "https://doublewidecapital.substack.com/p/nq-weekly-plan-dec-21-dec-24-outside"
+  },
+  {
+   "titulo": "TradingView, MNQZ2026",
+   "url": "https://www.tradingview.com/symbols/CME_MINI-MNQZ2026"
+  },
+  {
+   "titulo": "Kalshi, mercado DXY",
+   "url": "https://kalshi.com/markets/kxusdx/dedollarization-usd-index-yearly-low"
+  }
+ ],
+ "aviso": "Reporte informativo; no constituye asesoría financiera.",
+ "mapa": {
+  "titulo": "DXY: niveles a vigilar",
+  "actualizado": "Precio de las ~7:00 a. m. ET (6:00 a. m. CDMX)",
+  "precio": {
+   "valor": 106.25,
+   "etiqueta": "Ahora ≈106,25"
+  },
+  "niveles": [
+   {
+    "valor": 106.65,
+    "etiqueta": "106,65 Máximo del 16-dic (21 meses)"
+   },
+   {
+    "valor": 106.42,
+    "etiqueta": "106,42 Máximo de hoy en Asia"
+   },
+   {
+    "valor": 106.37,
+    "valor2": 106.33,
+    "etiqueta": "106,33–106,37 Cierre de ayer"
+   },
+   {
+    "valor": 106.21,
+    "etiqueta": "106,21 Cierre del 21-dic"
+   },
+   {
+    "valor": 106.17,
+    "etiqueta": "106,17 Mínimo de hoy"
+   }
+  ],
+  "flechas": [],
+  "nota": "Dibujo de niveles tomados del reporte; no es un pronóstico ni una señal. Las flechas muestran hacia dónde apuntan los niveles, no su probabilidad."
+ }
+}
