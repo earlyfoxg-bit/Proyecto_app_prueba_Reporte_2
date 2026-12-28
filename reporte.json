@@ -1,1 +1,242 @@
-{"titulo":"Reporte DXY y MNQ - 2026-12-25","fecha":"2026-12-25","generado":"Viernes 25-dic-2026 (Navidad); 6:07 a. m. CDMX (7:07 a. m. ET); datos hasta las 6:00 a. m. CDMX (7:00 a. m. ET).","resumen":"Hoy es Navidad y CME, NYSE y Nasdaq están cerrados, así que no hay sesión de Nueva York. Ayer el DXY se debilitó cerca de 0.3% y cerró en 106.06, mientras el Nasdaq-100 (cash) subió 0.50% a 28,003.51 en la sesión corta. El próximo día operable es el lunes 28-dic: los futuros reabren el domingo 27-dic a las 5:00 p. m. CDMX.","dxy":{"texto":"AYER (jue 24-dic): el DXY se debilitó cerca de 0.3% y cerró en 106.06 (-0.27% según un recap; -0.29% según otro). Fue un retroceso leve tras haber tocado 106.65 el 16-dic, máximo en 21 meses; el índice sigue con una ganancia anual de más de 8%. Impulsores: la extensión de seis meses de la tregua comercial EE. UU.–China (con el yuan firme) y el apetito por riesgo en un día corto; el piso sigue siendo la inflación terca y las apuestas de alzas de la Fed. HOY (vie 25-dic, hasta 6:00 a. m. CDMX / 7:00 a. m. ET): mercados de futuros y bonos de EE. UU. cerrados; no se encontró una cotización confiable del DXY para hoy. Sin liquidación de CME ni dato nuevo, el último nivel de referencia es 106.06.","datos":[{"concepto":"Apertura (24-dic)","valor":"No disponible (probé: Fed Up Report, Strategitz, FXStreet)"},{"concepto":"Máximo / mínimo (24-dic)","valor":"No disponible (mismas fuentes)"},{"concepto":"Cierre (24-dic)","valor":"106.06 (2 fuentes coinciden en el recorte: -0.27% / -0.29%)"},{"concepto":"Cierre previo (23-dic)","valor":"≈106.35 (calculado a partir del cierre y el %)"},{"concepto":"Máximo reciente","valor":"106.65 (16-dic, máximo de 21 meses)"},{"concepto":"Actual (hoy 7:00 a. m. ET)","valor":"Sin cotización nueva (mercado cerrado)"}]},"noticias":{"ayer":"AYER (24-dic): no hubo datos USD de impacto medio o alto: el calendario estuvo vacío porque BLS/BEA adelantaron las publicaciones al miércoles 23-dic por la Navidad. Contexto del día: tregua comercial EE. UU.–China ampliada a julio; chips rezagados (SOX -0.90%) por incertidumbre sobre un proyecto de ley de exportación de chips y advertencias de Pekín. Datos clave del miércoles 23-dic (contexto, no son de ayer): PCE de noviembre 3.8% anual (una décima sobre lo esperado) y PCE subyacente 3.4%, el nivel más alto en tres años y en línea con lo esperado; PIB del 3T sin revisión en 4.3% anualizado; solicitudes iniciales de desempleo 181 mil (esperado 190 mil; anterior 181 mil). La Fed subió tasas 25 pb el 9-dic a 4.00%-4.25% (voto 12-0). Tasas y bonos (cierre 24-dic): 2 años ≈4.85-4.86% (-1 pb); 10 años ≈5.03-5.04% (+0.2 a +1 pb); 30 años ≈5.43%. El 10 años sigue por encima de 5%. Expectativas (CME FedWatch, tras el PCE del 23-dic): ≈85% de otra alza de 25 pb en la reunión del 26-27 de enero y más de 50% en la del 16-17 de marzo.","hoy":"HOY (25-dic): sin datos ni discursos de la Fed; bonos cerrados."},"eventos_usd":[{"bloque":"Ayer","hora":"—","evento":"AYER 24-dic: ningún evento USD medio/alto","impacto":"—","anterior":"—","pronostico":"—","real":"—"},{"bloque":"Hoy","hora":"—","evento":"HOY 25-dic: ningún evento publicado (feriado)","impacto":"—","anterior":"—","pronostico":"—","real":"—"},{"bloque":"Pendiente","hora":"—","evento":"PENDIENTES hoy 25-dic: ninguno (feriado)","impacto":"—","anterior":"—","pronostico":"—","real":"—"},{"bloque":"Ayer","hora":"Contexto mié 23-dic, 7:30 a. m. CDMX (8:30 a. m. ET)","evento":"Solicitudes iniciales de desempleo","impacto":"Medio (clasificación propia)","anterior":"181K","pronostico":"190K","real":"181K. Reacción observada: —"},{"bloque":"Ayer","hora":"Contexto mié 23-dic, 7:30 a. m. CDMX (8:30 a. m. ET), hora no verificada para PIB","evento":"PCE noviembre (general / subyacente)","impacto":"Alto (clasificación propia)","anterior":"No disponible (probé: Reuters, Webull, Fed Up)","pronostico":"General 3.7% (inferido: resultado una décima mayor) / subyacente 3.4%","real":"3.8% / 3.4%. Reacción observada: alza de probabilidad de hike en enero de ~83% a ~85%"},{"bloque":"Ayer","hora":"Contexto mié 23-dic","evento":"PIB 3T (sin revisión)","impacto":"Alto (clasificación propia)","anterior":"No disponible","pronostico":"No disponible","real":"4.3% anualizado. Reacción observada: —"}],"nota_eventos":"Próximos eventos USD (referencia): ver agenda. Las filas de contexto corresponden al miércoles 23-dic, no a ayer. La clasificación de impacto es propia.","nasdaq":{"texto":"Ayer el Nasdaq-100 (cash) subió 0.50% a 28,003.51 (≈27,864 el día previo, calculado) en la sesión corta, con máximos a media mañana (11:10-11:30 a. m. ET) y un recorte parcial hacia el cierre. Otros cierres: S&P 500 +0.71% a 7,430.93; Nasdaq Composite +0.63% a 25,187.15; Dow +0.86% a 50,539.","puntos":["Fue una asociación favorable: dólar -0.3%, rendimientos casi planos y titulares de la tregua comercial acompañaron el avance.","Los chips cayeron (SOX -0.90%, INTC -1.6%, AMAT -1.5%, ARM -1.5%, MU -1.4%, AMD -1.3%; NVDA +0.7%), lo que limitó el alza del índice.","El 10 años, por encima de 5%, sigue como freno latente; la relación con el dólar fue poco clara en un día de volumen escaso y datos nulos, así que no hay base para atribuir el movimiento a un solo factor."]},"niveles":[{"concepto":"Contrato analizado","valor":"MNQH27 / NQH27 (marzo 2027; el de diciembre venció el 18-dic y el roll principal fue el 14-dic). Los puntos del NQ valen igual para el MNQ."},{"concepto":"Sesión usada","valor":"CME Globex del jueves 24-dic (cierre anticipado a las 12:15 p. m. CDMX / 1:15 p. m. ET, sin sesión nocturna; liquidación a las 12:00 CT)."},{"concepto":"Apertura 24-dic","valor":"No disponible (probé: Barchart, Yahoo, TradingView, Nasdaq.com)"},{"concepto":"Máximo 24-dic","valor":"No disponible (mismas fuentes)"},{"concepto":"Mínimo 24-dic","valor":"No disponible (mismas fuentes)"},{"concepto":"Cierre/liquidación 24-dic","valor":"No disponible (mismas fuentes); el cash NDX cerró 28,003.51 (+0.50%)"},{"concepto":"Liquidación 23-dic (referencia)","valor":"≈28,142.50 (una sola fuente, MyAlgoIndex vía TradingView, sin verificar; rango 27,585.00-28,205.00)"},{"concepto":"Premercado 24-dic","valor":"+79.25 pts (+0.28%) a las 8:23 a. m. ET (STL.News; Barchart reportó +0.32% a las 5:27 a. m. CT)"},{"concepto":"Precio actual hoy (7:00 a. m. ET)","valor":"Sin precio: Globex cerrado (CME no publica liquidación el 25-dic)"},{"concepto":"Variación hoy vs. cierre previo","valor":"0% / sin operación (mercado cerrado)"},{"concepto":"Nota","valor":"No se inventaron niveles OHLC del futuro: el índice cash y los % de cierre son lo único verificado."}],"escenarios":[{"tipo":"Alcista","texto":"Continuidad del flujo de fin de año y de la tregua comercial, dólar cediendo y 10 años por debajo de 5%; chips recuperándose."},{"tipo":"Bajista","texto":"10 años que se afiance sobre 5%, dólar de nuevo hacia 106.65 por apuestas de alza de la Fed, y presión en semiconductores por el proyecto de ley de exportación de chips y posibles represalias de China."},{"tipo":"Neutral","texto":"Liquidez baja de fin de año, rangos estrechos y reacción limitada a datos de bajo impacto."}],"agenda":[{"hora":"Dom 27-dic, 5:00 p. m. CDMX (6:00 p. m. ET)","evento":"Reapertura de futuros"},{"hora":"Lun 28-dic, 10:30 a. m. CDMX (11:30 a. m. ET)","evento":"Subasta de notas a 2 años, 69 mil millones de dólares (impacto medio, clasificación propia)"},{"hora":"Lun 28-dic, 12:00 p. m. CDMX (1:00 p. m. ET)","evento":"Subasta de notas a 5 años, 70 mil millones de dólares (impacto medio, clasificación propia)"},{"hora":"Mar 29-dic, 9:00 a. m. CDMX (10:00 a. m. ET)","evento":"Confianza del consumidor, Conference Board (impacto medio, clasificación propia)"},{"hora":"Mar 29-dic, 12:00 p. m. CDMX (1:00 p. m. ET)","evento":"Subasta de notas a 7 años, 44 mil millones de dólares (impacto medio, clasificación propia)"},{"hora":"Mié 30-dic, 1:00 p. m. CDMX (2:00 p. m. ET)","evento":"Minutas del FOMC (impacto alto, clasificación propia)"},{"hora":"Jue 31-dic, 7:30 a. m. CDMX (8:30 a. m. ET)","evento":"Solicitudes de desempleo (impacto medio, clasificación propia)"}],"conclusion":"Hoy no hay mercado: el jueves cerró con el Nasdaq-100 al alza (+0.50%), el dólar a la baja (-0.3%, cerca de 106.06) y el 10 años en 5.03-5.04%. El lunes vigilar: la reacción en la apertura a la tregua comercial, el 10 años alrededor de 5%, el DXY frente a 106.65 y las subastas de 2 y 5 años. Faltan los niveles OHLC del NQH27/MNQH27 de ayer, así que marca tus niveles en el gráfico con el precio real antes de operar. Sin señales de compra o venta sin confirmación del precio.","fuentes":[{"titulo":"The Fed Up Report: Closing Recap, Thursday December 24, 2026","url":"https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-ae8"},{"titulo":"Global Markets Close 12/24/26","url":"https://strategitz.substack.com/p/global-markets-close-122426-trade"},{"titulo":"CME Group: horarios de feriados","url":"https://www.cmegroup.com/tools-information/holiday-calendar/"},{"titulo":"CME Group: tiempos de liquidación navideños 2026","url":"https://www.cmegroup.com/tools-information/holiday-calendar/files/2026/christmas-holiday-settlement-times-2026.pdf"},{"titulo":"TradingView: ideas MNQ","url":"https://www.tradingview.com/symbols/CME_MINI-MNQ1!/ideas/?sort=recent&video=yes"},{"titulo":"Yahoo Finance, Stock Market Today 24-dic","url":"https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-215702860.html"},{"titulo":"CEO Economy, cierre NYSE","url":"https://ceoeconomy.com/article/nyse-market-close-2026-12-24"},{"titulo":"Reuters vía Virginia Business, Fed y PCE","url":"https://virginiabusiness.com/sticky-us-inflation-keeps-fed-on-track-for-2027-rate-hikes/"},{"titulo":"StockAnalysis, desempleo 23-dic","url":"https://stockanalysis.com/news/jobless-claims-december-23-2026/"},{"titulo":"LP Futures, horarios","url":"https://lpfutures.com/christmas-new-year-2026-futures-trading-hours/"},{"titulo":"FXStreet, DXY","url":"https://www.fxstreet.com/analysis/dollar-pinned-near-21-month-highs-on-bets-of-a-hawkish-fed-202612181207"},{"titulo":"STL.News, premercado","url":"https://www.stl.news/stock-market-today-update-december-24-2026-937-am-et/"}],"aviso":"Reporte informativo; no constituye asesoría financiera."}
+{
+  "titulo": "Reporte DXY y MNQ - 2026-12-28",
+  "fecha": "2026-12-28",
+  "generado": "Lunes 28-dic-2026; 6:07 a. m. CDMX (7:07 a. m. ET); datos hasta las 6:00 a. m. CDMX (7:00 a. m. ET).",
+  "resumen": "El dólar se fortalece hoy por demanda de refugio tras el anuncio de EE. UU. de ataques a objetivos militares en La Habana, y los futuros del Nasdaq-100 caen entre 0.5 % y 1.4 % según el reporte, golpeados por chips e IA. El último día operado fue el jueves 24-dic, con DXY en torno a 106.05-106.13 y el Nasdaq-100 en 28,003.51. El nivel exacto del DXY y del MNQ hoy no está disponible.",
+  "dxy": {
+    "texto": "Ayer (domingo 27-dic) no hubo sesión relevante. En el último día operado (jueves 24-dic) el DXY se debilitó en volumen bajo: Reuters lo ubicó en torno a 106.05 (-0.28 %) y otra nota de Reuters (vía Kitco) dio 106.13 (-0.21 %); las fuentes discrepan por unas décimas. El dólar sigue cerca de máximos de 21 meses (máximo intradía de 106.65 el 16-dic) y encamina su mejor año desde 2022 (+7.9 % a +8 % en 2026), con ocho semanas seguidas de alza al 21-dic. Hoy (hasta las 7:00 a. m. ET) el dólar se fortalece por demanda de refugio tras el anuncio de ataques a La Habana; el índice Bloomberg Dollar Spot subía cerca de 0.3 % a las 2:48 a. m. ET. Nivel exacto del DXY hoy: No disponible. Factores de fondo: expectativas de más alzas de la Fed (cerca de 80-85 % de probabilidad de alza el 26-27 de enero y dos alzas de 25 pb previstas para 2027), inflación aún alta y resiliencia del crecimiento de EE. UU. Euro 1.0702 dólares (+0.26 %) y yen 161.9 por dólar el 24-dic (Reuters).",
+    "datos": [
+      {
+        "concepto": "Cierre mié. 23-dic",
+        "valor": "106.35 (+0.21 %) - Babypips"
+      },
+      {
+        "concepto": "Cierre jue. 24-dic",
+        "valor": "106.05 a 106.13 - Reuters (dos reportes discrepan)"
+      },
+      {
+        "concepto": "Apertura / máx. / mín. del 24-dic",
+        "valor": "No disponible"
+      },
+      {
+        "concepto": "Hoy 7:00 a. m. ET",
+        "valor": "No disponible; el dólar sube (Bloomberg Dollar Spot ~+0.3 %)"
+      }
+    ]
+  },
+  "noticias": {
+    "ayer": "Domingo 27-dic: sin datos. Fin de semana: el Congreso aprobó la semana pasada una ley que limita el acceso de China a chips avanzados de IA; Trump dijo el domingo que la dejará convertirse en ley sin firmarla (según reportes, entraría en vigor el 1-ene-2027). Trump anunció ataques a objetivos militares en La Habana. Último día operado, jueves 24-dic: sin datos económicos relevantes; el S&P 500 cerró en 7,431.08 (+0.71 %) y el Dow en 50,544 (+0.86 %). Extensión por seis meses de la tregua comercial EE. UU.-China. El VIX cerró en 14.82.",
+    "hoy": "Rendimientos del Tesoro: el bono a 10 años cerró el 24-dic en 5.04 % y ronda 5.02-5.04 % hoy; a 2 años cerca de 4.86 % y a 30 años cerca de 5.43 % (Kalkine, sin verificar con una segunda fuente). Los datos del miércoles 23 (PCE subyacente anual 3.4 %, PIB sólido, pedidos de bienes duraderos -1.6 % vs -0.6 % esperado) mantienen vivas las apuestas de alzas. Petróleo WTI cerca de 81.18 dólares (+0.3 %) y Brent cerca de 88.49 dólares (+0.3 %) según una fuente (otra reporta Brent cerca de 91, discrepancia no resuelta)."
+  },
+  "eventos_usd": [
+    {
+      "bloque": "Pendiente",
+      "hora": "7:30 a. m. CDMX (8:30 a. m. ET)",
+      "evento": "Balanza comercial de bienes (adelantada, nov.)",
+      "impacto": "Medio (clasificación propia; la fuente indica que no hay eventos de 3 estrellas)",
+      "anterior": "-149.5 mil M USD",
+      "pronostico": "-145.7 mil M USD",
+      "real": "Pendiente"
+    },
+    {
+      "bloque": "Pendiente",
+      "hora": "12:00 p. m. CDMX (1:00 p. m. ET)",
+      "evento": "Subasta de notas del Tesoro a 2 años (69 mil M USD)",
+      "impacto": "Medio (clasificación propia)",
+      "anterior": "No disponible",
+      "pronostico": "No aplica",
+      "real": "Pendiente"
+    },
+    {
+      "bloque": "Pendiente",
+      "hora": "12:00 p. m. CDMX (1:00 p. m. ET)",
+      "evento": "Subasta de notas a 5 años (70 mil M USD)",
+      "impacto": "Medio (clasificación propia)",
+      "anterior": "No disponible",
+      "pronostico": "No aplica",
+      "real": "Pendiente"
+    },
+    {
+      "bloque": "Pendiente",
+      "hora": "Mar. 29-dic, 12:00 p. m. CDMX (1:00 p. m. ET)",
+      "evento": "Subasta de notas a 7 años (44 mil M USD)",
+      "impacto": "Medio (clasificación propia)",
+      "anterior": "No disponible",
+      "pronostico": "No aplica",
+      "real": "Pendiente"
+    },
+    {
+      "bloque": "Pendiente",
+      "hora": "Mié. 30-dic, 1:00 p. m. CDMX (2:00 p. m. ET)",
+      "evento": "Minutas de la Fed (reunión del 8-9 dic.)",
+      "impacto": "Alto (clasificación propia)",
+      "anterior": "No aplica",
+      "pronostico": "No aplica",
+      "real": "Pendiente"
+    },
+    {
+      "bloque": "Pendiente",
+      "hora": "Jue. 31-dic, 7:30 a. m. CDMX (8:30 a. m. ET)",
+      "evento": "Solicitudes de subsidio por desempleo",
+      "impacto": "Medio (clasificación propia)",
+      "anterior": "No disponible",
+      "pronostico": "No disponible",
+      "real": "Pendiente"
+    }
+  ],
+  "nota_eventos": "Ayer (27-dic) y último día operado (24-dic): no se encontraron eventos USD de impacto medio o alto. Hoy ya publicados (hasta 7:00 a. m. ET): ninguno; el primer dato es a las 8:30 a. m. ET. Descartados por impacto bajo: inventarios mayoristas y minoristas, índice manufacturero de la Fed de Dallas (10:30 a. m. ET; previo 6.8). Reacción de DXY y MNQ a eventos ya publicados: no aplica todavía; la sesión de hoy se mueve por la geopolítica y los chips, no por datos.",
+  "nasdaq": {
+    "texto": "El jueves 24-dic el Nasdaq-100 (índice) subió cerca de +0.5 % y cerró en 28,003.51 (FRED; InvestingLive lo da en 28,011.60, +0.53 %) con dólar a la baja y rendimientos estables arriba de 5 %: una asociación favorable al índice, aunque con volumen escaso. Hoy la asociación es de aversión al riesgo: dólar firme, rendimiento del 10 años ligeramente a la baja (5.02 %), y los futuros del Nasdaq-100 caen entre 0.5 % y 1.4 % según la hora de cada reporte (-0.91 % a las 5:22 a. m. ET, el último dato con hora clara). La relación con el dólar no es clara: las caídas parecen explicarse más por la política de chips y la geopolítica que por el dólar.",
+    "puntos": [
+      "Chips: Nvidia -2.7 %, Intel -2.8 %, Micron -3.4 %.",
+      "IA: Oracle -3.6 %, CoreWeave y Nebius más de -5 % tras un reporte sobre OpenAI; Super Micro cerca de -7 %.",
+      "Otras: Alphabet -1.6 %, Meta -1.2 %, Microsoft -0.9 %."
+    ]
+  },
+  "niveles": [
+    {
+      "concepto": "Contrato",
+      "valor": "MNQH27 (marzo 2027), supuesto no verificado en CME. Para el día anterior se usa el jueves 24-dic, sesión regular acortada del índice Nasdaq-100."
+    },
+    {
+      "concepto": "Cierre mié. 23-dic (Nasdaq-100)",
+      "valor": "27,865.04"
+    },
+    {
+      "concepto": "Apertura jue. 24-dic",
+      "valor": "No disponible"
+    },
+    {
+      "concepto": "Máximo jue. 24-dic",
+      "valor": "cerca de 28,119 (calculado: +0.91 % sobre el cierre previo)"
+    },
+    {
+      "concepto": "Mínimo jue. 24-dic",
+      "valor": "No disponible"
+    },
+    {
+      "concepto": "Cierre jue. 24-dic",
+      "valor": "28,003.51 (FRED) / 28,011.60 (InvestingLive)"
+    },
+    {
+      "concepto": "Futuros NQ/MNQ (referencia fin de semana)",
+      "valor": "cerca de 28,247 (-0.09 %, instantánea sin hora precisa, no verificada)"
+    },
+    {
+      "concepto": "Hoy 7:00 a. m. ET (6:00 a. m. CDMX)",
+      "valor": "Variación aprox. -0.9 % frente al cierre previo del futuro (5:22 a. m. ET). Nivel exacto del MNQ: No disponible. Aproximación calculada: cerca de 28,000, solo referencial."
+    },
+    {
+      "concepto": "Prima del futuro",
+      "valor": "cerca de 250 puntos sobre el índice; los niveles del índice sirven como referencia aproximada."
+    }
+  ],
+  "escenarios": [
+    {
+      "tipo": "Alcista",
+      "texto": "El premercado rebota si no hay escalada con Cuba, el 5 años y el 2 años se colocan bien, y los chips recuperan parte de la caída. Soporte: volumen bajo de fin de año y las semanas previas de rally (Nasdaq +5.5 % la semana del 18-dic)."
+    },
+    {
+      "tipo": "Bajista",
+      "texto": "Nuevas noticias de Cuba o de controles de chips, más caídas de IA (OpenAI, Oracle) o subastas débiles con el 10 años sobre 5 %. El dólar firme y las apuestas de alza de la Fed pesan sobre las acciones de crecimiento."
+    },
+    {
+      "tipo": "Neutral",
+      "texto": "Rango estrecho por escasa liquidez antes del cierre de año; el dato de comercio exterior a las 7:30 a. m. CDMX (8:30 a. m. ET) rara vez mueve el mercado."
+    }
+  ],
+  "agenda": [
+    {
+      "hora": "7:30 a. m. CDMX (8:30 a. m. ET)",
+      "evento": "Balanza de bienes"
+    },
+    {
+      "hora": "8:30 a. m. CDMX (9:30 a. m. ET)",
+      "evento": "Apertura de acciones"
+    },
+    {
+      "hora": "9:30 a. m. CDMX (10:30 a. m. ET)",
+      "evento": "Índice manufacturero de la Fed de Dallas"
+    },
+    {
+      "hora": "12:00 p. m. CDMX (1:00 p. m. ET)",
+      "evento": "Subastas de notas a 2 y 5 años"
+    },
+    {
+      "hora": "Mar. 29-dic",
+      "evento": "Subasta a 7 años"
+    },
+    {
+      "hora": "Mié. 30-dic",
+      "evento": "Minutas de la Fed"
+    },
+    {
+      "hora": "Jue. 31-dic",
+      "evento": "Solicitudes de desempleo"
+    },
+    {
+      "hora": "Vie. 1-ene",
+      "evento": "Mercados cerrados"
+    }
+  ],
+  "conclusion": "El jueves cerró con alza ligera y dólar débil; hoy el mercado abre a la baja por Cuba, los controles de chips y las caídas de IA, con dólar firme y liquidez escasa. Vigila el cierre del jueves en el índice (28,003.51) y el máximo de 28,119 como referencias; la prima del futuro obliga a convertir. Observa la reacción de chips (Nvidia, Micron) en la apertura, la subasta a 2 y 5 años a las 12:00 p. m. CDMX y cualquier titular de Cuba. Espera confirmación del precio antes de cualquier decisión; las condiciones de fin de año aumentan el riesgo de movimientos bruscos. Este reporte no es una señal de compra o venta.",
+  "fuentes": [
+    {
+      "titulo": "Babypips: resumen forex 23-dic",
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
+    },
+    {
+      "titulo": "Kitco/Reuters: dólar 24-dic",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/dollar-eyes-best-year-2022-yuan-rises-trade-truce"
+    },
+    {
+      "titulo": "Azat.tv: dólar y Reuters 24-dic",
+      "url": "https://azat.tv/en/us-dollar-poised-best-year-2022-fed-ai/"
+    },
+    {
+      "titulo": "InvestingLive: cierre de EE. UU. 24-dic",
+      "url": "https://investinglive.com/stocks/us-stocks-close-higher-as-the-santa-claus-rally-gets-off-to-a-positive-start/"
+    },
+    {
+      "titulo": "FRED: NASDAQ-100",
+      "url": "https://fred.stlouisfed.org/graph?graph_id=1215015"
+    },
+    {
+      "titulo": "Kalkine: semana por delante",
+      "url": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
+    },
+    {
+      "titulo": "PrimeXBT: calendario del 28-dic",
+      "url": "https://primexbt.com/news/us-goods-trade-balance-and-retail-inventories-due-monday-december-28/"
+    },
+    {
+      "titulo": "Investrade: calendario semanal",
+      "url": "https://investrade.com/weekly-event-calendar-12-27-2026-12-31-2026/"
+    },
+    {
+      "titulo": "Premarketdaily: premercado 28-dic",
+      "url": "https://premarketdaily.com/2026/12/28/why-are-sp-500-futures-falling-as-trump-announces-strikes-on-cuba/"
+    },
+    {
+      "titulo": "PIQ Markets: futuros 28-dic",
+      "url": "https://piqmarkets.com/story/us-stock-futures-fall-as-cuba-strikes-and-chip-curbs-weigh"
+    },
+    {
+      "titulo": "NAI500: dólar y futuros tras ataque a Cuba",
+      "url": "https://nai500.com/blog/2026/12/dollar-rises-futures-drop-after-us-strike-on-cuba/"
+    },
+    {
+      "titulo": "Marketcalls: reporte premercado 28-dic",
+      "url": "https://www.marketcalls.in/futures-and-options/pre-market-report-28-december-2026.html"
+    },
+    {
+      "titulo": "Regards of Wall Street: futuros fin de semana",
+      "url": "https://www.regardsofwallstreet.com/premarket"
+    },
+    {
+      "titulo": "Babypips: reseña anual del DXY",
+      "url": "https://www.babypips.com/analysis/dxy-2026-year-end-review"
+    }
+  ],
+  "aviso": "Reporte informativo; no constituye asesoría financiera. No se pudo abrir la página de Investing.com. Varias cifras proceden de agregadores secundarios y no pudieron verificarse con CME ni con la Fed."
+}
