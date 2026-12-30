@@ -1,96 +1,222 @@
 {
-  "titulo": "Reporte DXY y MNQ - 2026-12-29",
-  "fecha": "2026-12-29",
-  "generado": "Martes 29-dic-2026; 6:07 a. m. CDMX (7:07 a. m. ET)",
-  "resumen": "El dólar (DXY) se fortaleció ayer (+0.24%) y hoy se mantiene firme y casi plano cerca de 106.44, en máximos de unos 21 meses. Los rendimientos del Tesoro suben (10 años ~5.1%) y los futuros del Nasdaq cotizan -0.23% a las 5:45 a. m. ET. Hoy hay confianza del consumidor (9:00 a. m. CDMX) y subasta a 7 años (12:00 p. m. CDMX); mañana, minutas de la Fed.",
+  "titulo": "Reporte DXY y MNQ - 2026-12-30",
+  "fecha": "2026-12-30",
+  "generado": "Miércoles 30-dic-2026; 6:07 a. m. CDMX (7:07 a. m. ET)",
+  "resumen": "El dólar (DXY) se fortaleció ayer cerca de 0.35% y hoy sigue arriba, alrededor de 106.92, cerca de máximos de 21-22 meses. El 10 años ronda 5.07% y el MNQ rebota ≈0.3% en premercado tras dos sesiones de caídas tecnológicas. Hoy destacan el PMI de Chicago (8:45 a. m. CDMX) y las minutas del FOMC (1:00 p. m. CDMX).",
   "dxy": {
-    "texto": "El dólar se fortaleció ayer (+0.24% a +0.31% según la fuente) y hoy se mantiene firme y casi plano cerca de 106.4-106.5, en máximos de ~21 meses. Factores (asociaciones observadas): restricciones a exportaciones de chips, los ataques de EE. UU. a Cuba (demanda refugio) y expectativas de alza de tasas de la Fed (CME FedWatch ~83-85% de probabilidad de alza en enero). El DXY acumula más de 8% en 2026. El cierre de ayer difiere ligeramente entre fuentes (106.37 a 106.40). Los datos de hoy son un corte intradía aproximado, no verificado a las 7:00 en punto.",
+    "texto": "El dólar se fortaleció ayer y sigue arriba hoy, cerca de máximos de 21-22 meses. Factores (ayer): apuestas de más alzas de la Fed (CME FedWatch ≈82–85% de probabilidad de un alza de 25 pb en la reunión del 26-27 ene), demanda refugio por los ataques de EE. UU. a Cuba, rendimientos del Tesoro al alza y espera de las minutas de la Fed. El euro y la libra tocaron mínimos del año (GBP/USD ≈1.2728). El oro cayó. Hoy: el dólar se mantiene firme antes de las minutas, sin catalizador nuevo en la madrugada.",
     "datos": [
-      {"concepto": "Ayer lun 28-dic: apertura", "valor": "106.15"},
-      {"concepto": "Ayer lun 28-dic: máximo", "valor": "106.48"},
-      {"concepto": "Ayer lun 28-dic: mínimo", "valor": "106.06"},
-      {"concepto": "Ayer lun 28-dic: cierre", "valor": "106.40 (+0.24%; cierre previo 106.06 del 24-dic)"},
-      {"concepto": "Hoy mar 29-dic (hasta ~7:00 a. m. ET): apertura", "valor": "106.38"},
-      {"concepto": "Hoy: máximo", "valor": "106.48"},
-      {"concepto": "Hoy: mínimo", "valor": "106.34"},
-      {"concepto": "Hoy: actual", "valor": "~106.44 (+0.04%)"},
-      {"concepto": "Máximo anual cercano (16-dic)", "valor": "106.65"}
+      {
+        "concepto": "AYER (mar 29-dic) cierre",
+        "valor": "≈106.79–106.80 (+0.35% a +0.36%; Babypips y FinScans; Trading Economics 106.78)"
+      },
+      {
+        "concepto": "AYER, apertura / máx. / mín.",
+        "valor": "No disponible (probé: Investing, Trading Economics, Babypips). Una página de Investing mostraba 106.44 para el 29-dic, pero parece desactualizada y contradice las demás; se descarta"
+      },
+      {
+        "concepto": "HOY 6:00 a. m. CDMX (7:00 a. m. ET)",
+        "valor": "≈106.92–106.93 (+0.11% a +0.12%; Investing y Trading Economics, cotización en vivo)"
+      }
     ]
   },
   "noticias": {
-    "ayer": "Lun 28-dic: subastas de notas a 2 y 5 años ($69 mil M y $70 mil M) cerraron con rendimientos por encima de lo esperado justo antes de la venta, señal de demanda débil. EE. UU. atacó instalaciones militares en Cuba; Cuba rompió relaciones diplomáticas sin represalia militar. Trump dejará que el proyecto de restricciones a exportación de chips se vuelva ley sin su firma; los semiconductores cayeron (Nvidia, AMD y Micron ~-2% intradía). Petróleo WTI cerca de 80 USD. Rendimiento del 10 años ~5.03-5.04% al cierre; 2 años ~4.86%; spread 2s10s 0.19 puntos (FRED).",
-    "hoy": "Hasta 7:00 a. m. ET: el 10 años sube a ~5.07-5.10% (CNBC: 5.096%, +6 pb; Investing: 5.068%; Trading Economics: 5.10%); el 2 años ~4.893% (+3 pb); el 30 años ~5.5%. Reuters (5:45 a. m. ET) reporta futuros ligeramente a la baja por los controles de chips a China, la incertidumbre por Cuba y el alza de rendimientos. Otras fuentes dan lecturas dispares del Nasdaq premercado (de +0.2% a -1.1%); prevalece Reuters por ser fuente primaria con hora."
+    "ayer": "La Fed subió tasas el 9-dic al rango 4.00%–4.25% (según CNBC/Stocktitan) y el mercado descuenta otra alza en enero. Rendimiento del bono a 10 años: ≈5.064% al cierre de la tarde (5:05 p. m. ET), desde 5.036% el lunes; llegó a tocar 5.10% en el día. A 2 años (cierre): No disponible (probé: Investing, CNBC, Stocktitan). Trading Economics cita inflación PCE subyacente de 3.4% (dato de la semana pasada). Tecnología cayó: Micron −4.54% por competencia de un rival chino en memorias; Alphabet −1.59% tras revelar una intrusión que copió código de dos modelos Gemini. Pesó también la ley que restringe la venta de chips de IA a China (Trump dejó que se vuelva ley sin su firma) y la tensión por Cuba. El S&P 500 formó una “cruz de la muerte” (media de 50 días bajo la de 200).",
+    "hoy": "Hasta las 7:00 a. m. ET: futuros de EE. UU. sin dirección tras dos sesiones de caídas tecnológicas (Reuters, 5:46 a. m. ET): Nasdaq-100 +0.3%, S&P 500 ≈0%, Dow −0.07%. Ciberseguridad al alza (CrowdStrike, Palo Alto +3.7%); chips ligeramente arriba en premercado (Broadcom +1.1%, AMD +0.7%). Cotización en vivo de rendimientos: 2 años 4.862%, 10 años 5.074%, 30 años 5.472% (ticker de Investing, hora aproximada del premercado). No hubo publicaciones USD de impacto medio/alto antes de las 7:00 a. m. ET."
   },
   "eventos_usd": [
-    {"bloque": "Ayer", "hora": "12:00 p. m. CDMX (1:00 p. m. ET)*", "evento": "Subastas notas 2 y 5 años", "impacto": "Medio (clasificación propia)", "anterior": "No disponible", "pronostico": "No disponible", "real": "Rendimientos de adjudicación por encima de lo esperado (CNBC)"},
-    {"bloque": "Hoy", "hora": "—", "evento": "Ninguno de impacto medio/alto antes de las 7:00 ET", "impacto": "—", "anterior": "—", "pronostico": "—", "real": "—"},
-    {"bloque": "Pendiente", "hora": "9:00 a. m. CDMX (10:00 a. m. ET)", "evento": "Confianza del consumidor, Conference Board (dic)", "impacto": "Medio-alto (clasificación propia)", "anterior": "No disponible", "pronostico": "No disponible", "real": "Pendiente"},
-    {"bloque": "Pendiente", "hora": "12:00 p. m. CDMX (1:00 p. m. ET)", "evento": "Subasta notas a 7 años ($44 mil M)", "impacto": "Medio (clasificación propia)", "anterior": "Rendimiento previo 4.708%", "pronostico": "—", "real": "Pendiente"},
-    {"bloque": "Pendiente", "hora": "Mié 30-dic, 1:00 p. m. CDMX (2:00 p. m. ET)", "evento": "Minutas de la Fed (reunión 8-9 dic)", "impacto": "Alto", "anterior": "—", "pronostico": "—", "real": "Pendiente"}
+    {
+      "bloque": "Ayer",
+      "hora": "9:00 a. m. CDMX (10:00 a. m. ET)",
+      "evento": "Confianza del consumidor (Conference Board, dic) (clasificación propia)",
+      "impacto": "Medio",
+      "anterior": "No disponible (probé: ActionForex, Newsquawk, FinScans)",
+      "pronostico": "No disponible",
+      "real": "Reportada más débil (FinScans, sin cifra)"
+    },
+    {
+      "bloque": "Hoy",
+      "hora": "—",
+      "evento": "Ninguno de impacto medio/alto antes de las 7:00 a. m. ET",
+      "impacto": "—",
+      "anterior": "—",
+      "pronostico": "—",
+      "real": "—"
+    },
+    {
+      "bloque": "Pendiente",
+      "hora": "8:45 a. m. CDMX (9:45 a. m. ET)",
+      "evento": "PMI de Chicago (dic) (clasificación propia)",
+      "impacto": "Medio",
+      "anterior": "57.4",
+      "pronostico": "56.1",
+      "real": "Pendiente"
+    },
+    {
+      "bloque": "Pendiente",
+      "hora": "9:30 a. m. CDMX (10:30 a. m. ET)",
+      "evento": "Inventarios de crudo EIA (clasificación propia)",
+      "impacto": "Medio",
+      "anterior": "+0.8 M barriles",
+      "pronostico": "No disponible",
+      "real": "Pendiente"
+    },
+    {
+      "bloque": "Pendiente",
+      "hora": "1:00 p. m. CDMX (2:00 p. m. ET)",
+      "evento": "Minutas de la reunión del FOMC (8-9 dic)",
+      "impacto": "Alto",
+      "anterior": "—",
+      "pronostico": "—",
+      "real": "Pendiente"
+    }
   ],
-  "nota_eventos": "No se encontró ningún evento rotulado rojo o naranja en ForexFactory/Investing (no cargaron; se usaron Trading Economics, MacroBullseye y otros). Clasificación propia salvo indicación. *Hora de las subastas de ayer según un calendario; no verificada en una segunda fuente. Descartados por bajo impacto: balanza comercial de bienes adelantada, inventarios mayoristas y minoristas, Dallas Fed manufacturera (ayer), Case-Shiller y FHFA (hoy 8:00 a. m. CDMX / 9:00 a. m. ET) y Dallas Fed servicios. Discursos de la Fed hoy: no encontré ninguno.",
+  "nota_eventos": "Las horas vienen de ActionForex/Newsquawk (GMT) convertidas. Sin etiqueta de color en esas fuentes, la clasificación de impacto es propia. Reacción de ayer a la confianza del consumidor: el DXY subió 0.35% y la tecnología cayó en el día; la asociación no es clara porque coincidieron otros factores (rendimientos, Cuba, chips). Otros datos de ayer (índice de precios de vivienda FHFA, Dallas Fed servicios) son de impacto bajo y se descartan. Mañana jueves 31-dic: solicitudes de desempleo (8:30 a. m. ET).",
   "nasdaq": {
-    "texto": "Ayer, dólar y rendimientos al alza coincidieron con presión sobre tecnología, pero la relación no fue limpia: el NQ llegó a caer ~1.3% intradía (mínimo 27,861) y recuperó casi todo para cerrar -0.14%. Nasdaq Composite -0.38% (25,090.63), S&P 500 -0.16% (7,418.97) según CNBC. Los principales factores citados fueron los semiconductores (restricciones de chips) y el riesgo geopolítico, más que el dólar por sí solo. Hoy, el NQ cotiza -0.23% a las 5:45 a. m. ET (Reuters) con rendimientos más altos (10 años ~5.1%): presión leve de tasas sobre acciones de larga duración. El dólar casi plano no aporta una señal clara.",
+    "texto": "Ayer el Nasdaq cayó con dólar y rendimientos al alza, pero la causa más visible fue sectorial. El Nasdaq Composite bajó 0.61% a 24,936.33 (S&P 500 −0.34% a 7,393.40; Dow −0.05% a 50,455.94). El Nasdaq-100 (QQQ) fue algo mejor que el Composite a mitad de día (−0.16%) y el QQQ subió 0.10% fuera de horario. Esta lectura es una asociación observada, no causalidad.",
     "puntos": [
-      "Reacción observada ayer (asociación, no causalidad): el DXY subió +0.24% y el 10 años ~+2 pb mientras el NQ cerró -0.14%. En la franja de la subasta no se pudo aislar el movimiento por falta de datos intradía.",
-      "Con el 10 años cerca de 5% y expectativa de alzas de la Fed en 2027, la sensibilidad a tasas sigue elevada."
+      "Presionó: rendimiento del 10 años sobre 5% y dólar fuerte; mayor costo del capital para tecnología de alto múltiplo. Barchart describió a los futuros del Nasdaq cayendo −0.36% temprano por un salto en rendimientos.",
+      "Relación poco clara: el lunes 28-dic el dólar también subió y el NQH27 cerró −0.25%, con chips recuperándose (SOXX +0.84%). Es decir, el dólar solo explica parte del movimiento; los titulares de chips y geopolítica dominan.",
+      "Hoy: el MNQ intenta rebotar en premercado (+0.3%) mientras el dólar sube otro 0.1% y el rendimiento a 10 años sigue ≈5.07%: señal mixta."
     ]
   },
   "niveles": [
-    {"concepto": "Contrato analizado", "valor": "Marzo 2027 (NQH7 / MNQH7); el de diciembre venció el 18-dic. Las cotizaciones del NQ valen en puntos para el MNQ (2 USD por punto). La fuente rotula \"sesión del 28-dic\" sin definir si es Globex de 24 horas o regular; no confirmado."},
-    {"concepto": "Ayer 28-dic: apertura", "valor": "No disponible"},
-    {"concepto": "Ayer 28-dic: máximo", "valor": "28,283"},
-    {"concepto": "Ayer 28-dic: mínimo", "valor": "27,861"},
-    {"concepto": "Ayer 28-dic: cierre", "valor": "28,201.00 (-39.75 pts, -0.14%)"},
-    {"concepto": "Cierre previo", "valor": "28,240.75 (calculado)"},
-    {"concepto": "POC / área de valor", "valor": "28,081 / 27,999-28,153"},
-    {"concepto": "Hoy 29-dic: variación 5:45 a. m. ET", "valor": "-65 pts, -0.23% (Reuters)"},
-    {"concepto": "Hoy: nivel aproximado", "valor": "~28,136 (calculado: 28,201 - 65)"},
-    {"concepto": "Precio exacto a las 7:00 a. m. ET", "valor": "No disponible"}
+    {
+      "concepto": "Contrato analizado",
+      "valor": "MNQH27 (marzo 2027), que ya es el vigente; el de diciembre (Z6) venció el 18-dic y CME mostraba marzo 27 como mes principal ese día. El MNQ cotiza en el mismo nivel en puntos que el NQ (NQH27), por lo que se usan las cotizaciones del NQ. Sesión usada para “ayer”: CME Globex de 24 h del martes 29-dic."
+    },
+    {
+      "concepto": "Apertura, máximo y mínimo de ayer (NQH27)",
+      "valor": "No disponible (probé: CME, Investing, Barchart, Nasdaq.com). El sitio de CME no carga la tabla; Investing mostraba filas desactualizadas"
+    },
+    {
+      "concepto": "Cierre/liquidación de ayer",
+      "valor": "≈27,750 (calculado: +83.25 pts = +0.3% (Reuters) y 27,890.70 con +0.49% (Investing) apuntan a ese nivel; margen de error de decenas de puntos)"
+    },
+    {
+      "concepto": "Variación de ayer",
+      "valor": "Caída de dígitos medios a bajos: Nasdaq-100 ≈0.2% a mitad de día; Nasdaq Composite −0.61% al cierre. Cierre exacto del NQ: No disponible"
+    },
+    {
+      "concepto": "Precio actual (6:00 a. m. CDMX / 7:00 a. m. ET)",
+      "valor": "≈27,830–27,890 (cifras aproximadas: futuro NQ ≈+0.3% (5:46 a. m. ET) y CFD Tech 100 27,890.70 (+0.49%))"
+    },
+    {
+      "concepto": "Variación vs. cierre previo",
+      "valor": "≈+0.3% a +0.5% (las fuentes discrepan por hora y tipo de instrumento)"
+    },
+    {
+      "concepto": "Dato descartado",
+      "valor": "Un extracto de Investing mostraba para el 30-dic valores cercanos a 28,096 (máx. 28,119; mín. 27,976) pero es incompatible con las demás cotizaciones, por lo que no se usa. Verifica niveles en tu plataforma antes de operar."
+    }
   ],
   "escenarios": [
-    {"tipo": "Alcista", "texto": "Confianza del consumidor sólida y subasta bien absorbida alivian rendimientos; el MNQ recupera 28,153 (techo del área de valor) y luego 28,283."},
-    {"tipo": "Bajista", "texto": "Subasta con cola amplia, 10 años sostenido sobre 5.1% y dólar rompiendo 106.65 pesan sobre tecnología; el MNQ pierde 27,999 y prueba 27,861."},
-    {"tipo": "Neutral", "texto": "Rango dentro de 27,999-28,153 por la liquidez baja de fin de año y la espera de las minutas de mañana."}
+    {
+      "tipo": "Alcista",
+      "texto": "Un tono de las minutas menos agresivo de lo temido, rendimientos a 10 años que retroceden de 5.07% y rebote de chips y ciberseguridad amplían el rebote de premercado (+0.3%)."
+    },
+    {
+      "tipo": "Bajista",
+      "texto": "Minutas que confirmen más alzas en 2027, 10 años fuera de 5.10%, DXY sobre 107, o más ventas en Micron/Alphabet/Nvidia por la ley de chips y la intrusión a Gemini."
+    },
+    {
+      "tipo": "Neutral",
+      "texto": "Rango estrecho por volumen bajo de fin de año, con movimiento concentrado alrededor de las minutas (1:00 p. m. CDMX) y fuera de ellas poco que mueva el precio."
+    }
   ],
   "agenda": [
-    {"hora": "8:00 a. m. CDMX (9:00 ET)", "evento": "Case-Shiller"},
-    {"hora": "8:30 a. m. CDMX (9:30 ET)", "evento": "Apertura de acciones"},
-    {"hora": "9:00 a. m. CDMX (10:00 ET)", "evento": "Confianza del consumidor"},
-    {"hora": "12:00 p. m. CDMX (1:00 p. m. ET)", "evento": "Subasta a 7 años de $44 mil M, tras dos subastas débiles ayer"},
-    {"hora": "Mié 30-dic, 1:00 p. m. CDMX (2:00 p. m. ET)", "evento": "Minutas de la Fed"}
+    {
+      "hora": "8:30 a. m. CDMX (9:30 a. m. ET)",
+      "evento": "Apertura de la sesión regular de acciones"
+    },
+    {
+      "hora": "8:45 a. m. CDMX (9:45 a. m. ET)",
+      "evento": "PMI de Chicago"
+    },
+    {
+      "hora": "9:30 a. m. CDMX (10:30 a. m. ET)",
+      "evento": "Inventarios de crudo EIA"
+    },
+    {
+      "hora": "1:00 p. m. CDMX (2:00 p. m. ET)",
+      "evento": "Minutas del FOMC"
+    }
   ],
-  "conclusion": "Ayer el NQ barrió hasta 27,861 y cerró cerca de máximos del día; hoy abre ligeramente a la baja con rendimientos más altos. Vigilar 28,153 y 28,283 arriba y 27,999 y 27,861 abajo, y la confianza del consumidor (9:00 a. m. CDMX) y la subasta de 12:00 p. m. CDMX. Esperar confirmación del precio antes de cualquier decisión; no hay garantía de resultados. Baja liquidez por la semana festiva. Podrían cambiar el panorama: titulares sobre Cuba y controles de chips a China. Resultados corporativos de peso: no verificados.",
+  "conclusion": "Ayer dominaron las ventas tecnológicas con dólar y rendimientos altos; hoy el MNQ rebota ligeramente en premercado pero el dólar (≈106.9) y el 10 años (≈5.07%) siguen presionando. Vigila la apertura de 8:30 a. m. CDMX, el PMI de Chicago (8:45) y sobre todo las minutas del FOMC a la 1:00 p. m. CDMX, cuando suele aumentar la volatilidad; espera confirmación del precio y no asumas dirección previa. Niveles a observar: DXY 106.65–107.00, 10 años 5.10% y el cierre previo aproximado del NQ (≈27,750). Factores que cambian el panorama: escalada o calma en Cuba, titulares de China y chips, probabilidad de alza de enero (hoy ≈82–85%). No hay resultados corporativos de peso del Nasdaq-100 hoy.",
   "fuentes": [
-    {"titulo": "Investing.com, DXY histórico", "url": "https://www.investing.com/indices/usdollar-historical-data"},
-    {"titulo": "Trading Economics DXY", "url": "https://tradingeconomics.com/dxy:cur"},
-    {"titulo": "FXDailyReport, DXY", "url": "https://fxdailyreport.com/us-dollar-index-dxy-continues-strengthening-in-home-stretch-of-2026/"},
-    {"titulo": "FXEmpire, pronóstico DXY", "url": "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-eyes-106-65-as-eur-usd-tests-1-0664-gbp-usd-holds-1-2757-1655897"},
-    {"titulo": "CNBC, cierre 28-dic", "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"},
-    {"titulo": "Reuters vía Investing, futuros 29-dic", "url": "https://investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892"},
-    {"titulo": "CNBC, rendimientos del Tesoro", "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"},
-    {"titulo": "Investing.com, bono 10 años", "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data"},
-    {"titulo": "FRED T10Y2Y", "url": "https://fred.stlouisfed.org/series/T10Y2Y"},
-    {"titulo": "alphainvestment, niveles NQ", "url": "https://github.com/alphainvestment/Nasdaq/releases/tag/nasdaq-2026-12-29"},
-    {"titulo": "Yahoo Finance, mercado 28-dic", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-fall-135250883.html"},
-    {"titulo": "Trading Economics, calendario EE. UU.", "url": "https://tradingeconomics.com/united-states/calendar"},
-    {"titulo": "MacroBullseye, calendario 29-dic", "url": "https://macrobullseye.com/calendar/2026/12/29/"},
-    {"titulo": "Newsquawk, minutas de la Fed", "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"}
+    {
+      "titulo": "Reuters vía Investing: Wall St futures subdued as AI jitters persist",
+      "url": "https://www.investing.com/news/economy-news/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap-5107219"
+    },
+    {
+      "titulo": "Trading Economics: US Dollar (DXY)",
+      "url": "https://tradingeconomics.com/united-states/currency"
+    },
+    {
+      "titulo": "FinScans: US Dollar Index rallies to 106.80",
+      "url": "https://finscans.com/news/2026/12/29/us-dollar-index-rallies-to-10680-as-eur-and-gbp-hit-2026"
+    },
+    {
+      "titulo": "Stocktitan: Stock Market Today, Dec 29, 2026",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    },
+    {
+      "titulo": "Babypips: Financial & Forex Market Recap, Dec 29, 2026 (resumen del buscador)",
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-29"
+    },
+    {
+      "titulo": "CNBC: Stock market news for Dec. 29, 2026 (resumen del buscador)",
+      "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+    },
+    {
+      "titulo": "Nasdaq.com/Barchart: Stocks settle lower on US-China tensions and US strike on Cuba (resumen del buscador)",
+      "url": "https://www.nasdaq.com/articles/stocks-settle-lower-us-china-tensions-and-us-strike-cuba"
+    },
+    {
+      "titulo": "Finviz: Santa Claus rally slowed by chip headwinds",
+      "url": "https://finviz.com/news/436643/santa-claus-rally-slowed-by-chip-headwinds-cuba-strike"
+    },
+    {
+      "titulo": "ActionForex: calendario económico 28-dic a 1-ene",
+      "url": "https://actionforex.com/economic-calendar/665169-summary-12-28-1-1"
+    },
+    {
+      "titulo": "Newsquawk: calendario semanal",
+      "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+    },
+    {
+      "titulo": "CME Group: E-mini Nasdaq-100 settlements (resumen del buscador)",
+      "url": "https://www.cmegroup.com/markets/equities/nasdaq/e-mini-nasdaq-100/settlements"
+    }
   ],
-  "aviso": "Reporte informativo; no constituye asesoría financiera. Fuentes consultadas aprox. 6:10-6:20 a. m. CDMX (7:10-7:20 ET); las páginas de CNBC y ForexFactory no abrieron y Investing (Reuters) alcanzó el límite de consulta, por lo que esos datos provienen de resúmenes del buscador.",
+  "aviso": "Reporte informativo; no constituye asesoría financiera. Fuentes consultadas entre 6:07 y 7:30 a. m. ET del 30-dic-2026. Las marcadas “(resumen del buscador)” no se pudieron abrir completas. Las fuentes del buscador mezclaban datos de 2025 y 2026; se usaron solo páginas fechadas en 2026.",
   "mapa": {
     "titulo": "DXY: niveles a vigilar",
-    "actualizado": "Corte de ~7:00 a. m. ET",
-    "precio": {"valor": 106.44, "etiqueta": "Ahora ≈106,44"},
+    "actualizado": "Precio de las 7:00 a. m. ET",
+    "precio": {
+      "valor": 106.93,
+      "etiqueta": "Ahora ≈106,93"
+    },
     "niveles": [
-      {"valor": 106.65, "etiqueta": "106,65 Máximo anual (16-dic)"},
-      {"valor": 106.48, "etiqueta": "106,48 Máximo de ayer y hoy"},
-      {"valor": 106.40, "etiqueta": "106,40 Cierre de ayer"},
-      {"valor": 106.34, "etiqueta": "106,34 Mínimo de hoy"},
-      {"valor": 106.06, "etiqueta": "106,06 Mínimo de ayer"}
+      {
+        "valor": 107.0,
+        "etiqueta": "107,00 Nivel que el reporte marca como escenario bajista"
+      },
+      {
+        "valor": 106.8,
+        "etiqueta": "106,80 Cierre de ayer"
+      },
+      {
+        "valor": 106.65,
+        "etiqueta": "106,65 Extremo inferior del rango a observar"
+      }
     ],
     "flechas": [
-      {"dir": "arriba", "hasta": 106.65, "texto": "Si el dólar rompe 106,65 pesaría sobre tecnología (escenario bajista del reporte)"}
+      {
+        "dir": "arriba",
+        "hasta": 107.0,
+        "texto": "Si el DXY supera 107, el reporte lo plantea como escenario bajista para el Nasdaq"
+      }
     ],
     "nota": "Dibujo de niveles tomados del reporte; no es un pronóstico ni una señal. Las flechas muestran hacia dónde apuntan los niveles, no su probabilidad."
   }
