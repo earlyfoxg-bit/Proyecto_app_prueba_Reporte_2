@@ -1,73 +1,55 @@
 {
-  "titulo": "Reporte DXY y MNQ - 2026-12-31",
-  "fecha": "2026-12-31",
-  "generado": "Jueves 31-dic-2026; 6:07 a. m. CDMX (7:07 a. m. ET)",
-  "resumen": "El dólar (DXY) cerró ayer alrededor de 107.00, su mayor cierre desde feb-2025, impulsado por las minutas hawkish de la Fed, y hoy sigue cerca de 107. El Nasdaq cayó por tercera sesión y los futuros abren hoy a la baja (≈-0.4%) antes de los reclamos de desempleo de las 7:30 a. m. CDMX. EE. UU. cierra mañana 1-ene y el volumen de fin de año puede amplificar los movimientos.",
+  "titulo": "Reporte DXY y MNQ - 2027-01-01",
+  "fecha": "2027-01-01",
+  "generado": "Viernes 1-ene-2027; 6:07 a. m. CDMX (7:07 a. m. ET)",
+  "resumen": "Hoy 1-ene es feriado en EE. UU. y no hay sesión de Nueva York. El dólar (DXY) cerró el 31-dic cerca de 107.50, su nivel más alto desde principios de 2025, mientras el Nasdaq-100 cayó cerca de 1.1% por el petróleo, los rendimientos y las noticias de Irán. La reapertura de Globex es el domingo 3-ene a las 5:00 p. m. CDMX.",
   "dxy": {
-    "texto": "Ayer (30-dic) el DXY se fortaleció cerca de 0.19% y cerró alrededor de 107.00, su mayor cierre desde feb-2025 según TheStreet. Lo respaldaron las minutas hawkish de la Fed y las ganas de refugio. Las fuentes difieren por décimas (106.95–107.00). Hoy (hasta 7:00 a. m. ET) no hay cambio relevante; el dólar se mantiene cerca de 107. Dato exacto de DXY a las 7:00: No disponible. Factores: minutas de la Fed (casi todos ven más alzas; un par abierto a 50 pb), alza de la tasa a 4.00%-4.25% el 9-dic, probabilidad de alza en enero >80% y rendimientos largos cerca de 5%.",
+    "texto": "El dólar se fortaleció el 31-dic y cerró el año en máximos: el DXY subió cerca de 0.4–0.5% hasta ≈107.50, su nivel más alto desde principios de 2025 y alrededor de +9.3% en 2026 frente a 98.28 a fines de 2025. Las fuentes discrepan en niveles intradía (Global View 107.10 a media mañana, TheStreet 107.42 por la tarde). Factores (asociación observada): petróleo WTI al alza tras reportes de que Trump evalúa nuevos ataques a Irán, rendimiento del bono a 10 años en 5.20%, apuestas de alzas de la Fed (≈87% de probabilidad de +25 pb el 26–27 ene) y caída de acciones que elevó la demanda de liquidez en dólares. El EUR/USD cayó a ≈1.0582 y el USD/JPY subió a ≈162.99, con riesgo de intervención si sigue sobre 160. Hoy (hasta 7:00 a. m. ET): sin dato; ICE Futures US y Globex están cerrados y no hay cotización spot del DXY. Se asume sin cambio hasta la reapertura.",
     "datos": [
       {
-        "concepto": "30-dic (ayer) apertura",
-        "valor": "106.77"
+        "concepto": "31-dic (ayer) cierre",
+        "valor": "≈107.50 (+0.48%; Barchart reporta +0.42%)"
       },
       {
-        "concepto": "30-dic (ayer) máximo",
-        "valor": "107.02"
+        "concepto": "31-dic (ayer) máximo",
+        "valor": "107.502 a las 2:59 p. m. CDMX (3:59 p. m. ET)"
       },
       {
-        "concepto": "30-dic (ayer) mínimo",
-        "valor": "106.70"
+        "concepto": "31-dic (ayer) apertura",
+        "valor": "No disponible"
       },
       {
-        "concepto": "30-dic (ayer) cierre",
-        "valor": "107.00 (otros: 106.98–106.99)"
+        "concepto": "31-dic (ayer) mínimo",
+        "valor": "No disponible"
       },
       {
-        "concepto": "29-dic cierre previo",
-        "valor": "≈106.79 (calculado: 106.991 / 1.0019)"
+        "concepto": "30-dic cierre previo",
+        "valor": "≈107.0 (calculado desde el cambio porcentual; no verificado en fuente directa)"
       },
       {
         "concepto": "Hoy 7:00 a. m. ET",
-        "valor": "“cerca de 107” (sin cifra exacta)"
+        "valor": "No disponible (feriado, mercado cerrado)"
       }
     ]
   },
   "noticias": {
-    "ayer": "Minutas de la Fed (reunión 8-9 dic): casi todos los participantes ven apropiadas más alzas; la inflación habría estancado su avance; la demanda de centros de datos de IA presiona precios. Un par de funcionarios contemplaban movimientos mayores a 25 pb. Rendimientos al cierre: 2 años 4.845% (-1.9 pb), 10 años 5.062% (-0.2 pb), 30 años 5.477% (+1.7 pb); curva 2s10s ≈ 22 pb (calculado); el 10 años rozó 5.09% intradía. Acciones: S&P 500 7,331.44 (-0.84%), Nasdaq Composite 24,729.82 (-0.83%), tercera caída seguida; Nvidia -2% y dudas sobre la IA; subieron ciberseguridad (CrowdStrike, Palo Alto) tras un reporte de intrusión en código de Gemini. Petróleo: WTI -2.09% a 77.64 USD tras un aumento de 4.96 M de barriles en inventarios. Oro ~3,522 USD (-0.6%). Contexto del 28-29 dic: subastas de 2, 5 y 7 años con demanda débil (7 años a 4.985%).",
-    "hoy": "Futuros de índices a la baja: Nasdaq-100 ≈ -0.4% a -0.5% y S&P ≈ -0.4% a -0.5% (Benzinga, Upstox, Company Chronicle). Petróleo: un solo medio (The Company Chronicle, ~6:05 a. m. ET) reporta WTI +6% por versiones de que EE. UU. evalúa ataques a Irán; no se pudo confirmar en una segunda fuente. VIX ≈ 17.6 (misma fuente). Rendimientos premercado de hoy: No disponible."
+    "ayer": "Petróleo y geopolítica: reportes de que Trump considera nuevos ataques a Irán impulsaron el crudo (WTI ≈80.6–80.9; Brent ≈90.1; las fuentes difieren en el cierre exacto). Aranceles: EE. UU. aplica desde el 1-ene un arancel de 15% al cobre refinado (30% en 2028); el cobre subió cerca de 10% y Freeport-McMoRan 12.5%. Fed: el mercado asigna ≈87% de probabilidad a un alza de 25 pb el 26–27 de enero (Barchart); la Fed ya subió 25 pb el 9-dic a 4.00%–4.25%. Bonos al cierre del 31-dic: 2 años 4.98% (+13 pb, máximo desde abr-2024); 10 años 5.20% (+12 pb; primer cierre de año sobre 5% desde 2001 según TheStreet); 30 años ≈5.59% (1:59 p. m. ET). Contexto del 30-dic: las minutas de diciembre mostraron avance estancado hacia la meta de 2% y un par de funcionarios vieron mérito en un alza de 50 pb; el NDX cerró −0.72% ese día. Subasta de notas a 2 años del 28-dic en 4.864%, la más alta desde mayo de 2024; PCE subyacente de noviembre en 3.4% anual.",
+    "hoy": "Feriado de Año Nuevo en EE. UU.: sin publicaciones ni subastas. Lo único relevante es la entrada en vigor del arancel al cobre."
   },
   "eventos_usd": [
     {
       "bloque": "Ayer",
-      "hora": "8:45 a. m. CDMX (9:45 a. m. ET)",
-      "evento": "PMI de Chicago dic",
-      "impacto": "Medio (clasificación propia)",
-      "anterior": "57.4",
-      "pronostico": "57.0",
-      "real": "53.9 (debajo)"
-    },
-    {
-      "bloque": "Ayer",
-      "hora": "9:30 a. m. CDMX (10:30 a. m. ET)",
-      "evento": "Inventarios de crudo EIA",
-      "impacto": "Medio (clasificación propia)",
-      "anterior": "No disponible",
-      "pronostico": "No disponible",
-      "real": "+4.96 M barriles"
-    },
-    {
-      "bloque": "Ayer",
-      "hora": "1:00 p. m. CDMX (2:00 p. m. ET)",
-      "evento": "Minutas de la Fed (reunión 8-9 dic)",
-      "impacto": "Alto",
-      "anterior": "—",
-      "pronostico": "—",
-      "real": "Hawkish"
+      "hora": "7:30 a. m. CDMX (8:30 a. m. ET)",
+      "evento": "Solicitudes iniciales de desempleo (sem. al 26-dic)",
+      "impacto": "Medio",
+      "anterior": "181 mil (revisado 182 mil)",
+      "pronostico": "185 mil–190 mil según fuente",
+      "real": "188 mil; continuas 1.637 millones"
     },
     {
       "bloque": "Hoy",
-      "hora": "Antes de las 7:00 a. m. ET",
-      "evento": "Ninguno de impacto medio/alto publicado",
+      "hora": "—",
+      "evento": "Sin eventos USD medio/alto (feriado)",
       "impacto": "—",
       "anterior": "—",
       "pronostico": "—",
@@ -75,242 +57,189 @@
     },
     {
       "bloque": "Pendiente",
-      "hora": "7:30 a. m. CDMX (8:30 a. m. ET)",
-      "evento": "Solicitudes iniciales de desempleo (sem. al 26-dic)",
-      "impacto": "Medio",
-      "anterior": "181K (continuas: 1.65M)",
-      "pronostico": "187K–190K (Babypips 187K, Investing 188K, CNBC/TD 190K)",
-      "real": "Pendiente"
-    },
-    {
-      "bloque": "Pendiente",
-      "hora": "9:30 a. m. CDMX (10:30 a. m. ET)",
-      "evento": "Inventarios de gas natural EIA",
-      "impacto": "Bajo-medio (clasificación propia)",
-      "anterior": "No disponible",
-      "pronostico": "No disponible",
-      "real": "Pendiente"
-    },
-    {
-      "bloque": "Pendiente",
-      "hora": "1:00 p. m. CDMX (2:00 p. m. ET)",
-      "evento": "Cierre anticipado del mercado de bonos",
-      "impacto": "Informativo",
+      "hora": "—",
+      "evento": "Ninguno hoy",
+      "impacto": "—",
       "anterior": "—",
       "pronostico": "—",
       "real": "—"
     }
   ],
-  "nota_eventos": "Reacciones observadas (asociación, no causalidad): ayer, tras el PMI de Chicago no hubo reacción clara aislada del DXY; el WTI cayó ~2% tras el dato de crudo; el DXY tocó 107.005 antes de las minutas (12:11 p. m. ET), cedió parte de las ganas tras publicarlas pero cerró arriba, el 2 años bajó ~2 pb y el Nasdaq cerró a la baja. Reclamos de hoy: dato más alto = menos presión hawkish; más bajo = refuerza alzas de la Fed. No hay discursos de la Fed ni subastas del Tesoro programados para hoy según lo consultado.",
+  "nota_eventos": "Reacción observada tras el dato de desempleo del 31-dic: DXY +0.4–0.5% en el día, 10 años +12 pb, NQ −1.1%. El movimiento coincidió más con petróleo/Irán que con el dato (asociación, no causalidad). No encontré otros eventos USD de impacto medio o alto el 31-dic en las fuentes revisadas; no pude abrir un calendario económico completo. Próximos eventos USD: lun 4-ene gasto en construcción 9:00 a. m. CDMX (10:00 a. m. ET), impacto bajo, e ISM manufacturero de diciembre probable ese día (fecha y hora sin confirmar); mar 5-ene JOLTS (hora sin confirmar); jue 7-ene solicitudes de desempleo 7:30 a. m. CDMX; vie 8-ene empleo no agrícola de diciembre 7:30 a. m. CDMX (8:30 a. m. ET); 26–27-ene reunión de la Fed.",
   "nasdaq": {
-    "texto": "Ayer, el dólar fuerte, los rendimientos largos arriba de 5% y las minutas hawkish coincidieron con una caída del Nasdaq-100 de 0.72% en el índice (27,555.18) y de cerca de 0.8% en el futuro. Es una asociación observada: el peso mayor del día lo tuvieron las dudas sobre la IA (Nvidia, chips) y la rotación hacia ciberseguridad. El 2 años bajó ligeramente tras las minutas y aun así el índice cayó, así que la relación con los rendimientos de corto plazo no fue clara. Hoy, los futuros abren alrededor de -0.4% con el dólar estable cerca de 107; la señal principal es el nerviosismo del cierre de año y el petróleo (por confirmar), no un movimiento nuevo del dólar.",
+    "texto": "El Nasdaq-100 cerró 2026 con otra caída: −1.06% el 31-dic (Barchart) y el futuro de marzo NQH27 −1.12%, en una jornada de cuarta pérdida diaria seguida. El Nasdaq Composite cayó 0.96% a 24,493.17 (+5.38% en 2026; −2.8% en la semana) y el QQQ cerró en 662.52. Asociación observada: dólar más fuerte, rendimientos al alza (10 años 5.20%) y petróleo en máximos coincidieron con la caída del índice, consistente con presión sobre valuaciones de crecimiento; no es causalidad demostrada. Relación poco clara: el oro subió pese a dólar y rendimientos más altos, y el día estuvo dominado por titulares de Irán y petróleo, no por el dato de desempleo. Hoy no hay negociación; el impacto del dólar sobre el MNQ no se puede medir hasta la reapertura.",
     "puntos": [
-      "NDX (índice, Yahoo) ayer: apertura 27,832.73, máximo 27,887.64, mínimo 27,374.35, cierre 27,555.18.",
-      "Contrato analizado: NQH7 / MNQH7 (marzo 2027). El MNQ cotiza en los mismos puntos que el NQ.",
-      "Futuro hoy ≈-0.4% a -0.5% vs. la liquidación de ayer (Finviz -0.34%, Benzinga -0.53%).",
-      "Volumen bajo de fin de año puede amplificar los movimientos."
+      "Movers del NDX: Anthropic (ANT) cayó más de 5% y lideró las pérdidas; Micron, KLA, ARM, Lam Research y Sandisk bajaron más de 2%; Strategy (MSTR) subió más de 2%.",
+      "Contrato analizado: MNQH27 (marzo 2027), activo desde el roll del 18-dic (vence el 19-mar-2027). El MNQ cotiza en los mismos puntos que el NQ.",
+      "NDX cerró el 30-dic en 27,555.18 (Yahoo Finance); el cierre del 31-dic no se confirmó en fuente directa (≈27,263 calculado con −1.06%).",
+      "Tras un feriado, las aperturas pueden traer huecos."
     ]
   },
   "niveles": [
     {
-      "concepto": "NQH7/MNQH7 apertura 30-dic",
-      "valor": "≈28,001 (Investing.com, fila parcial; sin verificar con 2.ª fuente)"
+      "concepto": "Apertura, máximo y mínimo NQH27/MNQH27 del 31-dic",
+      "valor": "No disponible"
     },
     {
-      "concepto": "Máximo 30-dic",
-      "valor": "No disponible (solo se vio ≥28,119.25 en una fila parcial de Investing.com)"
+      "concepto": "Cambio en el día 31-dic",
+      "valor": "−1.12% (Barchart)"
     },
     {
-      "concepto": "Mínimo 30-dic",
-      "valor": "No disponible (el mínimo del NDX fue 27,374.35; el futuro cotiza con prima)"
+      "concepto": "Referencia 9:25 a. m. ET del 31-dic",
+      "valor": "27,736.00 (−0.22%) (Fed Up Report)"
     },
     {
-      "concepto": "Último a 4:05 p. m. ET 30-dic",
-      "valor": "27,799.50 (-221.25, -0.79%) (CME Group, con retraso)"
+      "concepto": "Liquidación del 30-dic",
+      "valor": "≈27,797 (calculado desde la referencia anterior)"
     },
     {
-      "concepto": "Cierre/liquidación 30-dic",
-      "valor": "≈27,814.75 (calculado: 27,719.00 + 95.75; derivado de Finviz, no oficial de CME)"
+      "concepto": "Liquidación del 31-dic",
+      "valor": "≈27,486 (calculado: −1.12% sobre ≈27,797)"
     },
     {
-      "concepto": "Cierre previo 29-dic",
-      "valor": "≈28,020.75 (calculado desde CME; Investing.com muestra ≈28,001.50, discrepancia de ~19 pts)"
-    },
-    {
-      "concepto": "Hoy 7:00 a. m. ET (6:00 a. m. CDMX)",
-      "valor": "≈27,700–27,719 (Finviz 27,719.00; Company Chronicle 27,711; Upstox ≈27,696)"
-    },
-    {
-      "concepto": "Variación hoy vs. liquidación de ayer",
-      "valor": "≈-0.4% a -0.5%"
+      "concepto": "Precio actual y variación a las 7:00 a. m. ET de hoy",
+      "valor": "Sin cotización; Globex cerrado. Variación 0.00% frente a la liquidación del 31-dic (cierre por feriado)"
     }
   ],
   "escenarios": [
     {
       "tipo": "Alcista",
-      "texto": "Reclamos mayores al pronóstico (≥190K) que alivien el temor a más alzas; rebote de chips y del tema IA; ventas más lentas del cierre de año. Vigilar: recuperar la zona 27,815 (liquidación derivada de ayer)."
+      "texto": "El petróleo retrocede o hay señales de distensión con Irán, los rendimientos de 10 años bajan de 5.2% y el dólar cede desde ≈107.5. Eso aliviaría la presión sobre el MNQ tras cuatro días de caída."
     },
     {
       "tipo": "Bajista",
-      "texto": "Reclamos bajos (≤185K) que refuercen alzas en enero; DXY sosteniéndose sobre 107 y rendimiento a 10 años sobre 5.06–5.09%; petróleo en alza; más dudas sobre IA. Vigilar: pérdida de la zona 27,700 y de los mínimos de la sesión previa en el índice (27,374 NDX)."
+      "texto": "El crudo sigue subiendo, el 10 años supera 5.21% (máximo de 2.5 meses), el dólar avanza y las apuestas de alzas de la Fed (≈87% para enero) se fortalecen; el MNQ podría extender la debilidad."
     },
     {
       "tipo": "Neutral",
-      "texto": "Reclamos cerca de 188K y rango estrecho por falta de volumen antes del feriado. Vigilar: rango entre ≈27,700 y ≈27,815."
+      "texto": "Rango con poca convicción hasta el empleo del viernes 8-ene (7:30 a. m. CDMX / 8:30 a. m. ET)."
     }
   ],
   "agenda": [
     {
-      "hora": "7:30 a. m. CDMX (8:30 a. m. ET)",
-      "evento": "Solicitudes iniciales de desempleo"
+      "hora": "Hoy vie 1-ene",
+      "evento": "Feriado de Año Nuevo: NYSE, Nasdaq y CME Globex cerrados"
     },
     {
-      "hora": "8:30 a. m. CDMX (9:30 a. m. ET)",
-      "evento": "Apertura de la sesión de Nueva York"
+      "hora": "Dom 3-ene, 5:00 p. m. CDMX (6:00 p. m. ET)",
+      "evento": "Reapertura de Globex"
     },
     {
-      "hora": "9:30 a. m. CDMX (10:30 a. m. ET)",
-      "evento": "Inventarios de gas natural EIA"
+      "hora": "Lun 4-ene, 8:30 a. m. CDMX (9:30 a. m. ET)",
+      "evento": "Sesión regular de Nueva York; subastas de letras a 13 y 26 semanas"
     },
     {
-      "hora": "1:00 p. m. CDMX (2:00 p. m. ET)",
-      "evento": "Cierre anticipado del mercado de bonos"
+      "hora": "Lun 4-ene, 9:00 a. m. CDMX (10:00 a. m. ET)",
+      "evento": "Gasto en construcción"
     },
     {
-      "hora": "3:00 p. m. CDMX (4:00 p. m. ET)",
-      "evento": "Cierre de acciones; EE. UU. cierra mañana 1-ene"
+      "hora": "Mar 5-ene",
+      "evento": "JOLTS (hora sin confirmar)"
+    },
+    {
+      "hora": "Jue 7-ene, 7:30 a. m. CDMX (8:30 a. m. ET)",
+      "evento": "Solicitudes de desempleo"
+    },
+    {
+      "hora": "Vie 8-ene, 7:30 a. m. CDMX (8:30 a. m. ET)",
+      "evento": "Empleo no agrícola de diciembre"
     }
   ],
-  "conclusion": "Ayer el dólar tocó máximos de 22 meses (~107), los rendimientos largos siguieron sobre 5% y las minutas hawkish sumaron presión a un Nasdaq ya golpeado por las dudas sobre la IA. Hoy los futuros arrancan ≈-0.4% con el dólar estable, y el dato clave antes de la apertura son los reclamos de desempleo a las 7:30 a. m. CDMX. Niveles de referencia: ≈27,700 y ≈27,815 en el NQ/MNQ (derivados, verifícalos en tu plataforma), 107.00–107.57 en el DXY y 5.06–5.09% en el 10 años. Espera confirmación del precio antes de actuar; nada aquí es una señal ni promete resultados. Próxima reunión de la Fed: 26–27 de enero de 2027.",
+  "conclusion": "El 31-dic el dólar y los rendimientos subieron con el petróleo mientras el Nasdaq-100 cayó cerca de 1.1%; hoy no hay mercado. Para la reapertura conviene vigilar: petróleo e Irán, el 10 años frente a 5.21%, el DXY frente a 107.50 y 106.65, y el empleo del 8-ene. Niveles de referencia: DXY con soporte citado en 106.65 y máximo del 31-dic en 107.502; rendimiento a 10 años en 5.21% (máximo reciente) y 5.31% (máximo de 2026, 5-oct); NDX con cierre del 30-dic en 27,555.18. Ninguna de estas relaciones es una señal por sí sola: esperar confirmación del precio antes de cualquier decisión.",
   "fuentes": [
     {
-      "titulo": "Babypips, recap 30-dic",
-      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-30"
+      "titulo": "Stock Market Today: December 31, 2026 (TheStreet)",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
     },
     {
-      "titulo": "FXLeaders, DXY tras minutas",
-      "url": "https://www.fxleaders.com/news/2026/12/30/us-dollar-forecast-dxy-107-57-fed-minutes-ai-demand/"
+      "titulo": "The Fed Up Report: Closing Recap, Thursday December 31, 2026",
+      "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-ebf"
     },
     {
-      "titulo": "Yahoo Finance, DX-Y.NYB",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/history/"
+      "titulo": "Dollar Rallies on Crude Oil Strength and Soaring T-Note Yields (Barchart vía TradingView)",
+      "url": "https://tradingview.com/news/barchart:a694d1536094b:0-dollar-rallies-on-crude-oil-strength-and-soaring-t-note-yields"
     },
     {
-      "titulo": "Yahoo Finance, ^NDX",
+      "titulo": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears (Barchart vía TradingView)",
+      "url": "https://www.tradingview.com/news/barchart:a38880457094b:0-stocks-settle-lower-as-crude-oil-surges-on-iran-war-fears/"
+    },
+    {
+      "titulo": "How major US stock indexes fared Thursday 12/31/2026 (AP vía Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+    },
+    {
+      "titulo": "Stocks end 2026 on 4-day losing streak (CNBC)",
+      "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+    },
+    {
+      "titulo": "Evening Wrap: Dollar Ends Its Best Year Since 2015 (Global View)",
+      "url": "https://global-view.com/market-desk/evening-wrap-last-close-of-2026"
+    },
+    {
+      "titulo": "Dollar hits highest since March 2025 (StockAnalysis)",
+      "url": "https://stockanalysis.com/news/dollar-highest-since-march-2025"
+    },
+    {
+      "titulo": "10-year Treasury yield rises to 5.05% (StockAnalysis, 29-dic)",
+      "url": "https://stockanalysis.com/news/10-year-treasury-yield-highest-year-end/"
+    },
+    {
+      "titulo": "E-mini Nasdaq-100 futures fell for third straight session 12/30 (CME Group)",
+      "url": "https://www.cmegroup.com/videos/2026/12/30/e-mini-nasdaq-100-futures-fell-for-third-straight-session-12-30.html"
+    },
+    {
+      "titulo": "CME Group Holiday and Trading Hours",
+      "url": "https://www.cmegroup.com/trading-hours"
+    },
+    {
+      "titulo": "Is the Stock Market Open on New Year’s Day 2027? (QuantVPS)",
+      "url": "https://www.quantvps.com/market-hours/new-years-day"
+    },
+    {
+      "titulo": "NASDAQ-100 (^NDX) Historical Data (Yahoo Finance)",
       "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
     },
     {
-      "titulo": "TradeAlmanac, historial DXY",
-      "url": "https://tradealmanac.com/en/markets/us/indices/dxy/history"
-    },
-    {
-      "titulo": "Trading Economics, USD",
-      "url": "https://tradingeconomics.com/united-states/currency"
-    },
-    {
-      "titulo": "CME Group, cotizaciones NQ",
-      "url": "https://www.cmegroup.com/markets/equities/nasdaq/e-mini-nasdaq-100/quotes"
-    },
-    {
-      "titulo": "Finviz, futuros NQ",
-      "url": "https://finviz.com/futures?t=NQ&p=d"
-    },
-    {
-      "titulo": "Investing.com, históricos NQ",
+      "titulo": "Nasdaq 100 Futures Historical Data (Investing.com)",
       "url": "https://www.investing.com/indices/nq-100-futures-historical-data"
     },
     {
-      "titulo": "SquawkNews, NQ 30-dic",
-      "url": "https://squawknews.com/news/1174363-e-mini-nasdaq-100-futures-fell-for-third-straight-session"
-    },
-    {
-      "titulo": "TheStreet, Stock Market Today 30-dic",
-      "url": "https://pro.thestreet.com/stock-market-today/the-us-day-ahead-the-fomc-minutes-headline-another-light-day"
-    },
-    {
-      "titulo": "investingLive, FX wrap 30-dic",
-      "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
-    },
-    {
-      "titulo": "Eurasia Business News, cierre 30-dic",
-      "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
-    },
-    {
-      "titulo": "The Fed Up Report, cierre 30-dic",
-      "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-wednesday-8a5"
-    },
-    {
-      "titulo": "Kalkine, minutas y alzas",
-      "url": "https://kalkine.com/news/general-news/how-will-markets-read-the-fed-minutes-on-december-30-with-january-hike-odds-near-85"
-    },
-    {
-      "titulo": "CNBC, Wall Street's last test of 2026",
-      "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
-    },
-    {
-      "titulo": "Benzinga, futuros 31-dic",
-      "url": "https://www.benzinga.com/markets/equities/26/12/64523881/stock-market-today-dow-jones-sp-500-futures-fall-after-fed-minutes-hint-at-further-rate-hikes-fcx-net-cai-in-focus"
-    },
-    {
-      "titulo": "The Company Chronicle, Before the bell 31-dic",
-      "url": "https://thecompanychronicle.com/story/before-the-bell-december-31-2026"
-    },
-    {
-      "titulo": "Upstox, futuros 31-dic",
-      "url": "https://upstox.com/news/market-news/us-stocks/weak-open-for-wall-street-ahead-on-dec-31-dow-s-and-p-500-nasdaq-futures-hint-gap-down-open-key-things-to-know/article-205910/"
-    },
-    {
-      "titulo": "Investing.com, calendario 31-dic",
-      "url": "https://www.investing.com/news/stock-market-news/initial-jobless-claims-headline-thursdays-economic-calendar-on-new-years-eve-93CH-5107724"
-    },
-    {
-      "titulo": "TD Economics, calendario",
-      "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-24/upcoming.htm"
-    },
-    {
-      "titulo": "Earnings Whispers, calendario",
-      "url": "https://www.earningswhispers.com/economic-calendar"
-    },
-    {
-      "titulo": "CME Group, T-Note tras subastas",
-      "url": "https://www.cmegroup.com/videos/2026/12/29/10-year-t-note-futures-fall-to-3-5-week-low-after-auctions-12-2.html"
+      "titulo": "US Initial Jobless Claims: December 31, 2026 (FinanceCalendar)",
+      "url": "https://www.financecalendar.com/event/us-initial-jobless-claims-december-31-2026/"
     }
   ],
   "aviso": "Reporte informativo; no constituye asesoría financiera.",
   "mapa": {
     "titulo": "DXY: niveles a vigilar",
-    "actualizado": "Cierre de ayer y lectura de las 7:00 a. m. ET (aprox.)",
+    "actualizado": "Cierre del 31-dic; hoy sin cotización (feriado)",
     "precio": {
-      "valor": 107.0,
-      "etiqueta": "Ahora ≈107,00"
+      "valor": 107.5,
+      "etiqueta": "Ahora ≈107,50"
     },
     "niveles": [
       {
-        "valor": 107.57,
-        "etiqueta": "107,57 Máximo citado por FXLeaders"
-      },
-      {
-        "valor": 107.02,
-        "etiqueta": "107,02 Máximo de ayer"
+        "valor": 107.502,
+        "etiqueta": "107,502 Máximo del 31-dic"
       },
       {
         "valor": 107.0,
-        "etiqueta": "107,00 Cierre de ayer"
+        "etiqueta": "≈107,00 Cierre previo (30-dic, calculado)"
       },
       {
-        "valor": 106.77,
-        "etiqueta": "106,77 Apertura de ayer"
-      },
-      {
-        "valor": 106.7,
-        "etiqueta": "106,70 Mínimo de ayer"
+        "valor": 106.65,
+        "etiqueta": "106,65 Soporte citado"
       }
     ],
     "flechas": [
       {
+        "dir": "abajo",
+        "hasta": 106.65,
+        "texto": "Si el dólar cede desde ≈107,5, el reporte lo plantea como escenario alcista para el MNQ"
+      },
+      {
         "dir": "arriba",
-        "hasta": 107.57,
-        "texto": "Si el DXY se sostiene sobre 107, el reporte lo plantea como escenario bajista para el Nasdaq"
+        "hasta": 107.502,
+        "texto": "Si el dólar avanza, el reporte lo plantea como escenario bajista para el MNQ"
       }
     ],
     "nota": "Dibujo de niveles tomados del reporte; no es un pronóstico ni una señal. Las flechas muestran hacia dónde apuntan los niveles, no su probabilidad."
